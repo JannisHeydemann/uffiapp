@@ -10,6 +10,9 @@
  * link   optional [Space-URL oder null, Route] für den Knopf „Ansehen“
  */
 return [
+    ['id' => 'uffi-loewe', 'datum' => '2026-12-14', 'art' => 'besser', 'popup' => false,
+        'titel' => 'Uffi ist jetzt ein kleiner Löwe',
+        'text' => 'Unser KI-Assistent Uffi hat ein neues Gesicht: Unten rechts begrüßt dich jetzt ein kleiner Löwe mit grünem Blatt in der Mähne.'],
     ['id' => 'app-icon-blatt-am-bogen', 'datum' => '2026-12-11', 'art' => 'besser', 'popup' => false,
         'titel' => 'Neues App-Symbol',
         'text' => 'Das Symbol der Uffi-App hat einen neuen Look: Der grüne Bogen um das u wächst jetzt in ein Blatt hinein. Hast du die App schon auf dem Startbildschirm, siehst du dort eventuell noch das alte Symbol, bis du sie neu hinzufügst.'],

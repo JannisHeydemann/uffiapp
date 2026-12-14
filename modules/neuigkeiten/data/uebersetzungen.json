@@ -1,4 +1,31 @@
 {
+    "uffi-loewe": {
+        "en": {
+            "titel": "Uffi is now a little lion",
+            "text": "Our AI assistant Uffi has a new face: in the bottom right corner, you'll now be greeted by a little lion with a green leaf in its mane.",
+            "quelle": "8249166269a7f5ec06f9a2c8a0bde45c01fdc7ba"
+        },
+        "uk": {
+            "titel": "Uffi тепер маленький лев",
+            "text": "Наш ШІ-асистент Uffi отримав нове обличчя: унизу праворуч тебе тепер вітає маленький лев із зеленим листочком у гриві.",
+            "quelle": "8249166269a7f5ec06f9a2c8a0bde45c01fdc7ba"
+        },
+        "ar": {
+            "titel": "أصبح Uffi الآن أسدًا صغيرًا",
+            "text": "مساعدنا الذكي Uffi صار له وجه جديد: في الزاوية السفلية اليمنى يرحّب بك الآن أسد صغير يضع ورقة خضراء في عرفه.",
+            "quelle": "8249166269a7f5ec06f9a2c8a0bde45c01fdc7ba"
+        },
+        "tr": {
+            "titel": "Uffi artık küçük bir aslan",
+            "text": "Yapay zekâ asistanımız Uffi'nin yeni bir yüzü var: Artık sağ altta, yelesinde yeşil bir yaprak taşıyan küçük bir aslan seni karşılıyor.",
+            "quelle": "8249166269a7f5ec06f9a2c8a0bde45c01fdc7ba"
+        },
+        "ru": {
+            "titel": "Uffi теперь маленький лев",
+            "text": "У нашего ИИ-помощника Uffi новое лицо: теперь внизу справа тебя встречает маленький лев с зелёным листиком в гриве.",
+            "quelle": "8249166269a7f5ec06f9a2c8a0bde45c01fdc7ba"
+        }
+    },
     "app-icon-blatt-am-bogen": {
         "en": {
             "titel": "New app icon",
