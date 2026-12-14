@@ -20,7 +20,7 @@
     border: 0;
     border-radius: 50%;
     background: transparent;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, .22);
+    box-shadow: none; /* Schatten folgt dem Löwen (filter am Bild), kein Kreis */
     cursor: pointer;
     transition: transform .15s ease;
     touch-action: none; /* verschiebbar per Finger, ohne dass die Seite mitscrollt */
@@ -29,10 +29,11 @@
     -webkit-touch-callout: none;
 }
 .ki-fab:hover { transform: scale(1.06); }
-.ki-fab-dragging, .ki-fab-dragging:hover { cursor: grabbing; transform: scale(1.12); box-shadow: 0 8px 22px rgba(0, 0, 0, .3); }
+.ki-fab-dragging, .ki-fab-dragging:hover { cursor: grabbing; transform: scale(1.12); }
+.ki-fab-dragging img { filter: drop-shadow(0 8px 10px rgba(0, 0, 0, .3)); }
 .ki-fab img { pointer-events: none; -webkit-user-drag: none; }
 .ki-fab:focus-visible { outline: 3px solid var(--bs-primary, #446e88); outline-offset: 3px; }
-.ki-fab img { display: block; width: 100%; height: 100%; }
+.ki-fab img { display: block; width: 100%; height: 100%; filter: drop-shadow(0 3px 5px rgba(0, 0, 0, .25)); }
 .ki-fab-open .ki-fab { display: none; }
 
 /* Auf der Chat-Seite selbst keinen zweiten Chat anbieten */
@@ -63,7 +64,7 @@ body:has(.ki-page) .ki-panel { display: none !important; }
     background: var(--bs-primary, #446e88);
     color: #fff;
 }
-.ki-panel-head img { width: 38px; height: 38px; border-radius: 50%; background: #fff; }
+.ki-panel-head img { width: 38px; height: 38px; }
 .ki-panel-head .ki-title { flex: 1; line-height: 1.2; }
 .ki-panel-head .ki-title small { display: block; opacity: .85; font-size: .78em; }
 .ki-panel-head a, .ki-panel-head button { color: #fff; background: none; border: 0; padding: 6px; font-size: 18px; line-height: 1; opacity: .9; }

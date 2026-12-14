@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Uffi">
   <!-- Chat-Bot Uffi als kleiner Löwe (seit 14.12.2026, dieselbe Figur wie im Kinder-Audioguide, modules/audioguide/resources/uffi-loewe.svg),
-       auf dem stahlblauen Kreis des bisherigen Avatars; eigene Figur der Plattform, kein Nachbau des Stadtwappens -->
-  <circle cx="100" cy="100" r="100" fill="#446e88"/>
-  <g transform="translate(100 103) scale(.96) translate(-100 -101)">
+       ohne Hintergrund (Wunsch Nutzer 14.12.); eigene Figur der Plattform, kein Nachbau des Stadtwappens -->
+  <g transform="translate(100 100) scale(1.08) translate(-100 -101)">
   <!-- Mähne -->
   <circle cx="160.0" cy="108.0" r="24" fill="#e89e27"/><circle cx="154.1" cy="134.0" r="24" fill="#d98a1c"/><circle cx="137.4" cy="154.9" r="24" fill="#e89e27"/><circle cx="113.4" cy="166.5" r="24" fill="#d98a1c"/><circle cx="86.6" cy="166.5" r="24" fill="#e89e27"/><circle cx="62.6" cy="154.9" r="24" fill="#d98a1c"/><circle cx="45.9" cy="134.0" r="24" fill="#e89e27"/><circle cx="40.0" cy="108.0" r="24" fill="#d98a1c"/><circle cx="45.9" cy="82.0" r="24" fill="#e89e27"/><circle cx="62.6" cy="61.1" r="24" fill="#d98a1c"/><circle cx="86.6" cy="49.5" r="24" fill="#e89e27"/><circle cx="113.4" cy="49.5" r="24" fill="#d98a1c"/><circle cx="137.4" cy="61.1" r="24" fill="#e89e27"/><circle cx="154.1" cy="82.0" r="24" fill="#d98a1c"/>
   <circle cx="100" cy="108" r="62" fill="#e89e27"/>
