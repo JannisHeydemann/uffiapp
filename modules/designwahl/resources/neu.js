@@ -33,11 +33,10 @@
         }
     }
 
+    // Anrede ohne Komma am Ende (Wunsch Nutzer 14.12.2026); Schlüssel bleiben, damit die Übersetzungen greifen
     function gruss(h) {
-        if (h < 5) return t('Gute Nacht,');
-        if (h < 11) return t('Guten Morgen,');
-        if (h < 18) return t('Hallo,');
-        return t('Guten Abend,');
+        var g = h < 5 ? t('Gute Nacht,') : h < 11 ? t('Guten Morgen,') : h < 18 ? t('Hallo,') : t('Guten Abend,');
+        return g.replace(/\s*[,،，]\s*$/, '');
     }
 
     // Wettersymbole (24×24, Linien in Textfarbe)
