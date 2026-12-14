@@ -8,7 +8,7 @@ return [
     'Anhang (PDF)' => 'Додаток (PDF)',
     'Bei Heimat-Info' => 'На Heimat-Info',
     'bis {bis}' => 'до {bis}',
-    'Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffi-App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.' => 'Ці дописи публікують громади та їхні об’єднання на Heimat-Info. Uffi-App показує заголовок, дату й короткий уривок та посилається на оригінал.',
+    'Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffni.App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.' => 'Ці дописи публікують громади та їхні об’єднання на Heimat-Info. Uffni.App показує заголовок, дату й короткий уривок та посилається на оригінал.',
     'Die Beiträge werden gerade zum ersten Mal abgerufen. Schau bitte gleich noch einmal vorbei.' => 'Дописи завантажуються вперше. Будь ласка, загляньте трохи згодом.',
     'Die Gemeinden' => 'Громади',
     'Filter' => 'Фільтр',

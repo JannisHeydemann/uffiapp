@@ -8,7 +8,7 @@ return [
     'Anhang (PDF)' => 'Attachment (PDF)',
     'Bei Heimat-Info' => 'On Heimat-Info',
     'bis {bis}' => 'until {bis}',
-    'Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffi-App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.' => 'The municipalities and their clubs publish these posts on Heimat-Info. The Uffi-App shows the title, date and a short excerpt and links to the original.',
+    'Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffni.App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.' => 'The municipalities and their clubs publish these posts on Heimat-Info. The Uffni.App shows the title, date and a short excerpt and links to the original.',
     'Die Beiträge werden gerade zum ersten Mal abgerufen. Schau bitte gleich noch einmal vorbei.' => 'The posts are being fetched for the first time. Please check back in a moment.',
     'Die Gemeinden' => 'The municipalities',
     'Filter' => 'Filter',

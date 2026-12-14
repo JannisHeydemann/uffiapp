@@ -8,7 +8,7 @@ return [
     'Anhang (PDF)' => 'Ek (PDF)',
     'Bei Heimat-Info' => 'Heimat-Info\'da',
     'bis {bis}' => '{bis} tarihine kadar',
-    'Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffi-App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.' => 'Bu gönderileri belediyeler ve dernekleri Heimat-Info\'da yayınlar. Uffi-App başlığı, tarihi ve kısa bir özeti gösterir ve orijinaline bağlantı verir.',
+    'Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffni.App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.' => 'Bu gönderileri belediyeler ve dernekleri Heimat-Info\'da yayınlar. Uffni.App başlığı, tarihi ve kısa bir özeti gösterir ve orijinaline bağlantı verir.',
     'Die Beiträge werden gerade zum ersten Mal abgerufen. Schau bitte gleich noch einmal vorbei.' => 'Gönderiler ilk kez alınıyor. Lütfen birazdan tekrar bakın.',
     'Die Gemeinden' => 'Belediyeler',
     'Filter' => 'Filtre',

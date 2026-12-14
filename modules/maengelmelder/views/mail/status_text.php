@@ -40,5 +40,5 @@ $t = fn($s, $p = []) => Yii::t('MaengelmelderModule.base', $s, $p);
 
 
 --
-<?= $t('Uffi-App – Bürgerplattform der Bürgerliste Uffenheim e. V., kein Angebot der Stadt Uffenheim.') ?>
+<?= $t('Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V., kein Angebot der Stadt Uffenheim.') ?>
 

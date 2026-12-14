@@ -64,7 +64,7 @@ $punkte = fn(array $zeilen) => '<ul>' . implode('', array_map(fn($z) => '<li>' .
             <?= $punkte([
                 $t('Einträge sehen nur Mitglieder dieses Bereichs. Angezeigt werden dein Name, der Ortsteil und dein Text.'),
                 $t('Einträge laufen nach {n} Tagen ab und werden {m} Tage danach automatisch gelöscht. Du kannst sie jederzeit selbst löschen.', ['n' => $modul->laufzeitTage, 'm' => $modul->loeschenNachTagen]),
-                $t('Nachrichten laufen über die persönlichen Nachrichten der Uffi-App und sind nur für euch beide sichtbar.'),
+                $t('Nachrichten laufen über die persönlichen Nachrichten der Uffni.App und sind nur für euch beide sichtbar.'),
             ]) ?>
         </section>
     </div>

@@ -1,4 +1,31 @@
 {
+    "name-uffni-app": {
+        "en": {
+            "titel": "New spelling: Uffni.App",
+            "text": "The platform is now spelled Uffni.App. The address, your account and all content stay the same. If you've already added it to your home screen, it may still show the old name until you add the icon again.",
+            "quelle": "a3843ac8c5b5783e64a0a0b00aa6fdbb8af1cd94"
+        },
+        "uk": {
+            "titel": "Нове написання: Uffni.App",
+            "text": "Платформа тепер пишеться Uffni.App. Адреса, обліковий запис і вміст залишаються тими самими. Якщо ти вже додав(ла) її на головний екран, там, можливо, ще буде стара назва, доки ти знову не додаси значок.",
+            "quelle": "a3843ac8c5b5783e64a0a0b00aa6fdbb8af1cd94"
+        },
+        "ar": {
+            "titel": "كتابة جديدة للاسم: Uffni.App",
+            "text": "أصبح اسم المنصة يُكتب الآن Uffni.App. العنوان والحساب والمحتوى تبقى كما هي. إذا كنت قد أضفتها إلى الشاشة الرئيسية، فقد يظهر هناك الاسم القديم إلى أن تضيف الأيقونة من جديد.",
+            "quelle": "a3843ac8c5b5783e64a0a0b00aa6fdbb8af1cd94"
+        },
+        "tr": {
+            "titel": "Yeni yazım şekli: Uffni.App",
+            "text": "Platformun adı artık Uffni.App şeklinde yazılıyor. Adres, hesap ve içerikler aynı kalıyor. Platformu zaten ana ekranına eklediysen, simgeyi yeniden ekleyene kadar orada eski ad görünmeye devam edebilir.",
+            "quelle": "a3843ac8c5b5783e64a0a0b00aa6fdbb8af1cd94"
+        },
+        "ru": {
+            "titel": "Новое написание: Uffni.App",
+            "text": "Теперь платформа пишется Uffni.App. Адрес, аккаунт и содержимое остаются прежними. Если ты уже добавил(а) её на главный экран, там, возможно, ещё будет отображаться старое название, пока ты не добавишь значок заново.",
+            "quelle": "a3843ac8c5b5783e64a0a0b00aa6fdbb8af1cd94"
+        }
+    },
     "uffi-loewe": {
         "en": {
             "titel": "Uffi is now a little lion",

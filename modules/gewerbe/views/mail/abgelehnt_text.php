@@ -13,7 +13,7 @@ $t = fn($s, $p = []) => Yii::t('GewerbeModule.base', $s, $p);
 <?= $t('Hallo {name},', ['name' => $name]) ?>
 
 
-<?= $t('dein Beitrag für „{name}“ in der Uffi-App wurde geprüft und nicht veröffentlicht.', ['name' => $beitrag->betrieb->name]) ?>
+<?= $t('dein Beitrag für „{name}“ in der Uffni.App wurde geprüft und nicht veröffentlicht.', ['name' => $beitrag->betrieb->name]) ?>
 
 
 <?= $t('Begründung:') ?>
@@ -39,5 +39,5 @@ $t = fn($s, $p = []) => Yii::t('GewerbeModule.base', $s, $p);
 
 <?= $t('Viele Grüße') ?>
 
-<?= $t('Uffi-App – Bürgerplattform der Bürgerliste Uffenheim e. V.') ?>
+<?= $t('Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V.') ?>
 

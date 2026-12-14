@@ -89,7 +89,7 @@ class IndexController extends ContentContainerController
         $ende = $e->ende && $e->ende > $e->beginn ? $e->ende : date('Y-m-d H:i:s', strtotime($e->beginn) + 3600);
         $name = $this->module->gemeinden[$e->gemeinde][0] ?? $e->gemeinde;
         $zeilen = [
-            'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Uffi-App//Nachbargemeinden//DE', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
+            'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Uffni.App//Nachbargemeinden//DE', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
             'UID:' . $e->hi_id . '@nachbarn.rundumuffni.de',
             'DTSTAMP:' . gmdate('Ymd\THis\Z'),
             'DTSTART:' . $utc($e->beginn),

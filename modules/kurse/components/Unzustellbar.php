@@ -209,13 +209,13 @@ class Unzustellbar
                     : " und fragt nach der richtigen E-Mail-Adresse. Über diesen Link korrigiert ihr sie und schickt die Mail gleich erneut:\n")
                 . "$link\n\n"
                 . "Technische Meldung des Mailservers: " . mb_strimwidth($diagnose, 0, 300, '…') . "\n\n"
-                . "Diese Nachricht wurde automatisch von der Uffi-App verschickt.";
+                . "Diese Nachricht wurde automatisch von der Uffni.App verschickt.";
             $mailer = Yii::$app->mailer;
             $html = nl2br(\yii\helpers\Html::encode($text), false);
             $html = preg_replace('#https?://[^\s<]+#', '<a href="$0">$0</a>', $html);
             $html = $mailer->render('@humhub/views/mail/TextOnly', ['message' => $html], $mailer->htmlLayout);
             $mail = $mailer->compose()
-                ->setFrom([Yii::$app->settings->get('mailerSystemEmailAddress') => 'Uffi-App'])
+                ->setFrom([Yii::$app->settings->get('mailerSystemEmailAddress') => 'Uffni.App'])
                 ->setTo($kurs->kontakt_email)
                 ->setSubject("Mail nicht zugestellt: {$a->getKindName()} – {$kurs->titel}");
             $mail->getSymfonyEmail()->text($text)->html($html);

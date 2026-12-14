@@ -10,6 +10,9 @@
  * link   optional [Space-URL oder null, Route] für den Knopf „Ansehen“
  */
 return [
+    ['id' => 'name-uffni-app', 'datum' => '2026-12-14', 'art' => 'besser', 'popup' => false,
+        'titel' => 'Neue Schreibweise: Uffni.App',
+        'text' => 'Die Plattform schreibt sich jetzt Uffni.App. Adresse, Konto und Inhalte bleiben gleich. Hast du sie schon auf dem Startbildschirm, steht dort eventuell noch der alte Name, bis du das Symbol neu hinzufügst.'],
     ['id' => 'uffi-loewe', 'datum' => '2026-12-14', 'art' => 'besser', 'popup' => false,
         'titel' => 'Uffi ist jetzt ein kleiner Löwe',
         'text' => 'Unser KI-Assistent Uffi hat ein neues Gesicht: Unten rechts begrüßt dich jetzt ein kleiner Löwe mit grünem Blatt in der Mähne.'],

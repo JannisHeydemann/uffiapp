@@ -130,7 +130,7 @@ $terminText = function ($e) use ($f, $t, $zeit) {
 
             <section class="nb-info">
                 <h2><?= $t('Woher kommen die Inhalte?') ?></h2>
-                <p><?= $t('Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffi-App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.') ?>
+                <p><?= $t('Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffni.App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.') ?>
                     <?php if ($letzterAbruf): ?><?= $t('Stand: {zeit}', ['zeit' => $f->asDatetime($letzterAbruf, 'dd.MM.yyyy HH:mm')]) ?><?php endif ?></p>
             </section>
         </aside>
