@@ -3,16 +3,22 @@
 namespace humhub\modules\eilmeldung\controllers;
 
 use humhub\components\access\ControllerAccess;
-use humhub\components\Controller;
+use humhub\modules\content\components\ContentContainerController;
 use humhub\modules\eilmeldung\components\Versand;
 use humhub\modules\eilmeldung\models\Eilmeldung;
+use humhub\modules\space\models\Space;
 use Yii;
 use yii\web\ForbiddenHttpException;
 use yii\web\NotFoundHttpException;
 
-/** /eilmeldung/verwalten – Eilmeldung schreiben (Push an alle Empfänger) und beenden; nur Admins und Bauhof */
-class VerwaltenController extends Controller
+/**
+ * Eilmeldung schreiben (Push an alle Empfänger) und beenden; nur Gruppe „Eilmeldungen“. Läuft im Space
+ * „Rathaus Uffenheim“ (/s/rathaus-uffenheim/eilmeldung/verwalten), die alte Adresse /eilmeldung/verwalten leitet dorthin.
+ */
+class VerwaltenController extends ContentContainerController
 {
+    public $requireContainer = false;
+
     /** Wählbare Gültigkeit in Stunden */
     public const DAUER = [3, 6, 12, 24, 48, 72, 168];
 
@@ -23,10 +29,28 @@ class VerwaltenController extends Controller
 
     public function beforeAction($action)
     {
+        if (!parent::beforeAction($action)) {
+            return false;
+        }
         if (!$this->module->darfSchreiben(Yii::$app->user->getIdentity())) {
             throw new ForbiddenHttpException();
         }
-        return parent::beforeAction($action);
+        if ($this->contentContainer !== null && $this->contentContainer->url !== $this->module->spaceUrl) {
+            throw new NotFoundHttpException();
+        }
+        if ($this->contentContainer === null && ($space = Space::findOne(['url' => $this->module->spaceUrl])) !== null) {
+            $this->redirect($space->createUrl('/eilmeldung/verwalten/' . $action->id, Yii::$app->request->get()));
+            return false;
+        }
+        return true;
+    }
+
+    /** Adresse innerhalb des Rathaus-Space */
+    public function adresse(string $aktion, array $params = []): string
+    {
+        return $this->contentContainer !== null
+            ? $this->contentContainer->createUrl('/eilmeldung/verwalten/' . $aktion, $params)
+            : \yii\helpers\Url::to(array_merge(['/eilmeldung/verwalten/' . $aktion], $params));
     }
 
     public function actionIndex()
@@ -45,7 +69,7 @@ class VerwaltenController extends Controller
                 $this->view->success($n
                     ? Yii::t('EilmeldungModule.base', 'Eilmeldung veröffentlicht und als Push an {n} Konten geschickt.', ['n' => $n])
                     : Yii::t('EilmeldungModule.base', 'Eilmeldung veröffentlicht (ohne Push).'));
-                return $this->redirect(['index']);
+                return $this->redirect($this->adresse('index'));
             }
         }
         return $this->render('index', [
@@ -66,6 +90,6 @@ class VerwaltenController extends Controller
         $e->updateAttributes(['beendet_am' => date('Y-m-d H:i:s')]);
         Versand::geaendert();
         $this->view->success(Yii::t('EilmeldungModule.base', 'Eilmeldung beendet.'));
-        return $this->redirect(['index']);
+        return $this->redirect($this->adresse('index'));
     }
 }

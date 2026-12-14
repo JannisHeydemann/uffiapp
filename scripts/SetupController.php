@@ -1812,6 +1812,53 @@ class SetupController extends Controller
     }
 
     /**
+     * Gruppe „Eilmeldungen“ (Recht, im Space „Rathaus Uffenheim“ Eilmeldungen zu schreiben) anlegen und Mitglieder
+     * eintragen: setup/eilmeldung-gruppe [benutzernamen, Komma] [admins=1]. admins=1 trägt alle System-Admins ein.
+     * Idempotent; entfernt niemanden. Neue Gruppe → „Mitglieder“ verbergen wie bei setup/mitglieder.
+     */
+    public function actionEilmeldungGruppe($benutzer = '', $admins = 1)
+    {
+        $name = Yii::$app->getModule('eilmeldung')->gruppe;
+        $group = \humhub\modules\user\models\Group::findOne(['name' => $name]);
+        if ($group === null) {
+            $group = new \humhub\modules\user\models\Group();
+            $group->name = $name;
+            $group->description = 'Dürfen im Space „Rathaus Uffenheim“ Eilmeldungen schreiben (Startseite + Push an alle).';
+            $group->show_at_registration = 0;
+            $group->show_at_directory = 0;
+            if (!$group->save()) {
+                $this->stderr('Gruppe: ' . json_encode($group->getErrors()) . "\n");
+                return ExitCode::UNSPECIFIED_ERROR;
+            }
+            Yii::$app->user->permissionManager->setGroupState($group->id, new \humhub\modules\user\permissions\PeopleAccess(),
+                \humhub\libs\BasePermission::STATE_DENY);
+            $this->stdout("+ Gruppe $name (id {$group->id}), „Mitglieder“ verborgen\n");
+        }
+        $konten = [];
+        if ($admins) {
+            $konten = User::find()->active()->andWhere(['id' => (new \yii\db\Query())->select('user_id')->from('group_user')
+                ->where(['group_id' => \humhub\modules\user\models\Group::getAdminGroupId()])])->all();
+        }
+        foreach (array_filter(array_map('trim', explode(',', $benutzer))) as $u) {
+            $konto = User::findOne(['username' => $u]);
+            if ($konto === null) {
+                $this->stderr("Konto $u nicht gefunden\n");
+                return ExitCode::DATAERR;
+            }
+            $konten[] = $konto;
+        }
+        foreach ($konten as $konto) {
+            if (!$group->isMember($konto)) {
+                $group->addUser($konto);
+                $this->stdout("+ {$konto->username}\n");
+            }
+        }
+        Yii::$app->cache->flush();
+        $this->stdout("Gruppe $name: " . $group->getGroupUsers()->count() . " Mitglieder\n");
+        return ExitCode::OK;
+    }
+
+    /**
      * Benachrichtigungen über neue Beiträge (Push, Glocke, Mail) standardmäßig nur aus „Rathaus Uffenheim“:
      * setup/push-rathaus
      * Setzt die Standard-Spaces auf Rathaus und alle Konten auf diesen Standard zurück (eigene Space-Auswahl

@@ -14,8 +14,7 @@ use yii\helpers\Html;
 $this->title = Yii::t('EilmeldungModule.base', 'Eilmeldung schreiben');
 $t = fn($s, $p = []) => Yii::t('EilmeldungModule.base', $s, $p);
 ?>
-<div class="container">
-    <div class="panel panel-default">
+<div class="panel panel-default">
         <div class="panel-heading"><strong><?= Html::encode($this->title) ?></strong>
             <?= Html::a($t('Alle Eilmeldungen'), ['/eilmeldung/index'], ['class' => 'float-end pull-right small']) ?></div>
         <div class="panel-body">
@@ -23,7 +22,7 @@ $t = fn($s, $p = []) => Yii::t('EilmeldungModule.base', $s, $p);
             <?php if ($module->empfaenger !== null): ?>
                 <p class="alert alert-info"><?= $t('Testbetrieb: Die Push-Nachricht geht vorerst nur an {liste}.', ['liste' => Html::encode(implode(', ', $module->empfaenger))]) ?></p>
             <?php endif ?>
-            <?= Html::beginForm(['index'], 'post') ?>
+            <?= Html::beginForm($this->context->adresse('index'), 'post') ?>
             <div class="mb-3 form-group">
                 <label class="control-label" for="em-art"><?= $model->getAttributeLabel('art') ?></label>
                 <?= Html::activeDropDownList($model, 'art', array_map(fn($k) => $module->artName($k), array_combine(Module::artenVonHand(), Module::artenVonHand())), ['class' => 'form-control form-select', 'id' => 'em-art']) ?>
@@ -58,7 +57,7 @@ $t = fn($s, $p = []) => Yii::t('EilmeldungModule.base', $s, $p);
                             <?= Html::encode($module->artName($e->art) . ': ' . $e->titel) ?>
                             <span class="text-muted small">(<?= Html::encode($t('bis {zeit}', ['zeit' => date('j.n., G:i', strtotime($e->gueltig_bis))]))
                                 . ($e->quelle === 'nina' ? ', NINA' : '') . ($e->empfaenger ? ', ' . Html::encode($t('Push an {n}', ['n' => $e->empfaenger])) : '') ?>)</span>
-                            <?= Html::beginForm(['beenden', 'id' => $e->id], 'post', ['style' => 'display:inline']) ?>
+                            <?= Html::beginForm($this->context->adresse('beenden', ['id' => $e->id]), 'post', ['style' => 'display:inline']) ?>
                             <button type="submit" class="btn btn-light btn-sm"><?= $t('Beenden') ?></button>
                             <?= Html::endForm() ?>
                         </li>
@@ -67,4 +66,3 @@ $t = fn($s, $p = []) => Yii::t('EilmeldungModule.base', $s, $p);
             <?php endif ?>
         </div>
     </div>
-</div>

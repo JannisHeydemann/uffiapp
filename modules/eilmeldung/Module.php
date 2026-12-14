@@ -18,8 +18,14 @@ class Module extends \humhub\components\Module
      */
     public ?array $empfaenger = null;
 
-    /** Wer Eilmeldungen von Hand schreiben darf: System-Admins und diese Gruppe (wie im Mängelmelder) */
-    public string $gruppe = 'Bauhof';
+    /**
+     * Wer Eilmeldungen von Hand schreiben darf: nur Mitglieder dieser Gruppe (seit 14.12.2026, vorher Admins + Bauhof).
+     * Anlegen/Mitglieder: scripts/run-setup.sh eilmeldung-gruppe <benutzernamen>
+     */
+    public string $gruppe = 'Eilmeldungen';
+
+    /** Space, in dessen Menü „Eilmeldungen“ steht (URL bleibt beim Umbenennen gleich) */
+    public string $spaceUrl = 'rathaus-uffenheim';
 
     /** Amtlicher Regionalschlüssel des Landkreises Neustadt a.d.Aisch-Bad Windsheim (NINA, Kreisebene) */
     public string $ars = '095750000000';
@@ -55,9 +61,6 @@ class Module extends \humhub\components\Module
     {
         if ($user === null) {
             return false;
-        }
-        if ($user->isSystemAdmin()) {
-            return true;
         }
         $g = Group::findOne(['name' => $this->gruppe]);
         return $g !== null && $g->isMember($user);

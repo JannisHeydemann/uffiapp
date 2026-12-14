@@ -5,7 +5,6 @@ namespace humhub\modules\eilmeldung;
 use humhub\modules\eilmeldung\widgets\Hinweis;
 use humhub\modules\ui\menu\MenuLink;
 use Yii;
-use yii\helpers\Url;
 
 class Events
 {
@@ -22,19 +21,20 @@ class Events
         }
     }
 
-    /** Konto → Eilmeldungen schreiben (nur Admins und Bauhof) */
-    public static function onAccountMenuInit($event)
+    /** Im Space „Rathaus Uffenheim“: Menüpunkt „Eilmeldungen“, nur für die Gruppe „Eilmeldungen“ */
+    public static function onSpaceMenuInit($event)
     {
         try {
-            if (!Yii::$app->getModule('eilmeldung')->darfSchreiben(Yii::$app->user->getIdentity())) {
+            $modul = Yii::$app->getModule('eilmeldung');
+            if ($event->sender->space->url !== $modul->spaceUrl || !$modul->darfSchreiben(Yii::$app->user->getIdentity())) {
                 return;
             }
             $event->sender->addEntry(new MenuLink([
                 'label' => Yii::t('EilmeldungModule.base', 'Eilmeldungen'),
-                'url' => Url::to(['/eilmeldung/verwalten']),
+                'url' => $event->sender->space->createUrl('/eilmeldung/verwalten/index'),
                 'icon' => 'exclamation-triangle',
-                'sortOrder' => 460,
-                'isActive' => Yii::$app->controller->module && Yii::$app->controller->module->id === 'eilmeldung',
+                'sortOrder' => 70,
+                'isActive' => Yii::$app->controller?->module?->id === 'eilmeldung' && Yii::$app->controller?->id === 'verwalten',
             ]));
         } catch (\Throwable $e) {
             Yii::error($e);

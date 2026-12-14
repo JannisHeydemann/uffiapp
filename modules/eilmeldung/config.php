@@ -2,7 +2,7 @@
 
 use humhub\modules\dashboard\widgets\DashboardContent;
 use humhub\modules\eilmeldung\Events;
-use humhub\modules\user\widgets\AccountMenu;
+use humhub\modules\space\widgets\Menu;
 use yii\base\Widget;
 
 return [
@@ -14,6 +14,6 @@ return [
     ],
     'events' => [
         ['class' => DashboardContent::class, 'event' => Widget::EVENT_BEFORE_RUN, 'callback' => [Events::class, 'onDashboardContentBeforeRun']],
-        ['class' => AccountMenu::class, 'event' => AccountMenu::EVENT_INIT, 'callback' => [Events::class, 'onAccountMenuInit']],
+        ['class' => Menu::class, 'event' => Menu::EVENT_INIT, 'callback' => [Events::class, 'onSpaceMenuInit']],
     ],
 ];
