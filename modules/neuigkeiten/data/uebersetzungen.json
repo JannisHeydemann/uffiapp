@@ -56,28 +56,28 @@
     "app-icon-blatt-am-bogen": {
         "en": {
             "titel": "New app icon",
-            "text": "The Uffi-App icon has a fresh new look: the green arc around the u now grows into a leaf. If you already have the app on your home screen, you might still see the old icon there until you add it again.",
-            "quelle": "573c69a87c3914bbcdee36d31f36be6f7afda386"
+            "text": "The Uffni.App icon has a fresh new look: the green arc around the u now grows into a leaf. If you already have the app on your home screen, you might still see the old icon there until you add it again.",
+            "quelle": "ec9473a97da2492d7b72288cdd6788fe1585f955"
         },
         "uk": {
             "titel": "Нова іконка застосунку",
-            "text": "Іконка Uffi-App має новий вигляд: зелена дуга навколо літери u тепер переходить у листок. Якщо ти вже додав(ла) застосунок на головний екран, там, можливо, ще певний час буде стара іконка, доки ти не додаси його знову.",
-            "quelle": "573c69a87c3914bbcdee36d31f36be6f7afda386"
+            "text": "Іконка Uffni.App має новий вигляд: зелена дуга навколо літери u тепер переходить у листок. Якщо ти вже додав(ла) застосунок на головний екран, там, можливо, ще певний час буде стара іконка, доки ти не додаси його знову.",
+            "quelle": "ec9473a97da2492d7b72288cdd6788fe1585f955"
         },
         "ar": {
             "titel": "أيقونة جديدة للتطبيق",
-            "text": "أصبح لأيقونة تطبيق Uffi مظهر جديد: القوس الأخضر حول حرف u صار الآن يتحوّل إلى ورقة شجر. إذا كنت قد أضفت التطبيق إلى الشاشة الرئيسية، فقد تبقى الأيقونة القديمة ظاهرة هناك إلى أن تضيفه من جديد.",
-            "quelle": "573c69a87c3914bbcdee36d31f36be6f7afda386"
+            "text": "أصبح لأيقونة Uffni.App مظهر جديد: القوس الأخضر حول حرف u صار الآن يتحوّل إلى ورقة شجر. إذا كنت قد أضفت التطبيق إلى الشاشة الرئيسية، فقد تبقى الأيقونة القديمة ظاهرة هناك إلى أن تضيفه من جديد.",
+            "quelle": "ec9473a97da2492d7b72288cdd6788fe1585f955"
         },
         "tr": {
             "titel": "Yeni uygulama simgesi",
-            "text": "Uffi-App'in simgesi yeni bir görünüme kavuştu: u harfinin etrafındaki yeşil yay artık bir yaprağa dönüşüyor. Uygulamayı ana ekranına zaten eklediysen, onu yeniden ekleyene kadar orada eski simgeyi görmeye devam edebilirsin.",
-            "quelle": "573c69a87c3914bbcdee36d31f36be6f7afda386"
+            "text": "Uffni.App'in simgesi yeni bir görünüme kavuştu: u harfinin etrafındaki yeşil yay artık bir yaprağa dönüşüyor. Uygulamayı ana ekranına zaten eklediysen, onu yeniden ekleyene kadar orada eski simgeyi görmeye devam edebilirsin.",
+            "quelle": "ec9473a97da2492d7b72288cdd6788fe1585f955"
         },
         "ru": {
             "titel": "Новый значок приложения",
-            "text": "У значка Uffi-App новый вид: зелёная дуга вокруг буквы «u» теперь перетекает в листок. Если ты уже добавил(а) приложение на главный экран, там, возможно, ещё какое-то время будет старый значок — пока ты не добавишь приложение заново.",
-            "quelle": "573c69a87c3914bbcdee36d31f36be6f7afda386"
+            "text": "У значка Uffni.App новый вид: зелёная дуга вокруг буквы «u» теперь перетекает в листок. Если ты уже добавил(а) приложение на главный экран, там, возможно, ещё какое-то время будет старый значок — пока ты не добавишь приложение заново.",
+            "quelle": "ec9473a97da2492d7b72288cdd6788fe1585f955"
         }
     },
     "maengel-buergermeldung": {
@@ -1028,28 +1028,28 @@
     "app-anmeldung-wieder": {
         "en": {
             "titel": "Logging in via the HumHub app works again",
-            "text": "If you logged in via the official HumHub app, you may recently have seen only a white screen or a message saying the address wasn’t accepted. That’s fixed now – the app connects to Rund um Uffni again.",
-            "quelle": "148e4cc287129074703d4d4e6621fc2c7cfeed21"
+            "text": "If you logged in via the official HumHub app, you may recently have seen only a white screen or a message saying the address wasn’t accepted. That’s fixed now – the app connects to the Uffni.App again.",
+            "quelle": "34140de421561cba82cc1ab6c66a1c9988d62fa0"
         },
         "uk": {
             "titel": "Вхід через застосунок HumHub знову працює",
-            "text": "Ті, хто входить через офіційний застосунок HumHub, останнім часом бачили лише білий екран або повідомлення, що адреса не приймається. Це виправлено — тепер застосунок знову підключається до Rund um Uffni.",
-            "quelle": "148e4cc287129074703d4d4e6621fc2c7cfeed21"
+            "text": "Ті, хто входить через офіційний застосунок HumHub, останнім часом бачили лише білий екран або повідомлення, що адреса не приймається. Це виправлено — тепер застосунок знову підключається до Uffni.App.",
+            "quelle": "34140de421561cba82cc1ab6c66a1c9988d62fa0"
         },
         "ar": {
             "titel": "تسجيل الدخول عبر تطبيق HumHub صار يشتغل من جديد",
-            "text": "أي شخص كان يسجّل الدخول عبر تطبيق HumHub الرسمي، كان يظهر له مؤخرًا فقط شاشة بيضاء أو رسالة تقول إن العنوان غير مقبول. تم إصلاح هذا الآن – التطبيق صار يتصل من جديد بـ Rund um Uffni.",
-            "quelle": "148e4cc287129074703d4d4e6621fc2c7cfeed21"
+            "text": "أي شخص كان يسجّل الدخول عبر تطبيق HumHub الرسمي، كان يظهر له مؤخرًا فقط شاشة بيضاء أو رسالة تقول إن العنوان غير مقبول. تم إصلاح هذا الآن – التطبيق صار يتصل من جديد بـ Uffni.App.",
+            "quelle": "34140de421561cba82cc1ab6c66a1c9988d62fa0"
         },
         "tr": {
             "titel": "HumHub uygulaması üzerinden giriş yine çalışıyor",
-            "text": "Resmi HumHub uygulaması üzerinden giriş yapmaya çalışanlar son zamanlarda sadece beyaz bir ekran ya da adresin kabul edilmediğine dair bir mesaj görüyordu. Bu sorun giderildi – uygulama artık yeniden Rund um Uffni’ye bağlanıyor.",
-            "quelle": "148e4cc287129074703d4d4e6621fc2c7cfeed21"
+            "text": "Resmi HumHub uygulaması üzerinden giriş yapmaya çalışanlar son zamanlarda sadece beyaz bir ekran ya da adresin kabul edilmediğine dair bir mesaj görüyordu. Bu sorun giderildi – uygulama artık yeniden Uffni.App'e bağlanıyor.",
+            "quelle": "34140de421561cba82cc1ab6c66a1c9988d62fa0"
         },
         "ru": {
             "titel": "Вход через приложение HumHub снова работает",
-            "text": "У тех, кто входил через официальное приложение HumHub, в последнее время появлялся только белый экран или сообщение, что адрес не принимается. Это исправлено — приложение снова подключается к Rund um Uffni.",
-            "quelle": "148e4cc287129074703d4d4e6621fc2c7cfeed21"
+            "text": "У тех, кто входил через официальное приложение HumHub, в последнее время появлялся только белый экран или сообщение, что адрес не принимается. Это исправлено — приложение снова подключается к Uffni.App.",
+            "quelle": "34140de421561cba82cc1ab6c66a1c9988d62fa0"
         }
     },
     "maengel-stadtgebiet": {
@@ -1864,29 +1864,29 @@
     },
     "leichte-sprache": {
         "en": {
-            "titel": "Rund um Uffni in Easy Language",
+            "titel": "The Uffni.App in Easy Language",
             "text": "A short explanation of the platform in Easy Language: what you can do here, how you get an account and where you can find help. Link in the footer.",
-            "quelle": "c5b914aaf487dd8eedfadba455b19c56509b31b3"
+            "quelle": "238f1b466fc6460b52421ff81809b8fad44e9ef5"
         },
         "uk": {
-            "titel": "Rund um Uffni у простій мові",
+            "titel": "Uffni.App у простій мові",
             "text": "Коротке пояснення платформи простою мовою: що ти можеш тут робити, як отримати обліковий запис і де знайти допомогу. Посилання внизу сторінки.",
-            "quelle": "c5b914aaf487dd8eedfadba455b19c56509b31b3"
+            "quelle": "238f1b466fc6460b52421ff81809b8fad44e9ef5"
         },
         "ar": {
-            "titel": "Rund um Uffni بلغة سهلة",
+            "titel": "Uffni.App بلغة سهلة",
             "text": "شرح قصير للمنصّة بلغة سهلة: ماذا يمكنك أن تفعل هنا، وكيف تحصل على حساب، وأين تجد المساعدة. الرابط موجود في أسفل الصفحة.",
-            "quelle": "c5b914aaf487dd8eedfadba455b19c56509b31b3"
+            "quelle": "238f1b466fc6460b52421ff81809b8fad44e9ef5"
         },
         "tr": {
-            "titel": "Rund um Uffni Leichter Sprache'de",
+            "titel": "Leichter Sprache'de (kolay dilde) Uffni.App",
             "text": "Platform hakkında Leichter Sprache'de kısa bir açıklama: burada neler yapabileceğini, nasıl bir hesap alabileceğini ve nereden yardım bulabileceğini öğreneceksin. Bağlantı altbilgide (Fußzeile).",
-            "quelle": "c5b914aaf487dd8eedfadba455b19c56509b31b3"
+            "quelle": "238f1b466fc6460b52421ff81809b8fad44e9ef5"
         },
         "ru": {
-            "titel": "Rund um Uffni на простом языке",
+            "titel": "Uffni.App на простом языке",
             "text": "Краткое объяснение платформы на простом языке: что ты здесь можешь делать, как получить аккаунт и где найти помощь. Ссылка в нижнем колонтитуле.",
-            "quelle": "c5b914aaf487dd8eedfadba455b19c56509b31b3"
+            "quelle": "238f1b466fc6460b52421ff81809b8fad44e9ef5"
         }
     },
     "tastatur-zoom": {
@@ -2108,55 +2108,55 @@
     "webapp-empfehlung": {
         "en": {
             "titel": "Now as a web app on your phone",
-            "text": "We now recommend using Rund um Uffni on your phone as a web app on your home screen, instead of the app \"HumHub\", which doesn't run reliably for us yet. The guide shows you how to create the icon – push notifications and the number on the icon are available there too.",
-            "quelle": "149316363a7a3f922e3dedc74f4e5e7b8ea52d8e"
+            "text": "We now recommend using the Uffni.App on your phone as a web app on your home screen, instead of the app \"HumHub\", which doesn't run reliably for us yet. The guide shows you how to create the icon – push notifications and the number on the icon are available there too.",
+            "quelle": "1019d17177bb82a9b886f5a3a08394179af0bd7c"
         },
         "uk": {
             "titel": "На телефоні тепер як веб-застосунок",
-            "text": "Тепер ми радимо користуватися Rund um Uffni на телефоні як веб-застосунком на головному екрані замість застосунку «HumHub», який у нас ще не працює надійно. В інструкції показано, як створити значок – push-сповіщення та цифра на значку там теж є.",
-            "quelle": "149316363a7a3f922e3dedc74f4e5e7b8ea52d8e"
+            "text": "Тепер ми радимо користуватися Uffni.App на телефоні як веб-застосунком на головному екрані замість застосунку «HumHub», який у нас ще не працює надійно. В інструкції показано, як створити значок – push-сповіщення та цифра на значку там теж є.",
+            "quelle": "1019d17177bb82a9b886f5a3a08394179af0bd7c"
         },
         "ar": {
             "titel": "على الهاتف الآن كتطبيق ويب",
-            "text": "ننصحك باستخدام «رُوند أُم أُفني» على الهاتف الآن كتطبيق ويب على شاشة البداية، بدلاً من تطبيق «HumHub» الذي لا يعمل لدينا بشكل موثوق بعد. يوضح الدليل كيفية إنشاء الأيقونة – وستحصل هناك أيضاً على إشعارات الدفع والرقم الظاهر على الأيقونة.",
-            "quelle": "149316363a7a3f922e3dedc74f4e5e7b8ea52d8e"
+            "text": "ننصحك باستخدام Uffni.App على الهاتف الآن كتطبيق ويب على شاشة البداية، بدلاً من تطبيق «HumHub» الذي لا يعمل لدينا بشكل موثوق بعد. يوضح الدليل كيفية إنشاء الأيقونة – وستحصل هناك أيضاً على إشعارات الدفع والرقم الظاهر على الأيقونة.",
+            "quelle": "1019d17177bb82a9b886f5a3a08394179af0bd7c"
         },
         "tr": {
-            "titel": "Am Handy jetzt als Web-App",
-            "text": "Wir empfehlen dir, Rund um Uffni am Handy jetzt als Web-App auf dem Startbildschirm zu nutzen, statt der App „HumHub“, die bei uns noch nicht zuverlässig läuft. Die Anleitung zeigt dir, wie du das Symbol anlegst – Push-Nachrichten und die Zahl am Symbol gibt es dort auch.",
-            "quelle": "149316363a7a3f922e3dedc74f4e5e7b8ea52d8e"
+            "titel": "Telefonda artık web uygulaması olarak",
+            "text": "Uffni.App'i telefonda artık „HumHub“ uygulaması yerine ana ekranda web uygulaması olarak kullanmanı öneriyoruz; „HumHub“ uygulaması bizde henüz güvenilir çalışmıyor. Kılavuz, simgeyi nasıl ekleyeceğini gösteriyor – anlık bildirimler ve simgedeki sayı orada da var.",
+            "quelle": "1019d17177bb82a9b886f5a3a08394179af0bd7c"
         },
         "ru": {
             "titel": "На телефоне теперь как веб-приложение",
-            "text": "Мы рекомендуем использовать Rund um Uffni на телефоне теперь как веб-приложение на главном экране вместо приложения „HumHub“, которое у нас пока работает не всегда стабильно. В инструкции показано, как создать значок – push-уведомления и число на значке тоже там есть.",
-            "quelle": "149316363a7a3f922e3dedc74f4e5e7b8ea52d8e"
+            "text": "Мы рекомендуем использовать Uffni.App на телефоне теперь как веб-приложение на главном экране вместо приложения „HumHub“, которое у нас пока работает не всегда стабильно. В инструкции показано, как создать значок – push-уведомления и число на значке тоже там есть.",
+            "quelle": "1019d17177bb82a9b886f5a3a08394179af0bd7c"
         }
     },
     "webapp-zahl": {
         "en": {
             "titel": "Number on the icon now also in the web app",
-            "text": "If you use Rund um Uffni as an icon on your home screen instead of the \"HumHub\" app, the icon now shows the number of your new notifications and messages. It updates with every push notification and adjusts as soon as you open the page.",
-            "quelle": "2307df8517f8b315f4a1423cc15e3bf0e3bc7643"
+            "text": "If you use the Uffni.App as an icon on your home screen instead of the \"HumHub\" app, the icon now shows the number of your new notifications and messages. It updates with every push notification and adjusts as soon as you open the page.",
+            "quelle": "70629c172ea7248616c967eec1a1f86dbe6eecf1"
         },
         "uk": {
             "titel": "Число на іконці також у веб-застосунку",
-            "text": "Якщо ти використовуєш «Rund um Uffni» як іконку на головному екрані замість застосунку «HumHub», іконка тепер показує кількість твоїх нових сповіщень і повідомлень. Число з'являється разом із кожним push-повідомленням і оновлюється, щойно ти відкриваєш сторінку.",
-            "quelle": "2307df8517f8b315f4a1423cc15e3bf0e3bc7643"
+            "text": "Якщо ти використовуєш Uffni.App як іконку на головному екрані замість застосунку «HumHub», іконка тепер показує кількість твоїх нових сповіщень і повідомлень. Число з'являється разом із кожним push-повідомленням і оновлюється, щойно ти відкриваєш сторінку.",
+            "quelle": "70629c172ea7248616c967eec1a1f86dbe6eecf1"
         },
         "ar": {
             "titel": "الرقم على الأيقونة في تطبيق الويب أيضًا",
-            "text": "إذا كنت تستخدم «رund um Uffni» كأيقونة على شاشتك الرئيسية بدلاً من تطبيق „HumHub“، فإن الأيقونة تعرض الآن عدد إشعاراتك ورسائلك الجديدة. يظهر هذا الرقم مع كل إشعار فوري، ويتحدّث تلقائيًا بمجرد أن تفتح الصفحة.",
-            "quelle": "2307df8517f8b315f4a1423cc15e3bf0e3bc7643"
+            "text": "إذا كنت تستخدم Uffni.App كأيقونة على شاشتك الرئيسية بدلاً من تطبيق „HumHub“، فإن الأيقونة تعرض الآن عدد إشعاراتك ورسائلك الجديدة. يظهر هذا الرقم مع كل إشعار فوري، ويتحدّث تلقائيًا بمجرد أن تفتح الصفحة.",
+            "quelle": "70629c172ea7248616c967eec1a1f86dbe6eecf1"
         },
         "tr": {
             "titel": "Simgedeki sayı web uygulamasında da",
-            "text": "Rund um Uffni'yi „HumHub“ uygulaması yerine ana ekrandaki simge olarak kullanıyorsan, simge artık yeni bildirimlerinin ve mesajlarının sayısını gösteriyor. Sayı her push bildirimiyle gelir ve sayfayı açtığında güncellenir.",
-            "quelle": "2307df8517f8b315f4a1423cc15e3bf0e3bc7643"
+            "text": "Uffni.App'i „HumHub“ uygulaması yerine ana ekrandaki simge olarak kullanıyorsan, simge artık yeni bildirimlerinin ve mesajlarının sayısını gösteriyor. Sayı her push bildirimiyle gelir ve sayfayı açtığında güncellenir.",
+            "quelle": "70629c172ea7248616c967eec1a1f86dbe6eecf1"
         },
         "ru": {
             "titel": "Число на значке и в веб-приложении",
-            "text": "Если ты используешь Rund um Uffni как значок на домашнем экране вместо приложения «HumHub», значок теперь показывает число твоих новых уведомлений и сообщений. Оно приходит с каждым push-уведомлением и обновляется, как только ты открываешь страницу.",
-            "quelle": "2307df8517f8b315f4a1423cc15e3bf0e3bc7643"
+            "text": "Если ты используешь Uffni.App как значок на домашнем экране вместо приложения «HumHub», значок теперь показывает число твоих новых уведомлений и сообщений. Оно приходит с каждым push-уведомлением и обновляется, как только ты открываешь страницу.",
+            "quelle": "70629c172ea7248616c967eec1a1f86dbe6eecf1"
         }
     },
     "app-zahl-schneller": {
@@ -2216,28 +2216,28 @@
     "humhub-1-19": {
         "en": {
             "titel": "New version of the platform",
-            "text": "Rund um Uffni is now running on the new HumHub version 1.19. Little changes for you, everything stays where it is. Behind the scenes, the platform is now up to date and continues to receive security updates. If something seems strange to you, feel free to write about it under \"Ideen & Vorschläge\".",
-            "quelle": "8cdc4df5b8f67fcf61c4059c3228df7631976deb"
+            "text": "The Uffni.App is now running on the new HumHub version 1.19. Little changes for you, everything stays where it is. Behind the scenes, the platform is now up to date and continues to receive security updates. If something seems strange to you, feel free to write about it under \"Ideen & Vorschläge\".",
+            "quelle": "a7c21200100e00737985141624a863b2d72de7ca"
         },
         "uk": {
             "titel": "Нова версія платформи",
-            "text": "Rund um Uffni тепер працює на новій версії HumHub 1.19. Для тебе майже нічого не змінюється, усе залишається на своєму місці. У фоновому режимі платформа тепер на актуальному рівні та й надалі отримує оновлення безпеки. Якщо щось здається тобі дивним, пиши про це з радістю в розділі „Ідеї та пропозиції“.",
-            "quelle": "8cdc4df5b8f67fcf61c4059c3228df7631976deb"
+            "text": "Uffni.App тепер працює на новій версії HumHub 1.19. Для тебе майже нічого не змінюється, усе залишається на своєму місці. У фоновому режимі платформа тепер на актуальному рівні та й надалі отримує оновлення безпеки. Якщо щось здається тобі дивним, пиши про це з радістю в розділі „Ідеї та пропозиції“.",
+            "quelle": "a7c21200100e00737985141624a863b2d72de7ca"
         },
         "ar": {
             "titel": "نسخة جديدة من المنصة",
-            "text": "يعمل موقع «Rund um Uffni» الآن على النسخة الجديدة من HumHub 1.19. بالنسبة لك لن يتغيّر تقريبًا أي شيء، فكل شيء سيبقى في مكانه. وفي الخلفية أصبحت المنصة الآن على أحدث إصدار، وستستمر في الحصول على تحديثات الأمان. وإذا لاحظت شيئًا غريبًا، فاكتب لنا ذلك بكل سهولة تحت «Ideen & Vorschläge».",
-            "quelle": "8cdc4df5b8f67fcf61c4059c3228df7631976deb"
+            "text": "يعمل Uffni.App الآن على النسخة الجديدة من HumHub 1.19. بالنسبة لك لن يتغيّر تقريبًا أي شيء، فكل شيء سيبقى في مكانه. وفي الخلفية أصبحت المنصة الآن على أحدث إصدار، وستستمر في الحصول على تحديثات الأمان. وإذا لاحظت شيئًا غريبًا، فاكتب لنا ذلك بكل سهولة تحت «Ideen & Vorschläge».",
+            "quelle": "a7c21200100e00737985141624a863b2d72de7ca"
         },
         "tr": {
             "titel": "Yeni platform sürümü",
-            "text": "Rund um Uffni artık yeni HumHub sürümü 1.19 üzerinde çalışıyor. Senin için neredeyse hiçbir şey değişmiyor, her şey yerinde duruyor. Arka planda platform artık güncel durumda ve güvenlik güncellemeleri almaya devam ediyor. Bir şey tuhaf gelirse, „Ideen & Vorschläge“ altında bize yazmaktan çekinme.",
-            "quelle": "8cdc4df5b8f67fcf61c4059c3228df7631976deb"
+            "text": "Uffni.App artık yeni HumHub sürümü 1.19 üzerinde çalışıyor. Senin için neredeyse hiçbir şey değişmiyor, her şey yerinde duruyor. Arka planda platform artık güncel durumda ve güvenlik güncellemeleri almaya devam ediyor. Bir şey tuhaf gelirse, „Ideen & Vorschläge“ altında bize yazmaktan çekinme.",
+            "quelle": "a7c21200100e00737985141624a863b2d72de7ca"
         },
         "ru": {
             "titel": "Новая версия платформы",
-            "text": "Rund um Uffni теперь работает на новой версии HumHub 1.19. Для тебя почти ничего не меняется, всё остаётся на своих местах. Зато в фоне платформа теперь на актуальном уровне и продолжает получать обновления безопасности. Если что-то покажется тебе странным, напиши об этом, пожалуйста, в разделе „Ideen & Vorschläge“.",
-            "quelle": "8cdc4df5b8f67fcf61c4059c3228df7631976deb"
+            "text": "Uffni.App теперь работает на новой версии HumHub 1.19. Для тебя почти ничего не меняется, всё остаётся на своих местах. Зато в фоне платформа теперь на актуальном уровне и продолжает получать обновления безопасности. Если что-то покажется тебе странным, напиши об этом, пожалуйста, в разделе „Ideen & Vorschläge“.",
+            "quelle": "a7c21200100e00737985141624a863b2d72de7ca"
         }
     },
     "login-fenster-schliessen": {
@@ -2513,28 +2513,28 @@
     "app-blaue-flaeche": {
         "en": {
             "titel": "Tip for a blue screen in the app",
-            "text": "If the app \"HumHub\" shows only a blue area after a break, the problem lies with the app itself. The app instructions explain how you can use Rund um Uffni as an icon on your home screen instead until a new app version is available.",
-            "quelle": "b281dc17d4d2c64a10c812a23383f5e89af10b13"
+            "text": "If the app \"HumHub\" shows only a blue area after a break, the problem lies with the app itself. The app instructions explain how you can use the Uffni.App as an icon on your home screen instead until a new app version is available.",
+            "quelle": "01088402ebb07391a93906cbbe50e49030d7a608"
         },
         "uk": {
             "titel": "Порада щодо синьої поверхні в застосунку",
-            "text": "Якщо застосунок „HumHub“ після перерви показує лише синю поверхню, причина в самому застосунку. В інструкції до застосунку написано, як тимчасово користуватися Rund um Uffni, поки не вийде нова версія застосунку, — просто додай її як значок на головний екран.",
-            "quelle": "b281dc17d4d2c64a10c812a23383f5e89af10b13"
+            "text": "Якщо застосунок „HumHub“ після перерви показує лише синю поверхню, причина в самому застосунку. В інструкції до застосунку написано, як тимчасово користуватися Uffni.App, поки не вийде нова версія застосунку, — просто додай її як значок на головний екран.",
+            "quelle": "01088402ebb07391a93906cbbe50e49030d7a608"
         },
         "ar": {
             "titel": "نصيحة بخصوص المساحة الزرقاء في التطبيق",
-            "text": "إذا أظهر تطبيق „HumHub“ بعد استراحة مساحة زرقاء فقط، فالسبب يكمن في التطبيق نفسه. تشرح تعليمات التطبيق كيف يمكنك استخدام „Rund um Uffni“ كأيقونة على الشاشة الرئيسية حتى صدور إصدار جديد من التطبيق.",
-            "quelle": "b281dc17d4d2c64a10c812a23383f5e89af10b13"
+            "text": "إذا أظهر تطبيق „HumHub“ بعد استراحة مساحة زرقاء فقط، فالسبب يكمن في التطبيق نفسه. تشرح تعليمات التطبيق كيف يمكنك استخدام Uffni.App كأيقونة على الشاشة الرئيسية حتى صدور إصدار جديد من التطبيق.",
+            "quelle": "01088402ebb07391a93906cbbe50e49030d7a608"
         },
         "tr": {
             "titel": "Uygulamada mavi ekran için ipucu",
-            "text": "„HumHub“ uygulaması bir aradan sonra sadece mavi bir alan gösteriyorsa, bunun nedeni uygulamanın kendisidir. Uygulama kılavuzunda, yeni bir uygulama sürümü çıkana kadar Rund um Uffni'yi bunun yerine ana ekranda simge olarak nasıl kullanacağın anlatılıyor.",
-            "quelle": "b281dc17d4d2c64a10c812a23383f5e89af10b13"
+            "text": "„HumHub“ uygulaması bir aradan sonra sadece mavi bir alan gösteriyorsa, bunun nedeni uygulamanın kendisidir. Uygulama kılavuzunda, yeni bir uygulama sürümü çıkana kadar Uffni.App'i bunun yerine ana ekranda simge olarak nasıl kullanacağın anlatılıyor.",
+            "quelle": "01088402ebb07391a93906cbbe50e49030d7a608"
         },
         "ru": {
             "titel": "Совет при синем экране в приложении",
-            "text": "Если приложение «HumHub» после паузы показывает только синюю область, дело в самом приложении. В инструкции к приложению написано, как пользоваться «Rund um Uffni» до выхода новой версии приложения — в виде значка на главном экране.",
-            "quelle": "b281dc17d4d2c64a10c812a23383f5e89af10b13"
+            "text": "Если приложение «HumHub» после паузы показывает только синюю область, дело в самом приложении. В инструкции к приложению написано, как пользоваться Uffni.App до выхода новой версии приложения — в виде значка на главном экране.",
+            "quelle": "01088402ebb07391a93906cbbe50e49030d7a608"
         }
     },
     "hilfe-regeln": {
@@ -3457,29 +3457,29 @@
     },
     "start": {
         "en": {
-            "titel": "Rund um Uffni Launches",
+            "titel": "Uffni.App launches",
             "text": "The citizens' and club network for Uffenheim is now live – run on a voluntary basis by the Bürgerliste Uffenheim.",
-            "quelle": "47850814ae718a3dc1231392438d1b57fc25bce3"
+            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
         },
         "uk": {
-            "titel": "Старт Rund um Uffni",
+            "titel": "Старт Uffni.App",
             "text": "Мережа громади для Uffenheim, зокрема мешканців і клубів, стартує. Її веде на громадських засадах Bürgerliste Uffenheim.",
-            "quelle": "47850814ae718a3dc1231392438d1b57fc25bce3"
+            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
         },
         "ar": {
-            "titel": "انطلاق Rund um Uffni",
+            "titel": "انطلاق Uffni.App",
             "text": "شبكة المواطنين والجمعيات لأوفنهايم تنطلق الآن – تُدار تطوعاً من قبل قائمة المواطنين في أوفنهايم (Bürgerliste Uffenheim).",
-            "quelle": "47850814ae718a3dc1231392438d1b57fc25bce3"
+            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
         },
         "tr": {
-            "titel": "Rund um Uffni başlıyor",
+            "titel": "Uffni.App başlıyor",
             "text": "Uffenheim için vatandaş ve dernek ağı yayında. Gönüllü olarak Bürgerliste Uffenheim tarafından işletiliyor.",
-            "quelle": "47850814ae718a3dc1231392438d1b57fc25bce3"
+            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
         },
         "ru": {
-            "titel": "Запуск Rund um Uffni",
+            "titel": "Запуск Uffni.App",
             "text": "Сеть жителей и клубов для Uffenheim запускается – её ведёт на общественных началах Bürgerliste Uffenheim.",
-            "quelle": "47850814ae718a3dc1231392438d1b57fc25bce3"
+            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
         }
     }
 }

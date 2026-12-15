@@ -8,7 +8,7 @@ return [
     'Anhang (PDF)' => 'مرفق (PDF)',
     'Bei Heimat-Info' => 'على Heimat-Info',
     'bis {bis}' => 'حتى {bis}',
-    'Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffni.App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.' => 'تنشر البلديات وجمعياتها هذه المنشورات على Heimat-Info. يعرض تطبيق Uffi العنوان والتاريخ ومقتطفًا قصيرًا ويربط بالأصل.',
+    'Die Beiträge stellen die Gemeinden und ihre Vereine bei Heimat-Info ein. Die Uffni.App zeigt Titel, Datum und einen kurzen Anriss und verlinkt auf das Original.' => 'تنشر البلديات وجمعياتها هذه المنشورات على Heimat-Info. يعرض Uffni.App العنوان والتاريخ ومقتطفًا قصيرًا ويربط بالأصل.',
     'Die Beiträge werden gerade zum ersten Mal abgerufen. Schau bitte gleich noch einmal vorbei.' => 'يتم جلب المنشورات لأول مرة. يرجى العودة بعد قليل.',
     'Die Gemeinden' => 'البلديات',
     'Filter' => 'تصفية',
