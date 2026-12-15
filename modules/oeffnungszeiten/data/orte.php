@@ -86,6 +86,7 @@ return [
         'feiertagZu' => true,
         'zuAn' => ['12-24' => 'Heiligabend', '12-31' => 'Silvester'], // laut Nutzer 24.10.2026
         'ausnahmen' => ['2026-12-10' => [['13:30', '17:00']]], // kreis-nea.de: „am Donnerstag, 10.12.2026 erst um 13:30 Uhr“
+        'zu' => [['2026-12-24', '2027-01-06']], // kreis-nea.de 14.12.2026: „Geschlossen von Donnerstag, 24.12., bis einschließlich Mittwoch, 6.1.2027“
         'hinweis' => 'Gartenabfälle, Reisig und Baumschnitt. Kleine Mengen Grüngut auch an den Containern am Geckenheimer Steig.',
         'quelle' => 'https://www.kreis-nea.de/service-themen/abfall-natur-umwelt/abfallentsorgung/annahmestellen-oeffnungszeiten/wertstoffhoefe.html',
         'pruefen' => ['datei' => 'landkreis/lebenslagen/abfallwirtschaft/annahmestellen-und-oeffnungszeiten/kompostplaetze.md', 'ab' => '/^Kompostplatz Uffenheim$/', 'bis' => '/^(Wertstoffhof|Kompostplatz) |^#{1,2} /'],
