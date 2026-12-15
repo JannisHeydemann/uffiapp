@@ -10,6 +10,10 @@
  * link   optional [Space-URL oder null, Route] für den Knopf „Ansehen“
  */
 return [
+    ['id' => 'leiste-anpassen', 'datum' => '2026-12-15', 'art' => 'neu', 'popup' => true,
+        'link' => [null, '/designwahl/leiste/index'],
+        'titel' => 'Deine Leiste, deine Reihenfolge',
+        'text' => 'Was in der Leiste steht, bestimmst du jetzt selbst: Tipp auf „Mehr“ und dann auf „Leiste anpassen“. Dort wählst du die Kacheln und ihre Reihenfolge, für Handy und Computer zusammen. Was auf deinem Gerät keinen Platz hat, steht unter „Mehr“. Öffnungszeiten und Mitteilungsblatt findest du jetzt im Bereich „Rathaus“.'],
     ['id' => 'browsersprache', 'datum' => '2026-12-15', 'art' => 'besser', 'popup' => false,
         'titel' => 'Deine Sprache schon vor der Anmeldung',
         'text' => 'Die Uffni.App richtet sich jetzt auch ohne Anmeldung nach der Sprache deines Browsers: Deutsch, Englisch, Ukrainisch, Arabisch, Türkisch oder Russisch. Bei jeder anderen Sprache erscheint sie auf Englisch. Umstellen kannst du das jederzeit auf der Anmeldeseite.'],
@@ -320,7 +324,7 @@ return [
     ['id' => 'oeffnungszeiten', 'datum' => '2026-10-24', 'art' => 'neu', 'popup' => true,
         'link' => [null, '/oeffnungszeiten/index'],
         'titel' => 'Öffnungszeiten auf einen Blick',
-        'text' => 'Rathaus, Bücherei, Hallenbad, Wertstoffhof und mehr: Auf der Startseite siehst du jetzt, was gerade geöffnet hat und wann es wieder aufmacht – am Handy im Fach am rechten Rand, alle Zeiten unter „Mehr“ → „Öffnungszeiten“. Auch Uffi kennt sie.'],
+        'text' => 'Rathaus, Bücherei, Hallenbad, Wertstoffhof und mehr: Auf der Startseite siehst du jetzt, was gerade geöffnet hat und wann es wieder aufmacht – am Handy im Fach am rechten Rand, alle Zeiten im Bereich „Rathaus“ unter „Öffnungszeiten“. Auch Uffi kennt sie.'],
     ['id' => 'app-blaue-flaeche', 'datum' => '2026-10-24', 'art' => 'besser', 'popup' => false,
         'link' => [null, '/hilfe/app'],
         'titel' => 'Tipp bei blauer Fläche in der App',

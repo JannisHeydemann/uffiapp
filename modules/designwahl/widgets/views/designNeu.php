@@ -1,7 +1,9 @@
 <?php
 /**
  * @var string|null $vorname null bei Gästen
- * @var array $mehr [text, icon (HTML), url, farbe, uffi]
+ * @var array $mehr [id|null, text, icon (HTML), url, farbe, uffi, leiste (steht in der Leiste)]
+ * @var string[] $leiste Ziele in der Leiste
+ * @var string[] $weitere Ziele unter „Mehr“
  */
 
 use humhub\helpers\Html;
@@ -53,14 +55,17 @@ $sprache = str_starts_with(Yii::$app->language, 'de') ? [] : ['sprache' => Yii::
             <strong><?= Yii::t('DesignwahlModule.base', 'Mehr') ?></strong>
             <button type="button" class="dn-mehr-zu" data-dn-zu aria-label="<?= Yii::t('DesignwahlModule.base', 'Schließen') ?>"><i class="fa fa-times"></i></button>
         </div>
-        <nav class="dn-mehr-ziele">
+        <nav class="dn-mehr-ziele" data-leiste="<?= Html::encode(json_encode($leiste)) ?>" data-mehr="<?= Html::encode(json_encode($weitere)) ?>">
             <?php foreach ($mehr as $z): ?>
-                <a class="dn-ziel dn-<?= $z['farbe'] ?>" href="<?= Html::encode($z['url']) ?>"<?= $z['uffi'] ? ' data-dn-uffi' : '' ?>>
+                <a class="dn-ziel dn-<?= $z['farbe'] ?>" href="<?= Html::encode($z['url']) ?>"<?= $z['uffi'] ? ' data-dn-uffi' : '' ?><?= $z['id'] ? ' data-dn-ziel="' . $z['id'] . '"' : '' ?><?= $z['leiste'] ? ' hidden' : '' ?>>
                     <span class="dn-ziel-icon"><?= $z['icon'] ?></span>
                     <span class="dn-ziel-text"><?= Html::encode($z['text']) ?></span>
                 </a>
             <?php endforeach ?>
         </nav>
+        <?php if ($vorname !== null): ?>
+            <a class="dn-mehr-anpassen" href="<?= Html::encode(Url::to(['/designwahl/leiste/index'])) ?>"><i class="fa fa-sliders" aria-hidden="true"></i> <?= Yii::t('DesignwahlModule.base', 'Leiste anpassen') ?></a>
+        <?php endif ?>
     </div>
 </div>
 

@@ -112,7 +112,8 @@ class Events
 
     /**
      * Neues Design: Hauptmenü (Handy: Leiste unten) = Übersicht, Termine, Abfuhr, Mangel melden, Mehr.
-     * Alle übrigen Punkte (Kalender, Spaces, Uffi …) wandern ins Fach „Mehr“ (widgets/DesignNeu).
+     * Auswahl und Reihenfolge je Konto (Module::getLeiste); was am Gerät nicht passt, zeigt neu.js unter „Mehr“.
+     * Alle übrigen Punkte (Kalender, Spaces …) wandern ins Fach „Mehr“ (widgets/DesignNeu).
      */
     public static function onTopMenuRun($event)
     {
@@ -133,7 +134,7 @@ class Events
             // „Kalender“ (alle Kalender) doppelt sich mit „Termine“ in der Leiste – im neuen Design nur für Admins
             if (!Yii::$app->user->isAdmin()) {
                 foreach ($menu->getEntries() as $entry) {
-                    if ($entry instanceof MenuLink && str_contains((string)$entry->getUrl(), '/calendar/global')) {
+                    if ($entry instanceof MenuLink && preg_match('~/calendar(/global(/index)?)?/?$~', (string)$entry->getUrl())) {
                         $menu->removeEntry($entry);
                     }
                 }
@@ -147,29 +148,30 @@ class Events
                     $entry->setSortOrder(100);
                     continue;
                 }
-                if ($entry instanceof MenuLink) {
+                // Uffi ist ein eigenes Ziel (Module::MEHR) und damit frei einsortierbar
+                if ($entry instanceof MenuLink && !str_contains((string)$entry->getUrl(), '/ki-assistent/chat')) {
                     Module::$mehrAusMenue[] = $entry;
                     $mehrAktiv = $mehrAktiv || $entry->getIsActive();
                 }
                 $menu->removeEntry($entry);
             }
+            [$leiste, $mehr] = $module->getLeiste();
+            $ziele = Module::ziele();
+            $aktuell = Module::aktuellesZiel();
             $sort = 110;
-            foreach (Module::LEISTE as $id => [, $icon, $spaceUrl, $route]) {
-                if (($url = Module::zielUrl($spaceUrl, $route)) === null) {
-                    continue;
-                }
+            foreach ($leiste as $id) {
+                [, $icon, $spaceUrl, $route] = $ziele[$id];
                 $menu->addEntry(new MenuLink([
                     'id' => 'dn-' . $id,
                     'label' => Module::zielText($id),
-                    'url' => $url,
+                    'url' => Module::zielUrl($spaceUrl, $route),
                     'icon' => $icon,
                     'sortOrder' => $sort += 10,
-                    'isActive' => $id === 'mangel' ? Module::aktuellIn($spaceUrl) : Module::aktuellIn($spaceUrl, 'calendar'),
+                    'isActive' => $id === $aktuell,
+                    'htmlOptions' => ['data-dn-ziel' => $id] + ($id === 'uffi' ? ['data-dn-uffi' => 1] : []),
                 ]));
             }
-            foreach (Module::MEHR as [, , $spaceUrl, $route]) {
-                $mehrAktiv = $mehrAktiv || Module::aktuellIn($spaceUrl, $spaceUrl === null ? explode('/', $route)[1] : null);
-            }
+            $mehrAktiv = $mehrAktiv || in_array($aktuell, $mehr, true);
             $menu->addEntry(new MenuLink([
                 'id' => 'dn-mehr',
                 'label' => Yii::t('DesignwahlModule.base', 'Mehr'),

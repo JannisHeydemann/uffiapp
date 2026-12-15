@@ -44,26 +44,27 @@ class DesignNeu extends Widget
 
             $user = Yii::$app->user->identity;
             $mehr = [];
-            foreach (Module::MEHR as $id => [, $icon, $spaceUrl, $route, $farbe]) {
-                // Mitteilungsblatt bis zur Freigabe nur für Admins
-                if ($id === 'mitteilungsblatt' && !Yii::$app->getModule('mitteilungsblatt')?->darfLesen()) {
-                    continue;
-                }
-                if (($url = Module::zielUrl($spaceUrl, $route)) !== null) {
-                    $mehr[] = ['text' => Module::zielText($id), 'icon' => (string)Icon::get($icon), 'url' => $url, 'farbe' => $farbe, 'uffi' => false];
-                }
+            // Alle Ziele, auch die der Leiste (dort versteckt): neu.js zeigt sie hier, wenn sie am Gerät keinen Platz haben
+            $ziele = Module::ziele();
+            [$leiste, $weitere] = Yii::$app->getModule('designwahl')->getLeiste();
+            foreach (array_merge($leiste, $weitere) as $id) {
+                [, $icon, $spaceUrl, $route, $farbe] = $ziele[$id];
+                $mehr[] = ['id' => $id, 'text' => Module::zielText($id), 'icon' => (string)Icon::get($icon), 'url' => Module::zielUrl($spaceUrl, $route),
+                    'farbe' => $farbe, 'uffi' => $id === 'uffi', 'leiste' => in_array($id, $leiste, true)];
             }
-            // Was das neue Design aus dem Hauptmenü genommen hat (Kalender, Spaces, Uffi …)
+            // Was das neue Design aus dem Hauptmenü genommen hat (Kalender, Spaces …)
             $farben = ['blau', 'gruen', 'gold', 'tuerkis', 'bordeaux'];
             foreach (Module::$mehrAusMenue as $i => $entry) {
                 $icon = $entry->getIcon();
                 $url = $entry->getUrl();
                 $mehr[] = [
+                    'id' => null,
+                    'leiste' => false,
                     'text' => strip_tags($entry->getLabel()),
                     'icon' => is_string($icon) && str_starts_with(trim($icon), '<') ? $icon : (string)Icon::get($icon ?: 'circle'),
                     'url' => $url,
                     'farbe' => $farben[$i % count($farben)],
-                    'uffi' => str_contains((string)$url, '/ki-assistent/chat'),
+                    'uffi' => false,
                 ];
             }
             $this->view->registerJs('window.dnText = ' . json_encode(self::texte(), JSON_UNESCAPED_UNICODE | JSON_HEX_TAG) . ';',
@@ -71,6 +72,8 @@ class DesignNeu extends Widget
             return $this->render('designNeu', [
                 'vorname' => $user ? ($user->profile->firstname ?: $user->displayName) : null, // null = Gast
                 'mehr' => $mehr,
+                'leiste' => $leiste,
+                'weitere' => $weitere,
             ]);
         } catch (\Throwable $e) {
             Yii::error($e, 'designwahl');

@@ -312,11 +312,26 @@ html.design-neu #topbar .user-title strong {
     }
 }
 
-/* „Menü“-Symbol nur, wenn wirklich Reiter darin liegen. Das Auslagern bei Platzmangel macht das
-   Clean-Theme selbst (cleanTheme.topNavigation): Reiter brechen erst um, wenn ihre Beschriftungen
-   nebeneinander nicht mehr passen, dann wandern die letzten ins Menü */
-html.design-neu body #topbar > .container > #top-menu-nav > #top-menu-sub:not(:has(#top-menu-sub-dropdown > li)) {
+/* Wie viele Kacheln passen, rechnet neu.js (einpassen) aus; der Rest steht vorn unter „Mehr“. Das „Menü“ des
+   Clean-Themes bleibt leer und damit unsichtbar */
+html.design-neu body #topbar > .container > #top-menu-nav > #top-menu-sub:not(:has(#top-menu-sub-dropdown > li)),
+html.design-neu body #topbar > .container > #top-menu-nav > li.dn-raus {
     display: none !important;
+}
+
+/* Beim Messen: natürliche Breite und Umbruch */
+html.design-neu body #topbar > .container > #top-menu-nav.dn-messen {
+    flex-wrap: wrap !important;
+}
+
+html.design-neu body #topbar > .container > #top-menu-nav.dn-messen > li {
+    flex: 0 0 auto !important;
+}
+
+@media (max-width: 575.98px) {
+    html.design-neu body #topbar > .container > #top-menu-nav.dn-messen > li {
+        min-width: 52px;
+    }
 }
 
 /* ---------- Handy quer: Leiste bleibt oben, nur Symbole, damit alle Reiter samt „Mehr“ passen ---------- */
@@ -1342,6 +1357,26 @@ html.design-neu .dn-mehr .dn-ziel-text {
     text-overflow: ellipsis;
     font-size: clamp(11px, 3.05vw, 13px);
     letter-spacing: -.01em;
+}
+
+html.design-neu .dn-mehr .dn-ziel[hidden] {
+    display: none;
+}
+
+html.design-neu .dn-mehr-anpassen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 44px;
+    margin-top: 12px;
+    border-radius: var(--dn-r-m);
+    font-weight: 700;
+    color: var(--dn-blau);
+}
+
+html.design-neu .dn-mehr-anpassen:hover {
+    background: var(--dn-feld);
 }
 
 html.design-neu .dn-mehr .dn-ziel:hover {

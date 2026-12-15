@@ -370,7 +370,7 @@
         document.documentElement.classList.toggle('dn-mehr-offen', auf);
         document.querySelectorAll('[data-dn-mehr]').forEach(function (a) { a.setAttribute('aria-expanded', auf ? 'true' : 'false'); });
         if (auf) {
-            var erstes = f.querySelector('.dn-ziel');
+            var erstes = f.querySelector('.dn-ziel:not([hidden])');
             if (erstes) erstes.focus({preventScroll: true});
         } else if (fokusImFach) {
             var knopf = mehrKnopf && mehrKnopf.offsetParent !== null ? mehrKnopf
@@ -387,26 +387,109 @@
             mehr(fach() && fach().hidden);
             return;
         }
-        var f = fach();
-        if (!f || f.hidden) return;
-        if (e.target.closest('[data-dn-zu]')) {
-            mehr(false);
-            return;
-        }
         var uffi = e.target.closest('[data-dn-uffi]');
         var fab = document.getElementById('ki-fab');
-        if (uffi && fab) { // Uffi im Chatfenster öffnen statt auf die Chat-Seite
+        if (uffi && fab) { // Uffi (Fach oder Leiste) im Chatfenster öffnen statt auf die Chat-Seite
             e.preventDefault();
-            mehr(false);
+            e.stopPropagation();
+            if (fach() && !fach().hidden) mehr(false);
             fab.click();
             return;
         }
-        if (e.target.closest('.dn-mehr a[href]')) mehr(false);
+        var f = fach();
+        if (!f || f.hidden) return;
+        if (e.target.closest('[data-dn-zu]') || e.target.closest('.dn-mehr a[href]')) mehr(false);
     }, true);
 
     document.addEventListener('keydown', function (e) {
         if (e.key === 'Escape' && fach() && !fach().hidden) mehr(false);
     });
+
+    // --- Leiste: Auswahl der Person, so viele Kacheln wie Platz ist, der Rest vorn unter „Mehr“ ---
+    // Ersetzt das Auslagern des Clean-Themes (cleanTheme.topNavigation), das die letzten Punkte – auch „Mehr“ – in ein
+    // eigenes „Menü“ schiebt: ohne die Klasse top-menu-item findet es nichts zum Verschieben.
+    var nav = document.getElementById('top-menu-nav');
+    var ziele = document.querySelector('.dn-mehr-ziele');
+    var mehrLi = nav && nav.querySelector(':scope > li > a[data-dn-mehr]');
+    mehrLi = mehrLi && mehrLi.parentNode;
+    var gespeichert = null; // [Leiste, Mehr] laut Server
+    var jetzt = null;       // was gerade gezeigt wird (auf „Leiste anpassen“ auch Ungespeichertes)
+    var ausgelagert = [];   // Ziele der Leiste ohne Platz
+
+    function kachel(id) { return ziele.querySelector('[data-dn-ziel="' + id + '"]'); }
+    function reiter(id) {
+        var a = nav.querySelector(':scope > li > a[data-dn-ziel="' + id + '"]');
+        return a ? a.parentNode : null;
+    }
+
+    function reiterNeu(id) {
+        var k = kachel(id), li = document.createElement('li'), a = document.createElement('a');
+        li.className = 'nav-item';
+        a.className = 'nav-link';
+        a.href = k.getAttribute('href');
+        a.setAttribute('data-dn-ziel', id);
+        if (k.hasAttribute('data-dn-uffi')) a.setAttribute('data-dn-uffi', '1');
+        a.innerHTML = k.querySelector('.dn-ziel-icon').innerHTML;
+        a.appendChild(document.createElement('br'));
+        a.appendChild(document.createTextNode(k.querySelector('.dn-ziel-text').textContent.trim()));
+        li.appendChild(a);
+        return li;
+    }
+
+    function ordnen(leiste, mehrIds) {
+        if (!jetzt) return;
+        leiste = leiste.filter(kachel);
+        mehrIds = mehrIds.filter(kachel);
+        nav.querySelectorAll(':scope > li > a[data-dn-ziel]').forEach(function (a) {
+            if (leiste.indexOf(a.getAttribute('data-dn-ziel')) === -1) a.parentNode.remove();
+        });
+        leiste.forEach(function (id) { nav.insertBefore(reiter(id) || reiterNeu(id), mehrLi); });
+        leiste.concat(mehrIds).reverse().forEach(function (id) { ziele.insertBefore(kachel(id), ziele.firstChild); });
+        jetzt = [leiste, mehrIds];
+        einpassen();
+    }
+
+    function einpassen() {
+        if (!jetzt) return;
+        var lis = jetzt[0].map(reiter).filter(Boolean);
+        lis.forEach(function (li) { li.classList.remove('dn-raus'); });
+        // Messen mit Umbruch und natürlicher Breite, alles ohne Zwischenbild: „Mehr“ in der ersten Zeile = alles passt
+        nav.classList.remove('flex-nowrap', 'overflow-visible');
+        nav.classList.add('dn-messen');
+        var erster = Array.prototype.filter.call(nav.children, function (li) { return li.getClientRects().length; })[0];
+        var raus = [];
+        while (erster && lis.length && mehrLi.getBoundingClientRect().top - erster.getBoundingClientRect().top > 4) {
+            var li = lis.pop();
+            li.classList.add('dn-raus');
+            raus.unshift(li.firstElementChild.getAttribute('data-dn-ziel'));
+        }
+        nav.classList.remove('dn-messen');
+        nav.classList.add('flex-nowrap', 'overflow-visible');
+        jetzt[0].forEach(function (id) { kachel(id).hidden = raus.indexOf(id) === -1; });
+        jetzt[1].forEach(function (id) { kachel(id).hidden = false; });
+        // Seite eines ausgelagerten Ziels: „Mehr“ hervorheben
+        var aktiv = raus.some(function (id) { return reiter(id).firstElementChild.classList.contains('active'); });
+        if (aktiv) mehrLi.firstElementChild.classList.add('active');
+        else if (mehrLi.dnAktiv) mehrLi.firstElementChild.classList.remove('active');
+        mehrLi.dnAktiv = aktiv;
+        ausgelagert = raus;
+        document.dispatchEvent(new CustomEvent('dn-leiste'));
+    }
+
+    if (nav && ziele && mehrLi) {
+        nav.querySelectorAll('.top-menu-item').forEach(function (li) { li.classList.remove('top-menu-item'); });
+        gespeichert = [JSON.parse(ziele.dataset.leiste), JSON.parse(ziele.dataset.mehr)];
+        jetzt = gespeichert.slice();
+        einpassen();
+        var warten;
+        window.addEventListener('resize', function () { clearTimeout(warten); warten = setTimeout(einpassen, 100); });
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(einpassen); // Schrift ändert die Breiten
+        window.dnLeiste = {ordnen: ordnen, raus: function () { return ausgelagert.slice(); }};
+        // „Leiste anpassen“ ohne Speichern verlassen (PJAX): wieder wie gespeichert
+        if (window.jQuery) jQuery(document).on('humhub:ready', function () {
+            if (!document.getElementById('dn-leiste-form') && JSON.stringify(jetzt) !== JSON.stringify(gespeichert)) ordnen(gespeichert[0], gespeichert[1]);
+        });
+    }
 
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', einsetzen);

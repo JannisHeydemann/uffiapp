@@ -1,4 +1,31 @@
 {
+    "leiste-anpassen": {
+        "en": {
+            "titel": "Your bar, your order",
+            "text": "You now decide what appears in the bar: tap “More” and then “Customise bar”. There you choose the tiles and their order, for phone and computer alike. Anything that doesn’t fit on your device is under “More”. You’ll now find opening hours and the town bulletin in the “Rathaus” area.",
+            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+        },
+        "uk": {
+            "titel": "Твоя панель, твій порядок",
+            "text": "Тепер ти сам(а) вирішуєш, що показувати на панелі: натисни «Більше», а потім «Налаштувати панель». Там ти вибираєш плитки та їхній порядок, одразу для телефона й комп’ютера. Те, що не вміщується на твоєму пристрої, є в розділі «Більше». Години роботи та міський вісник тепер у розділі «Ратуша».",
+            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+        },
+        "ar": {
+            "titel": "شريطك بترتيبك",
+            "text": "أنت الآن من يحدد ما يظهر في الشريط: اضغط على «المزيد» ثم على «تخصيص الشريط». هناك تختار المربعات وترتيبها للهاتف والكمبيوتر معًا. وما لا يتسع له جهازك تجده تحت «المزيد». أما أوقات الفتح والنشرة البلدية فتجدهما الآن في قسم «البلدية».",
+            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+        },
+        "tr": {
+            "titel": "Senin çubuğun, senin sıran",
+            "text": "Çubukta nelerin duracağını artık sen belirliyorsun: “Daha fazla”ya, ardından “Çubuğu düzenle”ye dokun. Orada kutucukları ve sıralarını telefon ve bilgisayar için birlikte seçersin. Cihazına sığmayanlar “Daha fazla” altında durur. Açılış saatleri ve belediye bülteni artık “Belediye” bölümünde.",
+            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+        },
+        "ru": {
+            "titel": "Твоя панель, твой порядок",
+            "text": "Теперь ты сам(а) решаешь, что показывать на панели: нажми «Ещё», затем «Настроить панель». Там ты выбираешь плитки и их порядок сразу для телефона и компьютера. Всё, что не помещается на твоём устройстве, находится в разделе «Ещё». Часы работы и городской вестник теперь в разделе «Ратуша».",
+            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+        }
+    },
     "browsersprache": {
         "en": {
             "titel": "Your language, even before you log in",
@@ -2486,28 +2513,28 @@
     "oeffnungszeiten": {
         "en": {
             "titel": "Opening hours at a glance",
-            "text": "Town hall, library, indoor pool, recycling center and more: On the home page you can now see what's open right now and when it opens again – on your phone in the panel on the right edge, all hours under \"More\" → \"Opening hours\". Uffi knows them too.",
-            "quelle": "7e80e29c888adc719fc751bf12f9e9f5fe577849"
+            "text": "Town hall, library, indoor pool, recycling center and more: On the home page you can now see what's open right now and when it opens again – on your phone in the panel on the right edge, all hours in the \"Rathaus\" area under \"Opening hours\". Uffi knows them too.",
+            "quelle": "5c2e21f1c4737246c708d82bdc64c6d7522df796"
         },
         "uk": {
             "titel": "Години роботи на перший погляд",
-            "text": "Ратуша, бібліотека, криті басейни, пункт прийому вторсировини та інше: на головній сторінці ти тепер бачиш, що зараз відкрито і коли знову відчинять – на телефоні у панелі з правого краю, усі години роботи в розділі „Більше“ → „Години роботи“. Їх також знає Uffi.",
-            "quelle": "7e80e29c888adc719fc751bf12f9e9f5fe577849"
+            "text": "Ратуша, бібліотека, криті басейни, пункт прийому вторсировини та інше: на головній сторінці ти тепер бачиш, що зараз відкрито і коли знову відчинять – на телефоні у панелі з правого краю, усі години роботи у розділі „Ратуша“ → „Години роботи“. Їх також знає Uffi.",
+            "quelle": "5c2e21f1c4737246c708d82bdc64c6d7522df796"
         },
         "ar": {
             "titel": "أوقات الفتح في لمحة",
-            "text": "البلدية والمكتبة وحمام السباحة الداخلي ومركز إعادة التدوير وغيرها: في الصفحة الرئيسية ترى الآن ما هو مفتوح حالياً ومتى يفتح مرة أخرى – على الهاتف في القائمة الجانبية على اليمين، وجميع الأوقات تحت „المزيد“ ← „أوقات الفتح“. وأوفي يعرفها أيضاً.",
-            "quelle": "7e80e29c888adc719fc751bf12f9e9f5fe577849"
+            "text": "البلدية والمكتبة وحمام السباحة الداخلي ومركز إعادة التدوير وغيرها: في الصفحة الرئيسية ترى الآن ما هو مفتوح حالياً ومتى يفتح مرة أخرى – على الهاتف في القائمة الجانبية على اليمين، وجميع الأوقات في قسم „البلدية“ ← „أوقات الفتح“. وأوفي يعرفها أيضاً.",
+            "quelle": "5c2e21f1c4737246c708d82bdc64c6d7522df796"
         },
         "tr": {
             "titel": "Çalışma saatleri bir bakışta",
-            "text": "Belediye binası, kütüphane, kapalı yüzme havuzu, geri dönüşüm merkezi ve daha fazlası: Ana sayfada artık neyin şu an açık olduğunu ve ne zaman yeniden açılacağını görebilirsin – telefonda sağ kenardaki sekmede, tüm saatler ise „Mehr“ → „Öffnungszeiten“ altında. Uffi de bunları biliyor.",
-            "quelle": "7e80e29c888adc719fc751bf12f9e9f5fe577849"
+            "text": "Belediye binası, kütüphane, kapalı yüzme havuzu, geri dönüşüm merkezi ve daha fazlası: Ana sayfada artık neyin şu an açık olduğunu ve ne zaman yeniden açılacağını görebilirsin – telefonda sağ kenardaki sekmede, tüm saatler ise „Rathaus“ → „Öffnungszeiten“ altında. Uffi de bunları biliyor.",
+            "quelle": "5c2e21f1c4737246c708d82bdc64c6d7522df796"
         },
         "ru": {
             "titel": "Часы работы на одном экране",
-            "text": "Ратуша, библиотека, бассейн, пункт приёма вторсырья и не только: на главной странице ты теперь сразу видишь, что сейчас открыто и когда откроется снова – на телефоне в панели у правого края, все часы работы в разделе «Ещё» → «Часы работы». Uffi тоже их знает.",
-            "quelle": "7e80e29c888adc719fc751bf12f9e9f5fe577849"
+            "text": "Ратуша, библиотека, бассейн, пункт приёма вторсырья и не только: на главной странице ты теперь сразу видишь, что сейчас открыто и когда откроется снова – на телефоне в панели у правого края, все часы работы в разделе «Ратуша» → «Часы работы». Uffi тоже их знает.",
+            "quelle": "5c2e21f1c4737246c708d82bdc64c6d7522df796"
         }
     },
     "app-blaue-flaeche": {

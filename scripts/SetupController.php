@@ -1752,7 +1752,7 @@ class SetupController extends Controller
             . "- **Blättern, zoomen und im Heft suchen** im eingebauten Reader.\n"
             . "- **Archiv mit {$ausgaben->count()} Ausgaben seit $erstesJahr** und Suche über alle Ausgaben – z. B. nach „Kirchweih“, „Sperrung“ oder Ihrem Verein.\n"
             . "- Hinweis auf Erscheinungstermin und Redaktionsschluss der nächsten Ausgabe.\n\n"
-            . "Zu finden hier im Space „Rathaus Uffenheim“ unter „Mitteilungsblatt“ und im Menü unter „Mehr“. "
+            . "Zu finden hier im Space „Rathaus Uffenheim“ unter „Mitteilungsblatt“. "
             . "Aktuell ist die Ausgabe {$neueste->titel} vom {$neueste->datumText}.\n\n"
             . "Herausgeberin ist die Stadt Uffenheim – vielen Dank für die Erlaubnis, es hier anzubieten!\n\n"
             . "[Zum Mitteilungsblatt]($url)";

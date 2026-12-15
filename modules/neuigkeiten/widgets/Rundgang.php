@@ -34,7 +34,7 @@ class Rundgang extends Widget
         $space = fn($url, $route) => ($s = Space::findOne(['url' => $url])) ? $s->createUrl($route) : null;
         $schritte = [
             ['home', $t('Schön, dass du da bist!'),
-                $t('Hier findest du alles aus Uffenheim und den Ortsteilen: Neues aus dem Rathaus, Termine, Abfuhr, Vereine und Geschäfte. In der Leiste geht es zu Termine, Abfuhr und Mangel melden, unter „Mehr“ zu Vereinen, Gewerbe, Rathaus, Notdiensten und dem Mitteilungsblatt.'),
+                $t('Hier findest du alles aus Uffenheim und den Ortsteilen: Neues aus dem Rathaus, Termine, Abfuhr, Vereine und Geschäfte. In der Leiste geht es zu Termine, Abfuhr und Mangel melden, unter „Mehr“ zu Vereinen, Gewerbe, Rathaus, Notdiensten und Ausflugstipps. Was in der Leiste steht, kannst du dort unter „Leiste anpassen“ selbst bestimmen.'),
                 null, null, false],
             ['comments', $t('Frag Uffi'),
                 $t('Uffi ist unser KI-Assistent. Er beantwortet Fragen zu Uffenheim rund um die Uhr – von Öffnungszeiten über Formulare bis zur nächsten Abfuhr. Du findest ihn unten rechts auf jeder Seite.'),
