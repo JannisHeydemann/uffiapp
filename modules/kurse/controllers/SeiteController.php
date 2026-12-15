@@ -67,9 +67,9 @@ class SeiteController extends Controller
         if (is_string($gewaehlt) && isset(static::sprachen()[$gewaehlt])) {
             Yii::$app->language = Yii::$app->formatter->locale = $gewaehlt;
         } elseif (Yii::$app->user->isGuest && !isset($request->cookies['language'])) {
-            // Gäste wie auf der übrigen Plattform (designwahl gastSprache): Deutsch statt Browsersprache, außer selbst
-            // gewählt. Seiten aus Mail-Links stellen danach ggf. die Sprache der Anmeldung ein (Anmeldung::spracheFuerSeite).
-            Yii::$app->i18n->setDefaultLocale();
+            // Gäste wie auf der übrigen Plattform: Browsersprache, unbekannte → Englisch, außer selbst gewählt.
+            // Seiten aus Mail-Links stellen danach ggf. die Sprache der Anmeldung ein (Anmeldung::spracheFuerSeite).
+            \humhub\modules\designwahl\Events::gastSprache();
         }
         return parent::beforeAction($action);
     }

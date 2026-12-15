@@ -482,7 +482,7 @@ JS, ['DN_ABBRECHEN' => json_encode(Yii::t('DesignwahlModule.base', 'Abbrechen'),
         }
         try {
             self::gastSprache();
-            // Seitentitel der Übersicht: HumHub setzt ihn schon in init(), bei Gästen also noch vor der Umstellung auf Deutsch
+            // Seitentitel der Übersicht: HumHub setzt ihn schon in init(), bei Gästen also noch vor gastSprache()
             if ($event->sender instanceof \humhub\modules\dashboard\controllers\DashboardController) {
                 $event->sender->setPageTitle(Yii::t('DesignwahlModule.base', 'Übersicht'));
             }
@@ -571,18 +571,41 @@ JS, ['DN_ABBRECHEN' => json_encode(Yii::t('DesignwahlModule.base', 'Abbrechen'),
     }
 
     /**
-     * Gäste: Standardsprache (Deutsch) statt Browsersprache – HumHub nimmt sonst die Browsersprache und
-     * ohne Angabe die erste erlaubte (Englisch). Eine selbst gewählte Sprache (Auswahl auf der Anmeldeseite,
-     * Cookie „language“) bleibt.
+     * Gäste: Browsersprache, wenn wir sie anbieten (Reihenfolge des Browsers), sonst Englisch; ohne Angabe Deutsch
+     * (seit 15.12.2026, vorher immer Deutsch). Eine selbst gewählte Sprache (Auswahl auf der Anmeldeseite,
+     * Cookie „language“) bleibt. Über acceptableLanguages, damit auch spätere autosetLocale() des Kerns dabei bleiben.
      */
-    private static function gastSprache()
+    public static function gastSprache()
     {
         $request = Yii::$app->request;
         if (!Yii::$app->user->isGuest || !$request instanceof \yii\web\Request
             || isset($request->cookies['language']) || $request->post('ChooseLanguage') !== null) {
             return;
         }
-        Yii::$app->i18n->setDefaultLocale();
+        $request->setAcceptableLanguages([self::browserSprache($request)]);
+        Yii::$app->i18n->autosetLocale();
+    }
+
+    private static function browserSprache(\yii\web\Request $request): string
+    {
+        $standard = Yii::$app->settings->get('defaultLanguage') ?: 'de';
+        // Suchmaschinen und Link-Vorschau (WhatsApp, Facebook …) immer Deutsch
+        if (preg_match('~bot\b|crawl|spider|slurp|facebookexternalhit|WhatsApp/|preview~i', (string)$request->userAgent)) {
+            return $standard;
+        }
+        $erlaubt = [];
+        foreach (array_keys(Yii::$app->i18n->getAllowedLanguages()) as $sprache) {
+            $erlaubt[strtolower(strtok($sprache, '-_'))] ??= $sprache; // nur der Sprachteil: en-GB → en-US, de-AT → de
+        }
+        $andere = false;
+        foreach ($request->getAcceptableLanguages() as $wunsch) {
+            $kurz = strtolower((string)strtok((string)$wunsch, '-_'));
+            if (isset($erlaubt[$kurz])) {
+                return $erlaubt[$kurz];
+            }
+            $andere = $andere || preg_match('~^[a-z]{2,3}$~', $kurz);
+        }
+        return $andere ? ($erlaubt['en'] ?? $standard) : $standard;
     }
 
     /**

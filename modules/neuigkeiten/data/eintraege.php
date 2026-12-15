@@ -10,6 +10,9 @@
  * link   optional [Space-URL oder null, Route] für den Knopf „Ansehen“
  */
 return [
+    ['id' => 'browsersprache', 'datum' => '2026-12-15', 'art' => 'besser', 'popup' => false,
+        'titel' => 'Deine Sprache schon vor der Anmeldung',
+        'text' => 'Die Uffni.App richtet sich jetzt auch ohne Anmeldung nach der Sprache deines Browsers: Deutsch, Englisch, Ukrainisch, Arabisch, Türkisch oder Russisch. Bei jeder anderen Sprache erscheint sie auf Englisch. Umstellen kannst du das jederzeit auf der Anmeldeseite.'],
     ['id' => 'name-uffni-app', 'datum' => '2026-12-14', 'art' => 'besser', 'popup' => false,
         'titel' => 'Neue Schreibweise: Uffni.App',
         'text' => 'Die Plattform schreibt sich jetzt Uffni.App. Adresse, Konto und Inhalte bleiben gleich. Hast du sie schon auf dem Startbildschirm, steht dort eventuell noch der alte Name, bis du das Symbol neu hinzufügst.'],

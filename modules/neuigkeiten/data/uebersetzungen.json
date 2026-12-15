@@ -1,4 +1,31 @@
 {
+    "browsersprache": {
+        "en": {
+            "titel": "Your language, even before you log in",
+            "text": "The Uffni.App now follows your browser's language even if you're not logged in: German, English, Ukrainian, Arabic, Turkish or Russian. For any other language it appears in English. You can change this at any time on the login page.",
+            "quelle": "590d0eee5b26691619eb0ef45daeaaa667416287"
+        },
+        "uk": {
+            "titel": "Твоя мова ще до входу",
+            "text": "Uffni.App тепер і без входу підлаштовується під мову твого браузера: німецька, англійська, українська, арабська, турецька або російська. Для будь-якої іншої мови застосунок відображається англійською. Змінити мову можна будь-коли на сторінці входу.",
+            "quelle": "590d0eee5b26691619eb0ef45daeaaa667416287"
+        },
+        "ar": {
+            "titel": "لغتك حتى قبل تسجيل الدخول",
+            "text": "يتبع Uffni.App الآن لغة متصفحك حتى دون تسجيل الدخول: الألمانية أو الإنجليزية أو الأوكرانية أو العربية أو التركية أو الروسية. ومع أي لغة أخرى يظهر بالإنجليزية. يمكنك تغيير اللغة في أي وقت في صفحة تسجيل الدخول.",
+            "quelle": "590d0eee5b26691619eb0ef45daeaaa667416287"
+        },
+        "tr": {
+            "titel": "Giriş yapmadan önce de kendi dilinde",
+            "text": "Uffni.App artık giriş yapmadan da tarayıcının diline uyuyor: Almanca, İngilizce, Ukraynaca, Arapça, Türkçe veya Rusça. Diğer tüm dillerde İngilizce görünür. Dili istediğin zaman giriş sayfasında değiştirebilirsin.",
+            "quelle": "590d0eee5b26691619eb0ef45daeaaa667416287"
+        },
+        "ru": {
+            "titel": "Твой язык ещё до входа",
+            "text": "Uffni.App теперь и без входа подстраивается под язык твоего браузера: немецкий, английский, украинский, арабский, турецкий или русский. При любом другом языке приложение отображается на английском. Изменить язык можно в любое время на странице входа.",
+            "quelle": "590d0eee5b26691619eb0ef45daeaaa667416287"
+        }
+    },
     "name-uffni-app": {
         "en": {
             "titel": "New spelling: Uffni.App",
