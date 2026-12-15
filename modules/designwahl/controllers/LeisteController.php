@@ -8,7 +8,7 @@ use humhub\modules\designwahl\Module;
 use Yii;
 
 /**
- * „Leiste anpassen“: eigene Auswahl und Reihenfolge der Kacheln in der Navigationsleiste, gilt für das Konto auf allen
+ * „Navigationsleiste anpassen“: eigene Auswahl und Reihenfolge der Kacheln in der Navigationsleiste, gilt für das Konto auf allen
  * Geräten. Wie viele davon Platz haben, entscheidet das Gerät (neu.js, einpassen).
  *
  * @property Module $module

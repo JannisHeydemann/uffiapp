@@ -64,7 +64,7 @@ $sprache = str_starts_with(Yii::$app->language, 'de') ? [] : ['sprache' => Yii::
             <?php endforeach ?>
         </nav>
         <?php if ($vorname !== null): ?>
-            <a class="dn-mehr-anpassen" href="<?= Html::encode(Url::to(['/designwahl/leiste/index'])) ?>"><i class="fa fa-sliders" aria-hidden="true"></i> <?= Yii::t('DesignwahlModule.base', 'Leiste anpassen') ?></a>
+            <a class="dn-mehr-anpassen" href="<?= Html::encode(Url::to(['/designwahl/leiste/index'])) ?>"><i class="fa fa-sliders" aria-hidden="true"></i> <?= Yii::t('DesignwahlModule.base', 'Navigationsleiste anpassen') ?></a>
         <?php endif ?>
     </div>
 </div>

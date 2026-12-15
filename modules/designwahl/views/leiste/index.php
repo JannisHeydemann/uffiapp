@@ -9,7 +9,7 @@ use humhub\modules\designwahl\Module;
 use humhub\modules\ui\icon\widgets\Icon;
 
 $t = fn($s, $p = []) => Yii::t('DesignwahlModule.base', $s, $p);
-$this->title = $t('Leiste anpassen');
+$this->title = $t('Navigationsleiste anpassen');
 $ziele = Module::ziele();
 $knopf = fn(string $art, string $icon, string $text) => Html::button('<i class="fa fa-' . $icon . '" aria-hidden="true"></i>',
     ['type' => 'button', 'class' => 'btn btn-light btn-sm', 'data-la' => $art, 'aria-label' => $text, 'title' => $text]);
@@ -20,7 +20,7 @@ $zeile = function (string $id, string $feld) use ($ziele, $knopf, $t) {
         <span class="la-icon dn-ziel-icon" aria-hidden="true"><?= Icon::get($ziele[$id][1]) ?></span>
         <span class="la-name"><strong><?= Html::encode($p['ziel']) ?></strong>
             <small class="la-platz text-muted" hidden><?= $t('Kein Platz auf diesem Gerät – steht hier unter „Mehr“') ?></small></span>
-        <?= $knopf('rein', 'plus', $t('{ziel} in die Leiste', $p)) ?>
+        <?= $knopf('rein', 'plus', $t('{ziel} in die Navigationsleiste', $p)) ?>
         <?= $knopf('raus', 'minus', $t('{ziel} unter „Mehr“', $p)) ?>
         <?= $knopf('hoch', 'arrow-up', $t('{ziel} nach oben', $p)) ?>
         <?= $knopf('runter', 'arrow-down', $t('{ziel} nach unten', $p)) ?>
@@ -30,13 +30,13 @@ $zeile = function (string $id, string $feld) use ($ziele, $knopf, $t) {
 <div class="container">
 <div class="panel panel-default" style="max-width:640px;margin:0 auto"<?= str_starts_with(Yii::$app->language, 'ar') ? ' dir="rtl"' : '' ?>>
     <div class="panel-body">
-        <h1 style="font-size:1.4em;margin-top:0"><?= $t('Leiste anpassen') ?></h1>
-        <p class="help-block"><?= $t('Wähle, was in deiner Leiste steht und in welcher Reihenfolge. Alles andere findest du unter „Mehr“. Das gilt für dein Konto auf allen Geräten.') ?></p>
-        <p class="help-block"><?= $t('Die Leiste zeigt deine Änderungen sofort. Dauerhaft werden sie erst mit „Speichern“.') ?></p>
+        <h1 style="font-size:1.4em;margin-top:0"><?= $t('Navigationsleiste anpassen') ?></h1>
+        <p class="help-block"><?= $t('Wähle, was in deiner Navigationsleiste steht und in welcher Reihenfolge. Alles andere findest du unter „Mehr“. Das gilt für dein Konto auf allen Geräten.') ?></p>
+        <p class="help-block"><?= $t('Die Navigationsleiste zeigt deine Änderungen sofort. Dauerhaft werden sie erst mit „Speichern“.') ?></p>
         <?= Html::beginForm(['/designwahl/leiste/index'], 'post', ['id' => 'dn-leiste-form', 'data-pjax-prevent' => 1]) ?>
-            <h2 class="la-titel"><?= $t('In der Leiste') ?></h2>
-            <p class="help-block"><?= $t('„Übersicht“ und „Mehr“ stehen immer in der Leiste.') ?></p>
-            <ol class="list-group la-liste" data-feld="leiste" aria-label="<?= $t('In der Leiste') ?>"><?php foreach ($leiste as $id) { $zeile($id, 'leiste'); } ?></ol>
+            <h2 class="la-titel"><?= $t('In der Navigationsleiste') ?></h2>
+            <p class="help-block"><?= $t('„Übersicht“ und „Mehr“ stehen immer in der Navigationsleiste.') ?></p>
+            <ol class="list-group la-liste" data-feld="leiste" aria-label="<?= $t('In der Navigationsleiste') ?>"><?php foreach ($leiste as $id) { $zeile($id, 'leiste'); } ?></ol>
             <h2 class="la-titel"><?= $t('Unter „Mehr“') ?></h2>
             <ol class="list-group la-liste" data-feld="mehr" aria-label="<?= $t('Unter „Mehr“') ?>"><?php foreach ($mehr as $id) { $zeile($id, 'mehr'); } ?></ol>
             <div class="la-knoepfe">

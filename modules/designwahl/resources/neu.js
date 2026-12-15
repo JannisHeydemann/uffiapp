@@ -413,7 +413,7 @@
     var mehrLi = nav && nav.querySelector(':scope > li > a[data-dn-mehr]');
     mehrLi = mehrLi && mehrLi.parentNode;
     var gespeichert = null; // [Leiste, Mehr] laut Server
-    var jetzt = null;       // was gerade gezeigt wird (auf „Leiste anpassen“ auch Ungespeichertes)
+    var jetzt = null;       // was gerade gezeigt wird (auf „Navigationsleiste anpassen“ auch Ungespeichertes)
     var ausgelagert = [];   // Ziele der Leiste ohne Platz
 
     function kachel(id) { return ziele.querySelector('[data-dn-ziel="' + id + '"]'); }
@@ -485,7 +485,7 @@
         window.addEventListener('resize', function () { clearTimeout(warten); warten = setTimeout(einpassen, 100); });
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(einpassen); // Schrift ändert die Breiten
         window.dnLeiste = {ordnen: ordnen, raus: function () { return ausgelagert.slice(); }};
-        // „Leiste anpassen“ ohne Speichern verlassen (PJAX): wieder wie gespeichert
+        // „Navigationsleiste anpassen“ ohne Speichern verlassen (PJAX): wieder wie gespeichert
         if (window.jQuery) jQuery(document).on('humhub:ready', function () {
             if (!document.getElementById('dn-leiste-form') && JSON.stringify(jetzt) !== JSON.stringify(gespeichert)) ordnen(gespeichert[0], gespeichert[1]);
         });

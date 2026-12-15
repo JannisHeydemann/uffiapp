@@ -1,29 +1,29 @@
 {
     "leiste-anpassen": {
         "en": {
-            "titel": "Your bar, your order",
-            "text": "You now decide what appears in the bar: tap “More” and then “Customise bar”. There you choose the tiles and their order, for phone and computer alike. Anything that doesn’t fit on your device is under “More”. You’ll now find opening hours and the town bulletin in the “Rathaus” area.",
-            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+            "titel": "Your navigation bar, your order",
+            "text": "You now decide what appears in the navigation bar: tap “More” and then “Customise navigation bar”. There you choose the tiles and their order, for phone and computer alike. Anything that doesn’t fit on your device is under “More”. You’ll now find opening hours and the town bulletin in the “Rathaus” area.",
+            "quelle": "8407a6e935de3562f6249b8e532a373d9e759fb6"
         },
         "uk": {
-            "titel": "Твоя панель, твій порядок",
-            "text": "Тепер ти сам(а) вирішуєш, що показувати на панелі: натисни «Більше», а потім «Налаштувати панель». Там ти вибираєш плитки та їхній порядок, одразу для телефона й комп’ютера. Те, що не вміщується на твоєму пристрої, є в розділі «Більше». Години роботи та міський вісник тепер у розділі «Ратуша».",
-            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+            "titel": "Твоя панель навігації, твій порядок",
+            "text": "Тепер ти сам(а) вирішуєш, що показувати на панелі навігації: натисни «Більше», а потім «Налаштувати панель навігації». Там ти вибираєш плитки та їхній порядок, одразу для телефона й комп’ютера. Те, що не вміщується на твоєму пристрої, є в розділі «Більше». Години роботи та міський вісник тепер у розділі «Ратуша».",
+            "quelle": "8407a6e935de3562f6249b8e532a373d9e759fb6"
         },
         "ar": {
-            "titel": "شريطك بترتيبك",
-            "text": "أنت الآن من يحدد ما يظهر في الشريط: اضغط على «المزيد» ثم على «تخصيص الشريط». هناك تختار المربعات وترتيبها للهاتف والكمبيوتر معًا. وما لا يتسع له جهازك تجده تحت «المزيد». أما أوقات الفتح والنشرة البلدية فتجدهما الآن في قسم «البلدية».",
-            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+            "titel": "شريط التنقل بترتيبك",
+            "text": "أنت الآن من يحدد ما يظهر في شريط التنقل: اضغط على «المزيد» ثم على «تخصيص شريط التنقل». هناك تختار المربعات وترتيبها للهاتف والكمبيوتر معًا. وما لا يتسع له جهازك تجده تحت «المزيد». أما أوقات الفتح والنشرة البلدية فتجدهما الآن في قسم «البلدية».",
+            "quelle": "8407a6e935de3562f6249b8e532a373d9e759fb6"
         },
         "tr": {
-            "titel": "Senin çubuğun, senin sıran",
-            "text": "Çubukta nelerin duracağını artık sen belirliyorsun: “Daha fazla”ya, ardından “Çubuğu düzenle”ye dokun. Orada kutucukları ve sıralarını telefon ve bilgisayar için birlikte seçersin. Cihazına sığmayanlar “Daha fazla” altında durur. Açılış saatleri ve belediye bülteni artık “Belediye” bölümünde.",
-            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+            "titel": "Senin gezinme çubuğun, senin sıran",
+            "text": "Gezinme çubuğunda nelerin duracağını artık sen belirliyorsun: “Daha fazla”ya, ardından “Gezinme çubuğunu düzenle”ye dokun. Orada kutucukları ve sıralarını telefon ve bilgisayar için birlikte seçersin. Cihazına sığmayanlar “Daha fazla” altında durur. Açılış saatleri ve belediye bülteni artık “Belediye” bölümünde.",
+            "quelle": "8407a6e935de3562f6249b8e532a373d9e759fb6"
         },
         "ru": {
-            "titel": "Твоя панель, твой порядок",
-            "text": "Теперь ты сам(а) решаешь, что показывать на панели: нажми «Ещё», затем «Настроить панель». Там ты выбираешь плитки и их порядок сразу для телефона и компьютера. Всё, что не помещается на твоём устройстве, находится в разделе «Ещё». Часы работы и городской вестник теперь в разделе «Ратуша».",
-            "quelle": "40804f15a1a68204057e861bf9779c8a26dac30b"
+            "titel": "Твоя панель навигации, твой порядок",
+            "text": "Теперь ты сам(а) решаешь, что показывать на панели навигации: нажми «Ещё», затем «Настроить панель навигации». Там ты выбираешь плитки и их порядок сразу для телефона и компьютера. Всё, что не помещается на твоём устройстве, находится в разделе «Ещё». Часы работы и городской вестник теперь в разделе «Ратуша».",
+            "quelle": "8407a6e935de3562f6249b8e532a373d9e759fb6"
         }
     },
     "browsersprache": {
@@ -2109,27 +2109,27 @@
         "en": {
             "titel": "Bottom bar in the web app stays put",
             "text": "In the web app on the iPhone, the bar with overview, events and more sometimes slid into the middle of the screen, usually after the keyboard had been open. Now the bar and the Uffi button move back to the bottom edge.",
-            "quelle": "213c6b35939ee42cfad07cd23443bd26f974ae1c"
+            "quelle": "9c3df6f8f082e3d429838344040cfcb894cc3698"
         },
         "uk": {
             "titel": "Панель у веб-застосунку залишається внизу",
             "text": "У веб-застосунку на iPhone панель з оглядом, подіями та іншим іноді зсувалася до центру екрана, як правило, після того, як було відкрито клавіатуру. Тепер панель і кнопка Uffi знову розміщуються внизу екрана.",
-            "quelle": "213c6b35939ee42cfad07cd23443bd26f974ae1c"
+            "quelle": "9c3df6f8f082e3d429838344040cfcb894cc3698"
         },
         "ar": {
             "titel": "الشريط في تطبيق الويب يبقى في الأسفل",
             "text": "في تطبيق الويب على الآيفون كان الشريط الذي يضم النظرة العامة والمواعيد وغيرها ينزلق أحياناً إلى منتصف الشاشة، وغالباً بعد أن تكون لوحة المفاتيح مفتوحة. الآن يعود الشريط وزر Uffi إلى الحافة السفلية.",
-            "quelle": "213c6b35939ee42cfad07cd23443bd26f974ae1c"
+            "quelle": "9c3df6f8f082e3d429838344040cfcb894cc3698"
         },
         "tr": {
             "titel": "Web-App'te alt çubuk artık altta kalıyor",
             "text": "iPhone'daki Web-App'te genel bakış, etkinlikler ve diğer bölümlerin olduğu çubuk bazen ekranın ortasına kayıyordu, genellikle klavye açıkken. Artık çubuk ve Uffi düğmesi yeniden ekranın alt kenarına yerleşiyor.",
-            "quelle": "213c6b35939ee42cfad07cd23443bd26f974ae1c"
+            "quelle": "9c3df6f8f082e3d429838344040cfcb894cc3698"
         },
         "ru": {
             "titel": "Панель в веб-приложении остаётся внизу",
             "text": "В веб-приложении на iPhone панель с обзором, событиями и прочим иногда сползала на середину экрана, обычно после того, как была открыта клавиатура. Теперь панель и кнопка Uffi снова встают у нижнего края.",
-            "quelle": "213c6b35939ee42cfad07cd23443bd26f974ae1c"
+            "quelle": "9c3df6f8f082e3d429838344040cfcb894cc3698"
         }
     },
     "webapp-empfehlung": {
@@ -3270,27 +3270,27 @@
         "en": {
             "titel": "New Look",
             "text": "New design in the town's colours, with a greeting, weather and the bar at the bottom on mobile.",
-            "quelle": "343ebe33b26d015c5b17d53529f56d0d56687056"
+            "quelle": "538e86b88a06999f78bb8350371424a711704eec"
         },
         "uk": {
             "titel": "Новий вигляд",
             "text": "Новий дизайн у кольорах міста, з привітанням, погодою та панеллю внизу на телефоні.",
-            "quelle": "343ebe33b26d015c5b17d53529f56d0d56687056"
+            "quelle": "538e86b88a06999f78bb8350371424a711704eec"
         },
         "ar": {
             "titel": "مظهر جديد",
             "text": "تصميم جديد بألوان المدينة، مع الترحيب والطقس والشريط السفلي على الهاتف.",
-            "quelle": "343ebe33b26d015c5b17d53529f56d0d56687056"
+            "quelle": "538e86b88a06999f78bb8350371424a711704eec"
         },
         "tr": {
             "titel": "Yeni görünüm",
             "text": "Kentin renklerinde yeni tasarım; karşılama ekranı, hava durumu ve telefondaki alt menü ile.",
-            "quelle": "343ebe33b26d015c5b17d53529f56d0d56687056"
+            "quelle": "538e86b88a06999f78bb8350371424a711704eec"
         },
         "ru": {
             "titel": "Новый вид",
             "text": "Новый дизайн в цветах города с приветствием, погодой и панелью внизу на телефоне.",
-            "quelle": "343ebe33b26d015c5b17d53529f56d0d56687056"
+            "quelle": "538e86b88a06999f78bb8350371424a711704eec"
         }
     },
     "notdienste": {

@@ -42,7 +42,7 @@ class Module extends \humhub\components\Module
     /**
      * Ziele im neuen Design: [Text, Symbol, Space-URL oder null, Route, Farbe].
      * LEISTE steht in der Leiste (Handy unten, Computer oben), MEHR im Fach hinter „Mehr“ – das ist der Standard für
-     * Gäste und alle ohne eigene Auswahl. Angemeldete ordnen selbst: getLeiste(), „Leiste anpassen“ (LeisteController).
+     * Gäste und alle ohne eigene Auswahl. Angemeldete ordnen selbst: getLeiste(), „Navigationsleiste anpassen“ (LeisteController).
      */
     public const LEISTE = [
         'termine' => ['Termine', 'calendar', 'veranstaltungen', '/calendar/view/index', 'blau'],
