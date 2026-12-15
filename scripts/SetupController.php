@@ -223,6 +223,18 @@ class SetupController extends Controller
             }
             $this->stdout("$key gespeichert\n");
         }
+        // Cookie-Hinweis in den übrigen Sprachen (legal/cookies.<sprache>.md, Titel = Knopf); die Rechtstexte selbst nur deutsch
+        foreach (['en-US' => 'Got it', 'uk' => 'Зрозуміло', 'ar' => 'حسنًا', 'tr' => 'Anladım', 'ru' => 'Понятно'] as $lang => $title) {
+            $page = \humhub\modules\legal\models\Page::findOne(['page_key' => 'cookies', 'language' => $lang])
+                ?? new \humhub\modules\legal\models\Page(['page_key' => 'cookies', 'language' => $lang]);
+            $page->title = $title;
+            $page->content = trim(file_get_contents("/tmp/legal/cookies.$lang.md"));
+            if (!$page->save()) {
+                $this->stderr("cookies $lang: " . json_encode($page->getErrors()) . "\n");
+                return ExitCode::UNSPECIFIED_ERROR;
+            }
+            $this->stdout("cookies $lang gespeichert\n");
+        }
         Yii::$app->settings->set('defaultLanguage', 'de'); // Systemsprache (Gäste: designwahl)
         $settings = Yii::$app->getModule('legal')->settings;
         $settings->set('defaultLanguage', 'de');
