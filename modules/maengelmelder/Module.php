@@ -71,7 +71,7 @@ class Module extends ContentContainerModule
     public int $bestaetigungStunden = 48;
 
     /** Antwortadresse der Eingangsbestätigung und für Widerruf/Löschung */
-    public string $kontaktMail = 'smartcity@buergerliste-uffenheim.de';
+    public string $kontaktMail = 'app@rundumuffni.de';
 
     /** Kontaktdaten der Meldenden so viele Tage nach Abschluss der Meldung löschen */
     public int $kontaktAufbewahrungTage = 183;

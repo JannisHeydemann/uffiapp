@@ -1,5 +1,5 @@
 #!/bin/bash
-# Neues Mail-Passwort (Google-App-Passwort für smartcity@…) übernehmen, ohne Admin-Anmeldung:
+# Neues Mail-Passwort (Google-App-Passwort für app@rundumuffni.de) übernehmen, ohne Admin-Anmeldung:
 #   1. Passwort als einzige Zeile in secrets/mail_app_passwort speichern (Leerzeichen egal)
 #   2. scripts/mail-passwort.sh
 # Setzt es für Versand und Mail-Eingang, löscht die Datei danach und prüft den Mail-Eingang.

@@ -15,7 +15,7 @@ class Module extends ContentContainerModule
     public $resourcesPath = 'resources';
 
     /** Antwortadresse für Mails an Verfasser (Ablehnung eines Beitrags) */
-    public string $kontaktMail = 'smartcity@buergerliste-uffenheim.de';
+    public string $kontaktMail = 'app@rundumuffni.de';
 
     /** Gutscheine: so lange zeigt die Bestätigung nach dem Einlösen die Live-Ansicht */
     public int $bestaetigungMinuten = 15;

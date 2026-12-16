@@ -8,7 +8,7 @@ use humhub\modules\maengelmelder\components\MailEingang;
 use Yii;
 
 /**
- * Unzustellbare Kursmails an die Kursleitung melden. Kursmails gehen über das Postfach der Plattform (smartcity@…);
+ * Unzustellbare Kursmails an die Kursleitung melden. Kursmails gehen über das Postfach der Plattform (app@rundumuffni.de);
  * kommt eine Mail an Eltern nicht an, landet die Fehlermeldung („Mail Delivery Subsystem“) dort und nicht bei der
  * Kursleitung. `yii kurse/unzustellbar` holt diese Meldungen der letzten 3 Tage per IMAP (Client und Zugang wie der
  * Mail-Eingang des Mängelmelders), ordnet sie der Anmeldung zu (Kopfzeile X-Uffi-Anmeldung, bei älteren Mails über

@@ -21,7 +21,7 @@ class Module extends ContentContainerModule
     public string $calendarType = 'Vereine & Sport';
 
     /** Antwortadresse der Ablehnungs-Mails */
-    public string $kontaktMail = 'smartcity@buergerliste-uffenheim.de';
+    public string $kontaktMail = 'app@rundumuffni.de';
 
     public array $categories = [
         'Sport',

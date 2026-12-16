@@ -11,7 +11,7 @@ use Yii;
  */
 class OsmQuelle
 {
-    private const UA = 'community.rundumuffni.de Gewerbeverzeichnis (smartcity@buergerliste-uffenheim.de)';
+    private const UA = 'community.rundumuffni.de Gewerbeverzeichnis (app@rundumuffni.de)';
     private const OVERPASS = 'https://overpass-api.de/api/interpreter';
     /** Stadtgebiet mit Ortsteilen und etwas Rand; ob ein Betrieb wirklich in Uffenheim liegt, entscheidet die Adresse */
     private const BBOX = '49.46,10.10,49.62,10.36';

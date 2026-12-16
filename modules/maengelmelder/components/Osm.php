@@ -10,7 +10,7 @@ use Yii;
  */
 class Osm
 {
-    private const UA = 'community.rundumuffni.de Maengelmelder (smartcity@buergerliste-uffenheim.de)';
+    private const UA = 'community.rundumuffni.de Maengelmelder (app@rundumuffni.de)';
     private const TILE_URL = 'https://tile.openstreetmap.org/%d/%d/%d.png';
     private const CACHE_DAYS = 30;
     /** Nur Kacheln rund um Uffenheim (kein offener Proxy): Zoom 13–14 */

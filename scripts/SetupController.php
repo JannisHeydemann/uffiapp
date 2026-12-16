@@ -1935,7 +1935,7 @@ class SetupController extends Controller
         // Text der Ablehnungs-Mail (wird hier nur erzeugt, nicht verschickt)
         $b->begruendung = 'Beispiel-Begründung';
         $this->stdout("--- Ablehnungs-Mail (Vorschau) ---\n" . Yii::$app->view->renderFile('@vereine/views/mail/abgelehnt_text.php', [
-            'beitrag' => $b, 'name' => $autor->displayName, 'link' => $b->verein->getUrl(true), 'kontaktMail' => 'smartcity@buergerliste-uffenheim.de',
+            'beitrag' => $b, 'name' => $autor->displayName, 'link' => $b->verein->getUrl(true), 'kontaktMail' => 'app@rundumuffni.de',
         ]) . "---\n");
         if ($behalten) {
             $this->stdout("Behalten – entfernen mit: setup/vereinsbeitrag-entfernen {$b->id}\n");

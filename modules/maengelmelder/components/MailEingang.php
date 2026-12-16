@@ -11,7 +11,7 @@ use yii\web\UploadedFile;
 
 /**
  * Antworten der meldenden Person per E-Mail. Mails an sie (Eingangsbestätigung, Statusinfos, Nachrichten des
- * Bauhofs) haben als Antwortadresse „smartcity+m<Nr>-<Prüfcode>@…“ (Plus-Adresse, landet im Postfach von
+ * Bauhofs) haben als Antwortadresse „app+m<Nr>-<Prüfcode>@…“ (Plus-Adresse, landet im Postfach von
  * kontaktMail). `yii bauhof/mail-abrufen` holt ungelesene Mails der letzten 3 Tage per IMAP, nimmt die an diese Adressen (Zugang wie der
  * Mailversand: Benutzer/Passwort aus den HumHub-Mail-Einstellungen), legt Text und Fotos im Verlauf der Meldung ab
  * (bauhof_nachricht, buerger = 1, typ mail) und reicht sie an BuergerJob weiter (Glocke an den Bauhof, Weiterleitung
@@ -34,7 +34,7 @@ class MailEingang
 
     // ------------------------------------------------------------------ Antwortadresse
 
-    /** Antwortadresse für Mails zu einer Meldung, z. B. smartcity+m123-a1b2c3d4e5@buergerliste-uffenheim.de */
+    /** Antwortadresse für Mails zu einer Meldung, z. B. app+m123-a1b2c3d4e5@rundumuffni.de */
     public static function antwortAdresse(int $contentId): string
     {
         [$lokal, $domain] = explode('@', self::module()->kontaktMail, 2);

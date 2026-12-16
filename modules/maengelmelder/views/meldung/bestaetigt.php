@@ -28,7 +28,7 @@ use humhub\helpers\Html;
             <button type="submit" class="btn btn-primary"><i class="fa fa-check"></i> <?= Yii::t('MaengelmelderModule.base', 'E-Mail-Adresse bestätigen') ?></button>
             <?= Html::endForm() ?>
         <?php elseif ($abgelaufen): ?>
-            <div class="alert alert-warning" role="status"><?= Yii::t('MaengelmelderModule.base', 'Dieser Link ist abgelaufen. Deine Meldung ist trotzdem beim Bauhof – nur Infos per E-Mail bekommst du dazu nicht. Bei Fragen: {mail}', ['mail' => Html::mailto('smartcity@buergerliste-uffenheim.de')]) ?></div>
+            <div class="alert alert-warning" role="status"><?= Yii::t('MaengelmelderModule.base', 'Dieser Link ist abgelaufen. Deine Meldung ist trotzdem beim Bauhof – nur Infos per E-Mail bekommst du dazu nicht. Bei Fragen: {mail}', ['mail' => Html::mailto('app@rundumuffni.de')]) ?></div>
         <?php else: ?>
             <div class="alert alert-warning" role="status"><?= Yii::t('MaengelmelderModule.base', 'Dieser Bestätigungslink ist ungültig.') ?></div>
         <?php endif ?>
