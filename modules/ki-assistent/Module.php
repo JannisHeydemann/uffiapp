@@ -34,7 +34,7 @@ class Module extends \humhub\components\Module
      * Dazu kommen die Websites der Vereine aus dem Vereinsverzeichnis.
      */
     public array $linkDomains = [
-        'rundumuffni.de', 'uffenheim.de', 'stadtwerke-uffenheim.de', 'buergerliste-uffenheim.de',
+        'rundumuffni.de', 'uffenheim.de', 'stadtwerke-uffenheim.de',
         'bayern.de', 'bund.de', 'gov.de', 'bayernportal.de', 'komuna.net', 'kreis-nea.de', 'terminland.de',
         'personalausweisportal.de', 'bundesjustizamt.de', 'bundespolizei.de', 'auswaertiges-amt.de', 'personenstandsrecht.de',
         'datenschutz-bayern.de', 'digitale-verwaltung.de', 'buergerdienste-online.de', 'little-bird.de', 'vvm-info.de',

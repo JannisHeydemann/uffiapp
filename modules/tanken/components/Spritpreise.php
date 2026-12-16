@@ -64,7 +64,7 @@ class Spritpreise
                 'sort' => 'dist', 'type' => 'all', 'apikey' => $m->getApiKey()]);
         $ch = curl_init($url);
         curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 8, CURLOPT_CONNECTTIMEOUT => 5,
-            CURLOPT_USERAGENT => 'rundumuffni.de (Buergerliste Uffenheim e. V.)']);
+            CURLOPT_USERAGENT => 'rundumuffni.de (Uffni.App)']);
         $raw = curl_exec($ch);
         $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
         $fehler = curl_error($ch);

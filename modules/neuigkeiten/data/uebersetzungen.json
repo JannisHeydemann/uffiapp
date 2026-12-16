@@ -3485,28 +3485,28 @@
     "start": {
         "en": {
             "titel": "Uffni.App launches",
-            "text": "The citizens' and club network for Uffenheim is now live – run on a voluntary basis by the Bürgerliste Uffenheim.",
-            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
+            "text": "The citizens' and club network for Uffenheim is now live – run on a voluntary basis.",
+            "quelle": "bdfb5e6c78945bbd548756b3b0ef5c2b5be0154c"
         },
         "uk": {
             "titel": "Старт Uffni.App",
-            "text": "Мережа громади для Uffenheim, зокрема мешканців і клубів, стартує. Її веде на громадських засадах Bürgerliste Uffenheim.",
-            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
+            "text": "Мережа громади для Uffenheim, зокрема мешканців і клубів, стартує. Вона працює на громадських засадах.",
+            "quelle": "bdfb5e6c78945bbd548756b3b0ef5c2b5be0154c"
         },
         "ar": {
             "titel": "انطلاق Uffni.App",
-            "text": "شبكة المواطنين والجمعيات لأوفنهايم تنطلق الآن – تُدار تطوعاً من قبل قائمة المواطنين في أوفنهايم (Bürgerliste Uffenheim).",
-            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
+            "text": "شبكة المواطنين والجمعيات لأوفنهايم تنطلق الآن – تُدار تطوعاً.",
+            "quelle": "bdfb5e6c78945bbd548756b3b0ef5c2b5be0154c"
         },
         "tr": {
             "titel": "Uffni.App başlıyor",
-            "text": "Uffenheim için vatandaş ve dernek ağı yayında. Gönüllü olarak Bürgerliste Uffenheim tarafından işletiliyor.",
-            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
+            "text": "Uffenheim için vatandaş ve dernek ağı yayında. Gönüllü olarak işletiliyor.",
+            "quelle": "bdfb5e6c78945bbd548756b3b0ef5c2b5be0154c"
         },
         "ru": {
             "titel": "Запуск Uffni.App",
-            "text": "Сеть жителей и клубов для Uffenheim запускается – её ведёт на общественных началах Bürgerliste Uffenheim.",
-            "quelle": "9d0d10854207ec892e2025b117cdec2207cc548d"
+            "text": "Сеть жителей и клубов для Uffenheim запускается – она работает на общественных началах.",
+            "quelle": "bdfb5e6c78945bbd548756b3b0ef5c2b5be0154c"
         }
     }
 }

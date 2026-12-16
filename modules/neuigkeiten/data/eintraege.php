@@ -451,5 +451,5 @@ return [
         'text' => 'Alle Abfuhrtermine für Uffenheim und die Ortsteile in einem Kalender.'],
     ['id' => 'start', 'datum' => '2026-09-28', 'art' => 'neu', 'popup' => false,
         'titel' => 'Start der Uffni.App',
-        'text' => 'Das Bürger- und Vereinsnetzwerk für Uffenheim geht an den Start – betrieben ehrenamtlich von der Bürgerliste Uffenheim.'],
+        'text' => 'Das Bürger- und Vereinsnetzwerk für Uffenheim geht an den Start – ehrenamtlich betrieben.'],
 ];

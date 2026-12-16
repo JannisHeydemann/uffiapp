@@ -75,7 +75,7 @@ Muttersprachler haben sie nicht geprüft.
 
 ## Lizenz
 
-GNU Affero General Public License v3.0 (`LICENSE`), © Bürgerliste Uffenheim e. V.
+GNU Affero General Public License v3.0 (`LICENSE`), © die Autoren der Uffni.App
 Mitgelieferte Fremdbibliotheken behalten ihre Lizenz (Leaflet: BSD-2-Clause, bacon/bacon-qr-code: BSD-2-Clause,
 Nunito Sans: SIL Open Font License, Open Sans in `modules/kurse/resources/fonts`: SIL Open Font License).
 Per Composer bezogen und nicht im Repository (`modules/ki-assistent/composer.json`): anthropic-ai/sdk (MIT),
