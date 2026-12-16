@@ -60,6 +60,7 @@ $wertungText = ['s' => Yii::t('VereineModule.base', 'gewonnen'), 'u' => Yii::t('
         #fvs-heute .fvh-alle { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 8px; }
         #fvs-heute .fvh-weitere { display: block; width: 100%; text-align: start; font-size: .85em; font-weight: 600; padding: 6px 0 0; border: 0;
             border-top: 1px solid var(--bs-border-color, #e5e5e5); background: none; color: var(--bs-link-color, #446e88); cursor: pointer; }
+        #fvs-heute .fvh-demo { font-size: .75em; font-weight: 600; padding: 1px 7px; margin-left: 4px; border-radius: 9px; background: var(--bs-secondary-bg, #eee); color: var(--bs-secondary-color, #6b6b6b); }
         #fvs-heute .fvh-mehr { display: none; }
         #fvs-heute.fvh-offen .fvh-mehr { display: flex; }
         #fvs-heute .fvh-sport { flex: 0 0 auto; width: 16px; text-align: center; color: var(--bs-secondary-color, #6b6b6b); }
@@ -68,6 +69,7 @@ $wertungText = ['s' => Yii::t('VereineModule.base', 'gewonnen'), 'u' => Yii::t('
         <?php if ($live): ?><span class="fvh-punkt" aria-hidden="true"></span><?php else: ?><i class="fa <?= $nurFussball ? 'fa-futbol-o' : 'fa-trophy' ?>"></i><?php endif ?>
         <strong><?= $nurFussball ? ($live ? Yii::t('VereineModule.base', 'Fußball live') : Yii::t('VereineModule.base', 'Fußball heute'))
                 : ($live ? Yii::t('VereineModule.base', 'Sport live') : Yii::t('VereineModule.base', 'Sport heute')) ?></strong>
+        <?php if (array_filter($spiele, fn($s) => $s->spiel_id === 'simulation')): ?><span class="fvh-demo">Demo</span><?php endif ?>
     </div>
     <div class="panel-body">
         <?php foreach ($spiele as $i => $s): ?>

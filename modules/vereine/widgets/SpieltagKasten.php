@@ -37,13 +37,14 @@ class SpieltagKasten extends Widget
     }
 
     /**
-     * Vorführung: erfundenes laufendes Spiel, nur für das Konto, bei dem es eingeschaltet ist (vereine/simulation).
-     * Wird nie gespeichert – Gäste, andere Konten, Uffi, Wochenüberblick und der Liveticker-Abruf kennen es nicht.
+     * Vorführung: erfundenes laufendes Spiel für ein einzelnes Konto oder für alle samt Gästen (vereine/simulation),
+     * im Kasten als „Demo“ gekennzeichnet. Wird nie als Spiel gespeichert – Uffi, Wochenüberblick und der Liveticker-Abruf kennen es nicht.
      */
     private static function simulation(string $mannschaftId): ?VereinSpiel
     {
         $user = \Yii::$app->user->getIdentity();
-        $daten = $user ? json_decode((string)\Yii::$app->getModule('vereine')->settings->user($user)->get('spielSimulation'), true) : null;
+        $settings = \Yii::$app->getModule('vereine')->settings;
+        $daten = json_decode((string)(($user ? $settings->user($user)->get('spielSimulation') : null) ?: $settings->get('spielSimulation')), true);
         if (!is_array($daten)) {
             return null;
         }
