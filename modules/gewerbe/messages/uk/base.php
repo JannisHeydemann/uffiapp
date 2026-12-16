@@ -361,7 +361,7 @@ return [
     'Dein Text:' => 'Ваш текст:',
     'Fragen? Antworte einfach auf diese E-Mail oder schreib an {mail}.' => 'Є запитання? Просто дайте відповідь на цей лист або напишіть на {mail}.',
     'Viele Grüße' => 'З найкращими побажаннями',
-    'Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V.' => 'Uffni.App – громадська платформа Bürgerliste Uffenheim e. V.',
+    'Uffni.App – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim' => 'Uffni.App – Оператор: Rund um Uffni e. V. (у процесі заснування), 97215 Uffenheim',
     'Du kannst den Beitrag überarbeiten und über die Betriebsseite neu einreichen:' => 'Ви можете доопрацювати допис і подати його знову через сторінку підприємства:',
     '{name} hat einen Beitrag für {betrieb} eingereicht' => '{name} надіслав(-ла) допис для {betrieb}',
     'Dein Beitrag für {betrieb} ist veröffentlicht' => 'Ваш допис для {betrieb} опубліковано',

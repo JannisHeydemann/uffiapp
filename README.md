@@ -2,7 +2,7 @@
 
 Eigene Erweiterungen und Einrichtungsskripte der Bürgerplattform
 [community.rundumuffni.de](https://community.rundumuffni.de) für Uffenheim,
-betrieben von der Bürgerliste Uffenheim e. V. (kein Angebot der Stadt Uffenheim).
+Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim (kein Angebot der Stadt Uffenheim).
 
 Die Plattform läuft auf der [HumHub](https://www.humhub.com) Community Edition
 (offizielles Docker-Image `humhub/humhub`, Kern und Marketplace-Module unverändert).

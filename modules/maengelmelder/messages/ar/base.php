@@ -146,7 +146,7 @@ return [
     'Hallo {name},' => 'مرحبًا {name}،',
     'der Bauhof hat eine Nachricht zu deiner Mängelmeldung Nr. {nr} ({kategorie}, {ort}):' => 'لدى قسم الخدمات البلدية (Bauhof) رسالة بخصوص بلاغ العطل رقم {nr} ({kategorie}، {ort}):',
     'Du kannst einfach auf diese E-Mail antworten; deine Antwort geht an den Bauhof.' => 'يمكنك ببساطة الرد على هذه الرسالة؛ سيصل ردك إلى Bauhof.',
-    'Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V., kein Angebot der Stadt Uffenheim.' => 'Uffni.App – منصة المواطنين التابعة لـ Bürgerliste Uffenheim e. V.، وليست خدمة من مدينة أوفنهايم.',
+    'Uffni.App – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.' => 'Uffni.App – المشغّل: Rund um Uffni e. V. (قيد التأسيس), 97215 Uffenheim – ليست خدمة تابعة لمدينة أوفنهايم.',
     'Nachricht vom Bauhof zu deiner Mängelmeldung Nr. {nr}' => 'رسالة من Bauhof بخصوص بلاغ العطل رقم {nr}',
     'bei der Uffni.App ist eine Mängelmeldung (Nr. {nr}) mit dieser E-Mail-Adresse eingegangen.' => 'وصل إلى Uffni.App بلاغ عطل (رقم {nr}) بعنوان البريد الإلكتروني هذا.',
     'Bitte bestätige deine Adresse mit diesem Link (gültig {stunden} Stunden):' => 'يرجى تأكيد عنوانك عبر هذا الرابط (صالح لمدة {stunden} ساعة):',

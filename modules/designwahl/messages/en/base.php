@@ -123,7 +123,7 @@ return [
     'Willkommen in {ort}' => 'Welcome to {ort}',
     'Termine, Abfuhr, Notdienste und Neues aus der Stadt – ohne Anmeldung. Mit kostenlosem Konto zusätzlich: Mängel melden, Abfuhr-Erinnerung aufs Handy und mitreden.' => 'Events, waste collection, emergency services and news from town – no login needed. With a free account you can also report issues, get waste collection reminders on your phone and join the conversation.',
     'Konto anlegen' => 'Create account',
-    'Bürgerplattform der Bürgerliste Uffenheim e. V. – kein Angebot der Stadt Uffenheim.' => 'Citizens\' platform run by Bürgerliste Uffenheim e. V. – not a service of the Town of Uffenheim.',
+    'Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.' => 'Operator: Rund um Uffni e. V. (being founded), 97215 Uffenheim – not a service of the Town of Uffenheim.',
     'Wetter in Uffenheim' => 'Weather in Uffenheim',
     'Spritpreise' => 'Fuel prices',
     'Menü des Bereichs' => 'Section menu',

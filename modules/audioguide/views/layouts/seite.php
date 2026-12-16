@@ -102,7 +102,7 @@ $res = $this->context->module->getRessourcen();
 <?= $content ?>
 <footer>
     <div class="breite">
-        <a href="/">Uffni.App</a> – Bürgerplattform der Bürgerliste Uffenheim e. V., kein Angebot der Stadt Uffenheim.
+        <a href="/">Uffni.App</a> – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.
         Diese Seite speichert nur auf deinem Handy, welche Ziffern du schon gefunden hast.
         · <a href="/legal/page/view?pageKey=imprint">Impressum</a>
         · <a href="/legal/page/view?pageKey=privacy">Datenschutz</a>

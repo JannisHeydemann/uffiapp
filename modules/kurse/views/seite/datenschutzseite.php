@@ -1,7 +1,7 @@
 <?php
 /**
  * Datenschutzhinweise der eigenen Kursseite (/kurse/<slug>/datenschutz): Verein verantwortlich,
- * Bürgerliste Uffenheim e. V. als Auftragsverarbeiter (Plattform „Uffni.App“).
+ * Betreiber der Plattform „Uffni.App“ als Auftragsverarbeiter (bis zur Eintragung von Rund um Uffni e. V. die Bürgerliste Uffenheim e. V.).
  * Inhaltlich abgeleitet aus legal/datenschutz.md (Abschnitte 2–4, 7, 12, 14, 16) – bei Änderungen dort mitpflegen.
  * Rechtstext bewusst nur auf Deutsch (lang="de"); in anderen Sprachen steht oben ein übersetzter Hinweis darauf.
  *
@@ -29,17 +29,17 @@ $modul = Yii::$app->getModule('kurse');
     <?php endif ?>
     <div class="karte datenschutz" lang="de" dir="ltr">
         <h1 style="margin-top:0;font-size:1.6em">Datenschutz</h1>
-        <p class="grau klein">Stand: 11. November 2026</p>
+        <p class="grau klein">Stand: 16. Dezember 2026</p>
 
         <h2>1. Wer ist verantwortlich?</h2>
         <p>Verantwortlich für diese Kursseite und die Kursanmeldungen ist <strong><?= $name ?></strong><?= $email !== '' ? ' (E-Mail: ' . Html::mailto(Html::encode($email), $email) . ')' : '' ?>.
             <?= $seite->impressum_url ? 'Anschrift und Vertretung findest du im ' . Html::a('Impressum', $seite->impressum_url, ['rel' => 'noopener']) . '.' : '' ?></p>
-        <p>Die Seite läuft technisch auf der Bürgerplattform „Uffni.App“ der Bürgerliste Uffenheim e. V., Albrecht-Dürer-Str. 30, 97215 Uffenheim.
-            Die Bürgerliste verarbeitet die Daten nur im Auftrag und nach Weisung des Vereins (Auftragsverarbeitung, Art. 28 DSGVO)
-            und nutzt sie nicht für eigene Zwecke – auch nicht für ihre politische Arbeit oder für Werbung.</p>
+        <p>Die Seite läuft technisch auf der Bürgerplattform „Uffni.App“, Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim.
+            Bis zur Eintragung des Vereins ist die Bürgerliste Uffenheim e. V., Albrecht-Dürer-Str. 30, 97215 Uffenheim, dafür verantwortlich. Der Betreiber verarbeitet die Daten nur im Auftrag und nach Weisung von <?= $name ?> (Auftragsverarbeitung, Art. 28 DSGVO)
+            und nutzt sie nicht für eigene Zwecke – auch nicht für politische Arbeit oder für Werbung.</p>
 
         <h2>2. Server und Dienste</h2>
-        <p>Die Seite läuft auf einem eigenen Server der Bürgerliste in Deutschland. Schriften und Programmteile kommen vom eigenen Server.
+        <p>Die Seite läuft auf einem eigenen Server des Betreibers in Deutschland. Schriften und Programmteile kommen vom eigenen Server.
             Es gibt keine Werbung, keine Tracking- oder Analysedienste anderer Anbieter und keine eingebetteten Inhalte Dritter.</p>
 
         <h2>3. Beim Aufruf der Seite</h2>

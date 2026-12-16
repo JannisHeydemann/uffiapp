@@ -36,7 +36,7 @@ $sprache = str_starts_with(Yii::$app->language, 'de') ? [] : ['sprache' => Yii::
                     <a class="dn-hero-knopf" href="<?= Html::encode(Url::to(['/user/auth/login'])) ?>" data-pjax-prevent><?= Yii::t('DesignwahlModule.base', 'Konto anlegen') ?></a>
                     <a class="dn-hero-knopf dn-hero-knopf-hell" href="<?= Html::encode(Url::to(['/user/auth/login'])) ?>" data-pjax-prevent><?= Yii::t('DesignwahlModule.base', 'Anmelden') ?></a>
                 </p>
-                <p class="dn-hero-klein"><?= Yii::t('DesignwahlModule.base', 'Bürgerplattform der Bürgerliste Uffenheim e. V. – kein Angebot der Stadt Uffenheim.') ?></p>
+                <p class="dn-hero-klein"><?= Yii::t('DesignwahlModule.base', 'Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.') ?></p>
                 </div>
             <?php endif ?>
         </div>

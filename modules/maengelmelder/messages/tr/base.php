@@ -146,7 +146,7 @@ return [
     'Hallo {name},' => 'Merhaba {name},',
     'der Bauhof hat eine Nachricht zu deiner Mängelmeldung Nr. {nr} ({kategorie}, {ort}):' => 'belediye hizmet birimi (Bauhof) arıza bildirimin no. {nr} ({kategorie}, {ort}) hakkında bir mesaj gönderdi:',
     'Du kannst einfach auf diese E-Mail antworten; deine Antwort geht an den Bauhof.' => 'Bu e-postayı yanıtlaman yeterli; yanıtın Bauhof’a gider.',
-    'Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V., kein Angebot der Stadt Uffenheim.' => 'Uffni.App – Bürgerliste Uffenheim e. V.’nin vatandaş platformu, Uffenheim Belediyesi’nin bir hizmeti değildir.',
+    'Uffni.App – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.' => 'Uffni.App – İşletmeci: Rund um Uffni e. V. (kuruluş aşamasında), 97215 Uffenheim – Uffenheim Belediyesi\'nin bir hizmeti değildir.',
     'Nachricht vom Bauhof zu deiner Mängelmeldung Nr. {nr}' => 'Arıza bildirimin no. {nr} hakkında Bauhof’tan mesaj',
     'bei der Uffni.App ist eine Mängelmeldung (Nr. {nr}) mit dieser E-Mail-Adresse eingegangen.' => 'Uffni.App’e bu e-posta adresiyle bir arıza bildirimi (no. {nr}) ulaştı.',
     'Bitte bestätige deine Adresse mit diesem Link (gültig {stunden} Stunden):' => 'Lütfen adresini bu bağlantıyla onayla ({stunden} saat geçerli):',

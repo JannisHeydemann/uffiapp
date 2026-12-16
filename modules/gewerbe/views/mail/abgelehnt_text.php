@@ -39,5 +39,5 @@ $t = fn($s, $p = []) => Yii::t('GewerbeModule.base', $s, $p);
 
 <?= $t('Viele Grüße') ?>
 
-<?= $t('Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V.') ?>
+<?= $t('Uffni.App – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim') ?>
 

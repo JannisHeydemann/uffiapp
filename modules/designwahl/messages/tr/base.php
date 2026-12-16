@@ -123,7 +123,7 @@ return [
     'Willkommen in {ort}' => '{ort}\'e hoş geldin',
     'Termine, Abfuhr, Notdienste und Neues aus der Stadt – ohne Anmeldung. Mit kostenlosem Konto zusätzlich: Mängel melden, Abfuhr-Erinnerung aufs Handy und mitreden.' => 'Etkinlikler, çöp toplama, nöbetçi hizmetler ve şehirden haberler – giriş yapmadan. Ücretsiz bir hesapla ayrıca: sorun bildir, çöp toplama hatırlatmasını telefonuna al ve sohbete katıl.',
     'Konto anlegen' => 'Hesap oluştur',
-    'Bürgerplattform der Bürgerliste Uffenheim e. V. – kein Angebot der Stadt Uffenheim.' => 'Bürgerliste Uffenheim e. V. tarafından işletilen vatandaş platformu – Uffenheim Belediyesi\'nin bir hizmeti değildir.',
+    'Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.' => 'İşletmeci: Rund um Uffni e. V. (kuruluş aşamasında), 97215 Uffenheim – Uffenheim Belediyesi\'nin bir hizmeti değildir.',
     'Wetter in Uffenheim' => 'Uffenheim\'da hava',
     'Spritpreise' => 'Akaryakıt fiyatları',
     'Menü des Bereichs' => 'Bölüm menüsü',

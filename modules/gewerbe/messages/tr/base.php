@@ -361,7 +361,7 @@ return [
     'Dein Text:' => 'Metnin:',
     'Fragen? Antworte einfach auf diese E-Mail oder schreib an {mail}.' => 'Sorun mu var? Bu e-postayı yanıtlaman ya da {mail} adresine yazman yeterli.',
     'Viele Grüße' => 'Selamlar',
-    'Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V.' => 'Uffni.App – Bürgerliste Uffenheim e. V.’nin vatandaş platformu',
+    'Uffni.App – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim' => 'Uffni.App – İşletmeci: Rund um Uffni e. V. (kuruluş aşamasında), 97215 Uffenheim',
     'Du kannst den Beitrag überarbeiten und über die Betriebsseite neu einreichen:' => 'Gönderiyi düzenleyip işletme sayfası üzerinden yeniden gönderebilirsin:',
     '{name} hat einen Beitrag für {betrieb} eingereicht' => '{name}, {betrieb} için bir gönderi sundu',
     'Dein Beitrag für {betrieb} ist veröffentlicht' => '{betrieb} için gönderin yayımlandı',

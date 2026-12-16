@@ -123,7 +123,7 @@ return [
     'Willkommen in {ort}' => 'Добро пожаловать в {ort}',
     'Termine, Abfuhr, Notdienste und Neues aus der Stadt – ohne Anmeldung. Mit kostenlosem Konto zusätzlich: Mängel melden, Abfuhr-Erinnerung aufs Handy und mitreden.' => 'События, вывоз мусора, дежурные службы и новости города – без входа. С бесплатным аккаунтом ещё и: сообщать о проблемах, получать напоминания о вывозе мусора на телефон и участвовать в обсуждениях.',
     'Konto anlegen' => 'Создать аккаунт',
-    'Bürgerplattform der Bürgerliste Uffenheim e. V. – kein Angebot der Stadt Uffenheim.' => 'Гражданская платформа Bürgerliste Uffenheim e. V. – не сервис города Уффенхайм.',
+    'Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.' => 'Оператор: Rund um Uffni e. V. (в процессе учреждения), 97215 Uffenheim – не сервис города Уффенхайм.',
     'Wetter in Uffenheim' => 'Погода в Уффенхайме',
     'Spritpreise' => 'Цены на топливо',
     'Menü des Bereichs' => 'Меню раздела',

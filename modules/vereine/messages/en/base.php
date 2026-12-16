@@ -195,7 +195,7 @@ return [
     'Dein Text:' => 'Your text:',
     'Fragen? Antworte einfach auf diese E-Mail oder schreib an {mail}.' => 'Questions? Just reply to this e-mail or write to {mail}.',
     'Viele Grüße' => 'Best regards',
-    'Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V.' => 'Uffni.App – citizens’ platform of Bürgerliste Uffenheim e. V.',
+    'Uffni.App – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim' => 'Uffni.App – Operator: Rund um Uffni e. V. (being founded), 97215 Uffenheim',
     'Du kannst den Beitrag überarbeiten und über die Vereinsseite neu einreichen:' => 'You can revise the post and submit it again via the club page:',
     // Spiele & Ergebnisse (BFV)
     'Spiele & Ergebnisse' => 'Matches & results',

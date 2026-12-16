@@ -146,7 +146,7 @@ return [
     'Hallo {name},' => 'Hello {name},',
     'der Bauhof hat eine Nachricht zu deiner Mängelmeldung Nr. {nr} ({kategorie}, {ort}):' => 'the municipal works depot (Bauhof) has a message about your defect report no. {nr} ({kategorie}, {ort}):',
     'Du kannst einfach auf diese E-Mail antworten; deine Antwort geht an den Bauhof.' => 'You can simply reply to this e-mail; your reply goes to the Bauhof.',
-    'Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V., kein Angebot der Stadt Uffenheim.' => 'Uffni.App – citizens’ platform of Bürgerliste Uffenheim e. V., not a service of the town of Uffenheim.',
+    'Uffni.App – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.' => 'Uffni.App – Operator: Rund um Uffni e. V. (being founded), 97215 Uffenheim – not a service of the Town of Uffenheim.',
     'Nachricht vom Bauhof zu deiner Mängelmeldung Nr. {nr}' => 'Message from the Bauhof about your defect report no. {nr}',
     'bei der Uffni.App ist eine Mängelmeldung (Nr. {nr}) mit dieser E-Mail-Adresse eingegangen.' => 'a defect report (no. {nr}) with this e-mail address has been received by the Uffni.App.',
     'Bitte bestätige deine Adresse mit diesem Link (gültig {stunden} Stunden):' => 'Please confirm your address with this link (valid for {stunden} hours):',

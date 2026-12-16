@@ -17,8 +17,8 @@ $verein = Html::encode($kurs->verein->name);
 <div lang="de" dir="ltr">
 <p><strong>Verantwortlich</strong> für die Anmeldedaten zu diesem Kurs ist der Verein <?= $verein ?>
     (Kontakt: <?= Html::mailto(Html::encode($kurs->kontakt_email), $kurs->kontakt_email) ?>).
-    Die Uffni.App der Bürgerliste Uffenheim e. V. stellt die Anmeldung technisch bereit und verarbeitet die Daten
-    nur im Auftrag und nach Weisung des Vereins (Auftragsverarbeitung, Art. 28 DSGVO).</p>
+    Die Uffni.App (Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim; bis zur Eintragung verantwortlich: Bürgerliste Uffenheim e. V.)
+    stellt die Anmeldung technisch bereit und verarbeitet die Daten nur im Auftrag und nach Weisung von <?= $verein ?> (Auftragsverarbeitung, Art. 28 DSGVO).</p>
 <p><strong>Welche Daten:</strong> Vor- und Nachname und Geburtsdatum des Kindes, freiwillige Angaben zum Schwimmstand,
     Name, E-Mail-Adresse und Telefonnummer(n) der/des Erziehungsberechtigten, Mitgliedschaft, Zahlart und Zahlungsstatus,
     Zeitpunkte von Anmeldung, Bestätigung und Abmeldung. Gesundheitsdaten fragen wir nicht ab – wichtige Hinweise klärst du bitte direkt mit der Kursleitung.</p>

@@ -146,7 +146,7 @@ return [
     'Hallo {name},' => 'Привіт, {name}!',
     'der Bauhof hat eine Nachricht zu deiner Mängelmeldung Nr. {nr} ({kategorie}, {ort}):' => 'комунальна служба (Bauhof) надіслала повідомлення щодо вашого повідомлення про несправність № {nr} ({kategorie}, {ort}):',
     'Du kannst einfach auf diese E-Mail antworten; deine Antwort geht an den Bauhof.' => 'Можна просто відповісти на цей лист; відповідь отримає Bauhof.',
-    'Uffni.App – Bürgerplattform der Bürgerliste Uffenheim e. V., kein Angebot der Stadt Uffenheim.' => 'Uffni.App – громадська платформа Bürgerliste Uffenheim e. V., не сервіс міста Уффенгайм.',
+    'Uffni.App – Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.' => 'Uffni.App – Оператор: Rund um Uffni e. V. (у процесі заснування), 97215 Uffenheim – не є сервісом міста Уффенгайм.',
     'Nachricht vom Bauhof zu deiner Mängelmeldung Nr. {nr}' => 'Повідомлення від Bauhof щодо вашого повідомлення про несправність № {nr}',
     'bei der Uffni.App ist eine Mängelmeldung (Nr. {nr}) mit dieser E-Mail-Adresse eingegangen.' => 'в Uffni.App надійшло повідомлення про несправність (№ {nr}) з цією адресою e-mail.',
     'Bitte bestätige deine Adresse mit diesem Link (gültig {stunden} Stunden):' => 'Підтвердіть свою адресу за цим посиланням (дійсне {stunden} год.):',

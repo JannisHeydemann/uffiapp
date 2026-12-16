@@ -123,7 +123,7 @@ return [
     'Willkommen in {ort}' => 'مرحبًا بك في {ort}',
     'Termine, Abfuhr, Notdienste und Neues aus der Stadt – ohne Anmeldung. Mit kostenlosem Konto zusätzlich: Mängel melden, Abfuhr-Erinnerung aufs Handy und mitreden.' => 'المواعيد وجمع النفايات وخدمات الطوارئ وأخبار المدينة – بدون تسجيل دخول. ومع حساب مجاني يمكنك أيضًا: الإبلاغ عن الأعطال، وتلقي تذكير بمواعيد جمع النفايات على هاتفك، والمشاركة في النقاش.',
     'Konto anlegen' => 'إنشاء حساب',
-    'Bürgerplattform der Bürgerliste Uffenheim e. V. – kein Angebot der Stadt Uffenheim.' => 'منصة مدنية تديرها جمعية Bürgerliste Uffenheim e. V. – وليست خدمة تابعة لمدينة أوفنهايم.',
+    'Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim – kein Angebot der Stadt Uffenheim.' => 'المشغّل: Rund um Uffni e. V. (قيد التأسيس), 97215 Uffenheim – ليست خدمة تابعة لمدينة أوفنهايم.',
     'Wetter in Uffenheim' => 'الطقس في أوفنهايم',
     'Spritpreise' => 'أسعار الوقود',
     'Menü des Bereichs' => 'قائمة القسم',
