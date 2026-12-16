@@ -27,9 +27,37 @@ class SpieltagKasten extends Widget
         // Abgesetzte Spiele stehen mit drin, damit niemand umsonst hinfährt
         $spiele = $label ? VereinSpiel::find()->where(['mannschaft_id' => array_keys($label), 'datum' => date('Y-m-d')])
             ->orderBy(['uhrzeit' => SORT_ASC])->all() : [];
+        if ($label && ($simulation = self::simulation((string)array_key_first($label))) !== null) {
+            array_unshift($spiele, $simulation);
+        }
         if (!$spiele || $vereine[0]->getSpieleUrl() === null) {
             return '';
         }
         return $this->render('spieltag', ['spiele' => $spiele, 'label' => $label, 'verein' => $vereine[0], 'vereinVon' => $verein, 'zeilen' => $this->zeilen]);
+    }
+
+    /**
+     * Vorführung: erfundenes laufendes Spiel, nur für das Konto, bei dem es eingeschaltet ist (vereine/simulation).
+     * Wird nie gespeichert – Gäste, andere Konten, Uffi, Wochenüberblick und der Liveticker-Abruf kennen es nicht.
+     */
+    private static function simulation(string $mannschaftId): ?VereinSpiel
+    {
+        $user = \Yii::$app->user->getIdentity();
+        $daten = $user ? json_decode((string)\Yii::$app->getModule('vereine')->settings->user($user)->get('spielSimulation'), true) : null;
+        if (!is_array($daten)) {
+            return null;
+        }
+        return new VereinSpiel([
+            'mannschaft_id' => $mannschaftId,
+            'spiel_id' => 'simulation',
+            'datum' => date('Y-m-d'),
+            'uhrzeit' => '00:00',
+            'heim' => $daten['heim'],
+            'gast' => $daten['gast'],
+            'heim_eigen' => 1,
+            'ticker_status' => 'live',
+            'ticker_stand' => $daten['stand'],
+            'ticker_minute' => 46 + intdiv(time(), 60) % 44, // läuft mit, immer zweite Halbzeit
+        ]);
     }
 }

@@ -22,9 +22,29 @@ use yii\console\ExitCode;
  *       zu Ergebnissen (für Quellen, die keinen Abruf erlauben); „-“ entfernt ihn
  *   /app/yii vereine/spielquelle <verein-id> <dbb|bvv|bbv|-> [kennung] [name]   Verein mit einer anderen Quelle verknüpfen
  *       bzw. lösen; Kennung: dbb Vereinsnummer (3777), bvv Suchbegriff im Mannschaftsnamen („SB Uffenheim“), bbv Vereinsnummer (07-0350)
+ *   /app/yii vereine/simulation <benutzername> <gegner|-> [stand]   Vorführung: laufendes Heimspiel der ersten Fußballmannschaft
+ *       im Kasten der Startseite, nur für dieses Konto sichtbar und nirgends gespeichert; „-“ schaltet es ab
  */
 class VereineController extends Controller
 {
+    public function actionSimulation(string $benutzer, string $gegner, string $stand = '0:0')
+    {
+        $user = \humhub\modules\user\models\User::findOne(['username' => $benutzer]);
+        if ($user === null || !preg_match('/^\d+:\d+$/', $stand)) {
+            $this->stderr("Konto nicht gefunden oder Stand nicht in der Form 2:0\n");
+            return ExitCode::USAGE;
+        }
+        $settings = Yii::$app->getModule('vereine')->settings->user($user);
+        if ($gegner === '-') {
+            $settings->delete('spielSimulation');
+            $this->stdout("Simulation für {$benutzer} aus\n");
+            return ExitCode::OK;
+        }
+        $settings->set('spielSimulation', json_encode(['heim' => '1. FV Uffenheim', 'gast' => $gegner, 'stand' => $stand], JSON_UNESCAPED_UNICODE));
+        $this->stdout("Simulation für {$benutzer}: 1. FV Uffenheim – {$gegner} {$stand}\n");
+        return ExitCode::OK;
+    }
+
     public function actionSpiele()
     {
         $fehler = false;
