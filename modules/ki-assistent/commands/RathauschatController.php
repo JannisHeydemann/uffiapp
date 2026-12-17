@@ -18,7 +18,7 @@ use yii\console\ExitCode;
  * Rathaus-Chat verwalten:
  *   /app/yii rathauschat/einrichten              Gruppe „RathausChat“ (Recht) + privaten Space „Rathaus-Chat“ anlegen (idempotent)
  *   /app/yii rathauschat/mitarbeiter <benutzer>  in Gruppe und Space aufnehmen (mit „entfernen“ als 2. Argument: herausnehmen)
- *   /app/yii rathauschat/freigabe [0|1]          Knopf für alle Bürger (1) oder nur Systemadmins (0); ohne Argument: Stand
+ *   /app/yii rathauschat/freigabe [0|test|1]     aus für alle samt Admins (0, Space archiviert), nur Admins + Rolle (test), alle (1); ohne Argument: Stand
  *   /app/yii rathauschat/selbsttest              Ablauf ohne KI und ohne Mails in einer Transaktion (Rollback)
  */
 class RathauschatController extends Controller
@@ -71,7 +71,7 @@ class RathauschatController extends Controller
         Yii::$app->cache->flush();
         $this->stdout("Space „{$space->name}“ (privat), Startseite $start\n"
             . "Gruppe {$gruppe->name} (id {$gruppe->id}): " . $gruppe->getGroupUsers()->count() . " Mitglieder\n"
-            . 'Freigabe für Bürger: ' . (Rathauschat::freigegeben() ? 'alle' : 'nur Systemadmins') . "\n");
+            . 'Freigabe: ' . self::standText() . "\n");
         return ExitCode::OK;
     }
 
@@ -107,11 +107,26 @@ class RathauschatController extends Controller
     public function actionFreigabe(?string $an = null)
     {
         if ($an !== null) {
-            Rathauschat::modul()->settings->set('rathauschat_freigabe', $an === '1' ? '1' : '0');
+            if (!in_array($an, ['0', 'test', '1'], true)) {
+                $this->stderr("Erlaubt: 0, test oder 1\n");
+                return ExitCode::USAGE;
+            }
+            Rathauschat::modul()->settings->set('rathauschat_freigabe', $an);
+            // Abgeschaltet: Space archivieren, damit er auch bei Admins nicht mehr in Space-Auswahl und -Liste steht
+            $space = Rathauschat::space();
+            if ($space !== null && $space->isArchived() !== ($an === '0')) {
+                $an === '0' ? $space->archive() : $space->unarchive();
+            }
             Yii::$app->cache->flush();
         }
-        $this->stdout('Rathaus-Chat für Bürger: ' . (Rathauschat::freigegeben() ? 'freigegeben (alle)' : 'nur Systemadmins') . "\n");
+        $this->stdout('Rathaus-Chat: ' . self::standText() . "\n");
         return ExitCode::OK;
+    }
+
+    private static function standText(): string
+    {
+        return ['0' => 'abgeschaltet (auch für Admins)', 'test' => 'nur Systemadmins und Rolle RathausChat',
+            '1' => 'freigegeben (alle)'][Rathauschat::stand()];
     }
 
     /** Ablauf prüfen: Start ohne Besetzung → Nachricht, Annehmen, Antworten (da/nicht da), Warteschlange, Beenden, Aufräumen */

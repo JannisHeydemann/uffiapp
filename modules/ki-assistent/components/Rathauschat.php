@@ -64,13 +64,23 @@ class Rathauschat
             'allgemein' => 'Allgemeine Anfrage'][$stelle] ?? $stelle;
     }
 
-    /** Für alle freigegeben (Admin: /app/yii rathauschat/freigabe 1); sonst sehen nur Systemadmins den Knopf */
-    public static function freigegeben(): bool
+    /**
+     * Stand der Freigabe (/app/yii rathauschat/freigabe): „1“ = alle, „test“ = nur Systemadmins und Rolle RathausChat,
+     * sonst ganz abgeschaltet – auch für Systemadmins (seit 17.12.2026)
+     */
+    public static function stand(): string
     {
-        return (string)self::modul()->settings->get('rathauschat_freigabe') === '1';
+        $s = (string)self::modul()->settings->get('rathauschat_freigabe');
+        return in_array($s, ['1', 'test'], true) ? $s : '0';
     }
 
-    /** Knopf für Bürger: freigegeben, oder Systemadmin bzw. Rolle RathausChat (damit Mitarbeitende die Bürgersicht kennen) */
+    /** Für alle Bürger freigegeben */
+    public static function freigegeben(): bool
+    {
+        return self::stand() === '1';
+    }
+
+    /** Knopf für Bürger: freigegeben, oder im Teststand Systemadmin bzw. Rolle RathausChat (damit Mitarbeitende die Bürgersicht kennen) */
     public static function sichtbar(): bool
     {
         return self::freigegeben() || self::darfBedienen();
@@ -78,7 +88,7 @@ class Rathauschat
 
     public static function darfBedienen(): bool
     {
-        if (Yii::$app->user->isGuest) {
+        if (self::stand() === '0' || Yii::$app->user->isGuest) {
             return false;
         }
         return Yii::$app->user->isAdmin() || Yii::$app->user->can(RathausChatBedienen::class);
