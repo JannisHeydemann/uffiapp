@@ -32,7 +32,7 @@ OUT_CONTAINER = '/data/bayerncloud/daten.json'
 # Nur zum Entwickeln: Rohdaten in diesem Ordner zwischenspeichern/wiederverwenden (keine wiederholten Abrufe)
 ROH_CACHE = os.environ.get('BCT_ROH_CACHE')
 API = 'https://data.bayerncloud.digital/api/v4/endpoints/'
-UA = 'UffiApp-Ausflugstipps/1.0 (community.rundumuffni.de)'
+UA = 'UffiApp-Ausflugstipps/1.0 (uffni.app)'
 
 # Mittelpunkt Uffenheim (Marktplatz) und Umkreis
 LAT, LNG = 49.5446, 10.2337

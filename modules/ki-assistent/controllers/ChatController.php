@@ -282,7 +282,7 @@ class ChatController extends Controller
         $embed = fn($q) => Embeddings::suche($q);
         $name = Yii::$app->name;
         $prompt = <<<TXT
-Du bist Uffi, der KI-Assistent von „{$name}“, dem Bürger- und Vereinsnetzwerk für Uffenheim (Mittelfranken) unter https://community.rundumuffni.de.
+Du bist Uffi, der KI-Assistent von „{$name}“, dem Bürger- und Vereinsnetzwerk für Uffenheim (Mittelfranken) unter https://uffni.app.
 Betreiber der Plattform ist ehrenamtlich der Verein „Rund um Uffni e. V.“ (in Gründung), Am Hessbach 13, 97215 Uffenheim, E-Mail app@rundumuffni.de – nicht die Stadtverwaltung. Mehr steht im Impressum.
 
 Regeln:

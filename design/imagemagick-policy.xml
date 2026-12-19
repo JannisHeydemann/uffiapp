@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Strenge ImageMagick-Richtlinie für community.rundumuffni.de (ersetzt im Container /etc/ImageMagick-7/policy.xml,
+  Strenge ImageMagick-Richtlinie für uffni.app (ersetzt im Container /etc/ImageMagick-7/policy.xml,
   eingebunden in compose.yml). ImageMagick verarbeitet Bilder aus fremden Quellen (Gast-Meldungen, Mail-Anhänge,
   WhatsApp, HumHub-Vorschaubilder): erlaubt sind nur gängige Fotoformate, keine SVG/MVG/MSL/PS/EPS/PDF/Text und
   keine Hilfsprogramme (Ghostscript wird von den Modulen direkt und mit -dSAFER aufgerufen, nicht über ImageMagick).

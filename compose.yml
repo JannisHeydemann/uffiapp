@@ -1,4 +1,4 @@
-# HumHub für community.rundumuffni.de
+# HumHub für uffni.app
 # Basis: offizielles Image https://github.com/humhub/docker
 # Das humhub-Image startet per supervisord Webserver (FrankenPHP/Caddy inkl. HTTPS),
 # Scheduler (Cron) und Queue-Worker in einem Container.

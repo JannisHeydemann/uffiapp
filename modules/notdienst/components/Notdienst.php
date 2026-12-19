@@ -35,7 +35,7 @@ class Notdienst
             CURLOPT_RETURNTRANSFER => true,
             CURLOPT_FOLLOWLOCATION => true,
             CURLOPT_TIMEOUT => 30,
-            CURLOPT_USERAGENT => 'community.rundumuffni.de Notdienst',
+            CURLOPT_USERAGENT => 'uffni.app Notdienst',
         ]);
         $raw = curl_exec($ch);
         $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);

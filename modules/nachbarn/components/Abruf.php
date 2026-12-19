@@ -13,7 +13,7 @@ use Yii;
  */
 class Abruf
 {
-    public const AGENT = 'Mozilla/5.0 (compatible; UffiApp-Nachbargemeinden; +https://community.rundumuffni.de)';
+    public const AGENT = 'Mozilla/5.0 (compatible; UffiApp-Nachbargemeinden; +https://uffni.app)';
 
     /** @var string[] Protokollzeilen */
     public array $protokoll = [];

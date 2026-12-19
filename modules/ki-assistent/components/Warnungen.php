@@ -52,7 +52,7 @@ class Warnungen
         curl_setopt_array($ch, [
             CURLOPT_RETURNTRANSFER => true,
             CURLOPT_TIMEOUT => 5,
-            CURLOPT_USERAGENT => 'community.rundumuffni.de Warnungen',
+            CURLOPT_USERAGENT => 'uffni.app Warnungen',
         ]);
         $raw = curl_exec($ch);
         $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);

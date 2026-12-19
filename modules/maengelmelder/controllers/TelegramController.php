@@ -12,7 +12,7 @@ use Yii;
 use yii\web\Response;
 
 /**
- * Webhook der Telegram Bot API: https://community.rundumuffni.de/maengelmelder/telegram
+ * Webhook der Telegram Bot API: https://uffni.app/maengelmelder/telegram
  * Ohne Anmeldung erreichbar, abgesichert über das Secret-Token im Kopf (X-Telegram-Bot-Api-Secret-Token).
  * Verbinden per „/start <Code>“ (persönlicher Link), danach laufen Nachrichten/Knöpfe über Bauhof::verarbeiten.
  */

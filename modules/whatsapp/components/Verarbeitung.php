@@ -24,8 +24,8 @@ class Verarbeitung
     public const HILFE = "Hallo! Das ist die Termin-Nummer von rundumuffni.de 🗓️\n\n"
         . "Leite uns einfach den Beitrag mit der Veranstaltung aus der WhatsApp-Community weiter – am besten das Plakat "
         . "als Bild, gern mit Text. Wir lesen Datum, Uhrzeit und Ort aus und stellen den Termin nach kurzer Prüfung in den "
-        . "Kalender auf https://community.rundumuffni.de.\n\nBilder und Texte, die du schickst, werden dafür von einer KI "
-        . "ausgewertet. Datenschutz: https://community.rundumuffni.de/legal/page/view?pageKey=privacy";
+        . "Kalender auf https://uffni.app.\n\nBilder und Texte, die du schickst, werden dafür von einer KI "
+        . "ausgewertet. Datenschutz: https://uffni.app/legal/page/view?pageKey=privacy";
 
     /** Vor dem Speichern im Termin-Eingang; wer die Nachricht übernimmt, setzt $handled (z. B. Bauhof-Mitarbeiter) */
     public const EVENT_EMPFANGEN = 'empfangen';

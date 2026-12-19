@@ -13,7 +13,7 @@ use Yii;
  */
 class Logo
 {
-    private const UA = 'community.rundumuffni.de Gewerbeverzeichnis (https://community.rundumuffni.de; Kontakt siehe Impressum)';
+    private const UA = 'uffni.app Gewerbeverzeichnis (https://uffni.app; Kontakt siehe Impressum)';
 
     /** @return string|null Fehler/Grund, null bei Erfolg */
     public static function holen(Betrieb $betrieb): ?string

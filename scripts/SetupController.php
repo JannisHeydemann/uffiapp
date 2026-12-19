@@ -1,6 +1,6 @@
 <?php
 /**
- * Einmalige Grundstruktur für community.rundumuffni.de anlegen.
+ * Einmalige Grundstruktur für uffni.app anlegen.
  * Aufruf: scripts/run-setup.sh (registriert diesen Controller temporär als "setup").
  * Idempotent: vorhandene Spaces (gleicher Name) werden übersprungen.
  */
@@ -2977,7 +2977,7 @@ class SetupController extends Controller
                 \yii\helpers\Url::to(['/neuigkeiten/hilfe/seite', 'seite' => 'regeln']));
             $pruefe('Leichte Sprache in allen Sprachen deutsch', str_contains($modul->hilfeHtml('leichte-sprache', 'en'), 'Leichter Sprache'));
             $hEn = $modul->hilfeHtml('app');
-            $pruefe('Hilfe englisch', !str_contains($hEn, 'So nutzt du') && str_contains($hEn, 'community.rundumuffni.de'));
+            $pruefe('Hilfe englisch', !str_contains($hEn, 'So nutzt du') && str_contains($hEn, 'uffni.app'));
             $rgEn = \humhub\modules\neuigkeiten\widgets\Rundgang::widget();
             $pruefe('Rundgang englisch', str_contains($rgEn, 'Ask Uffi') && str_contains($rgEn, 'Skip the tour') && !str_contains($rgEn, 'Weiter'));
             Yii::$app->language = 'de';
@@ -3441,7 +3441,7 @@ class SetupController extends Controller
                 $system = "You translate an HTML help page of a German local community platform for the town of Uffenheim (Bavaria) into {$sprache}. "
                     . "Translate only the visible text and the aria-label values. Keep every HTML tag, attribute, class, id, href and every placeholder "
                     . "in double curly braces exactly as it is. Use the informal friendly form of address. Keep names unchanged: Uffi, Uffni.App, "
-                    . "Uffenheim, HumHub, community.rundumuffni.de, App Store, Google Play, Safari, Chrome, e-mail addresses. Translate feature and menu names such as „Mängelmelder“ (report a problem), „Ideen & Vorschläge“ (ideas & suggestions) and „Melden“ (report) like a localized app would. Button and menu labels "
+                    . "Uffenheim, HumHub, uffni.app, App Store, Google Play, Safari, Chrome, e-mail addresses. Translate feature and menu names such as „Mängelmelder“ (report a problem), „Ideen & Vorschläge“ (ideas & suggestions) and „Melden“ (report) like a localized app would. Button and menu labels "
                     . "of iOS/Android (e.g. „Zum Home-Bildschirm“, „App installieren“) use the official {$sprache} wording of those systems. "
                     . "Output only the translated HTML, no explanation, no code fence.";
                 [$antwort, $in, $out] = $claude->ask($system, [['role' => 'user', 'text' => $de]]);
@@ -3672,7 +3672,7 @@ class SetupController extends Controller
             $ch = curl_init($url);
             curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_TIMEOUT => 60,
                 CURLOPT_MAXFILESIZE => 15_000_000,
-                CURLOPT_USERAGENT => 'community.rundumuffni.de Vereinsverzeichnis (https://community.rundumuffni.de; Kontakt siehe Impressum)']);
+                CURLOPT_USERAGENT => 'uffni.app Vereinsverzeichnis (https://uffni.app; Kontakt siehe Impressum)']);
             $data = curl_exec($ch);
             $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
             curl_close($ch);
@@ -3729,7 +3729,7 @@ class SetupController extends Controller
             CURLOPT_RETURNTRANSFER => true,
             CURLOPT_FOLLOWLOCATION => true,
             CURLOPT_TIMEOUT => 60,
-            CURLOPT_USERAGENT => 'community.rundumuffni.de RSS-Import',
+            CURLOPT_USERAGENT => 'uffni.app RSS-Import',
         ]);
         $data = curl_exec($ch);
         $status = curl_getinfo($ch, CURLINFO_HTTP_CODE);
@@ -4717,7 +4717,7 @@ class SetupController extends Controller
             $html = '';
             $konsole = Yii::$app->request;
             try {
-                Yii::$app->set('request', new \yii\web\Request(['scriptUrl' => '/index.php', 'baseUrl' => '', 'hostInfo' => 'https://community.rundumuffni.de',
+                Yii::$app->set('request', new \yii\web\Request(['scriptUrl' => '/index.php', 'baseUrl' => '', 'hostInfo' => 'https://uffni.app',
                     'enableCookieValidation' => false, 'enableCsrfValidation' => false]));
                 $html = Yii::$app->view->renderFile('@statistik/views/admin/index.php', [
                     'bericht' => $b, 'zeitraum' => '30', 'k' => $b->kennzahlen(), 'vorher' => $b->vorher()->kennzahlen(),

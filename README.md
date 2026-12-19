@@ -1,7 +1,7 @@
 # Uffni.App – Quellcode
 
 Eigene Erweiterungen und Einrichtungsskripte der Bürgerplattform
-[community.rundumuffni.de](https://community.rundumuffni.de) für Uffenheim,
+[uffni.app](https://uffni.app) für Uffenheim,
 Betreiber: Rund um Uffni e. V. (in Gründung), 97215 Uffenheim (kein Angebot der Stadt Uffenheim).
 
 Die Plattform läuft auf der [HumHub](https://www.humhub.com) Community Edition

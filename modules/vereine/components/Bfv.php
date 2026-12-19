@@ -44,7 +44,7 @@ class Bfv
             CURLOPT_MAXREDIRS => 3,
             CURLOPT_PROTOCOLS => CURLPROTO_HTTPS,
             CURLOPT_TIMEOUT => 30,
-            CURLOPT_USERAGENT => 'community.rundumuffni.de Vereinsspiele',
+            CURLOPT_USERAGENT => 'uffni.app Vereinsspiele',
         ]);
         if ($post !== null) {
             curl_setopt($ch, CURLOPT_POSTFIELDS, $post);

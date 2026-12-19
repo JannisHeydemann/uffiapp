@@ -24,7 +24,7 @@ class Ris
     {
         $m = self::module();
         $ch = curl_init($m->api . $pfad . ($params ? '?' . http_build_query($params) : ''));
-        curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_USERAGENT => 'community.rundumuffni.de Stadtrat',
+        curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_USERAGENT => 'uffni.app Stadtrat',
             CURLOPT_HTTPHEADER => ['x-orgkey: ' . $m->orgKey, 'x-uniqueid: ' . parse_url($m->risUrl, PHP_URL_HOST) . parse_url($m->risUrl, PHP_URL_PATH),
                 'x-customname: ' . trim(parse_url($m->risUrl, PHP_URL_PATH), '/'), 'Accept: application/json']]);
         $raw = curl_exec($ch);

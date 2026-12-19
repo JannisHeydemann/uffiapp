@@ -10,7 +10,7 @@ use Yii;
 use yii\web\Response;
 
 /**
- * Webhook der WhatsApp Cloud API: https://community.rundumuffni.de/whatsapp/webhook
+ * Webhook der WhatsApp Cloud API: https://uffni.app/whatsapp/webhook
  * GET = Bestätigung bei der Einrichtung (Verify-Token), POST = eingehende Nachrichten (signiert mit dem App-Geheimcode).
  * Ohne Anmeldung erreichbar; antwortet schnell, die Auswertung läuft im Hintergrund.
  */

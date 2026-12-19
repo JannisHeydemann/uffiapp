@@ -25,7 +25,7 @@ $karte = function () use ($betrieb, $svg, $k, $rtl, $sprache) { ?>
             <li><?= $k('„Jetzt einlösen“ tippen und vorzeigen') ?></li>
         </ol>
         <div class="nummer"><?= $k('Ohne Kamera: Nummer {nummer}', ['nummer' => '<strong dir="ltr">' . Html::encode($betrieb->theke_nummer) . '</strong>']) ?></div>
-        <div class="fuss">community.rundumuffni.de</div>
+        <div class="fuss">uffni.app</div>
     </section>
 <?php };
 ?>

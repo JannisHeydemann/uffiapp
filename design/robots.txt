@@ -1,4 +1,4 @@
-# community.rundumuffni.de – öffentliche Seiten dürfen in Suchmaschinen.
+# uffni.app – öffentliche Seiten dürfen in Suchmaschinen.
 # Vereinsseiten und Mitteilungsblatt sind lesbar, tragen aber „X-Robots-Tag: noindex“
 # (deshalb hier nicht gesperrt – sonst sieht die Suchmaschine das noindex nicht).
 User-agent: *

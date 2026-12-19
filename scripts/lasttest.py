@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # Aufruf auf dem Server: python3 -I scripts/lasttest.py (Wachhund vorher aus dem Crontab nehmen, danach zurück; nie tagsüber ohne Absprache)
-"""Gestufter Lasttest (nur lesende Gast-Seiten) gegen community.rundumuffni.de mit Abbruchregeln."""
+"""Gestufter Lasttest (nur lesende Gast-Seiten) gegen uffni.app mit Abbruchregeln."""
 import http.client, random, ssl, statistics, subprocess, sys, threading, time
 
-HOST = 'community.rundumuffni.de'
+HOST = 'uffni.app'
 UA = 'UffiTest-Lasttest/1.0'
 SEITEN = ['/dashboard', '/s/vereine-and-ehrenamt/vereine/verein/index', '/ausflug/index/index', '/ausflug/index/index?rubrik=touren', '/ausflug/index/index?rubrik=veranstaltungen',
           '/s/rathaus-uffenheim/mitteilungsblatt/index', '/s/rathaus-uffenheim/notdienst/index', '/s/rathaus-uffenheim/oeffnungszeiten/index',

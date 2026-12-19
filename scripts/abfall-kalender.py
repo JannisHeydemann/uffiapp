@@ -3,7 +3,7 @@
 
 Holt die Leerungstermine für zwei Referenzadressen (Kernstadt / Ortsteil) aus dem
 Abfallportal des Landkreises Neustadt a.d.Aisch-Bad Windsheim und schreibt daraus
-abfall/abfall.ics. Öffentlich unter https://community.rundumuffni.de/abfall/abfall.ics,
+abfall/abfall.ics. Öffentlich unter https://uffni.app/abfall/abfall.ics,
 von dort liest sie auch das Modul External Calendar.
 
 Restmüll, Bio und Papier sind in ganz Uffenheim gleich, nur die Gelbe Tonne kommt in

@@ -1,5 +1,5 @@
 #!/bin/bash
-# Wachhund (Crontab alle 5 Minuten): hält community.rundumuffni.de am Laufen und meldet Störungen per Mail an den
+# Wachhund (Crontab alle 5 Minuten): hält uffni.app am Laufen und meldet Störungen per Mail an den
 # Admin (setup/admin-hinweis, Benutzer-ID 1). Mails nur bei Zustandswechseln, Speicher-/Plattenwarnung höchstens 1×/Tag.
 #
 # HumHub-Container „unhealthy“ (Docker-Healthcheck, 5 × 30 s fehlgeschlagen) – Docker selbst startet nur bei Exit neu:
@@ -13,7 +13,7 @@
 # Probelauf ohne Eingriffe/Mails: scripts/wachhund.sh probe
 cd "$(dirname "$0")/.." || exit 1
 ZUSTAND=rss/wachhund.zustand
-URL=https://community.rundumuffni.de/user/auth/login
+URL=https://uffni.app/user/auth/login
 UA="UffiTest Wachhund"
 PROBE=0; [ "${1:-}" = probe ] && PROBE=1
 jetzt() { date '+%F %T'; }
@@ -92,7 +92,7 @@ fi
 # 4. Von außen erreichbar? (nur sinnvoll, wenn der Container gesund ist)
 if [ "$h" = healthy ]; then
   if curl -fs -o /dev/null -A "$UA" --max-time 20 "$URL"; then
-    [ "$extern" -ge 2 ] && melden "von außen wieder erreichbar" "community.rundumuffni.de ist von außen wieder erreichbar."
+    [ "$extern" -ge 2 ] && melden "von außen wieder erreichbar" "uffni.app ist von außen wieder erreichbar."
     extern=0
   else
     extern=$((extern + 1)); log "von außen nicht erreichbar ($extern×)"

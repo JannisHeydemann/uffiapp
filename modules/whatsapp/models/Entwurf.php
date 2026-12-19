@@ -260,7 +260,7 @@ class Entwurf extends ActiveRecord
         }
         $ch = curl_init($url);
         curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => false, CURLOPT_TIMEOUT => 30,
-            CURLOPT_USERAGENT => 'community.rundumuffni.de RSS-Import']);
+            CURLOPT_USERAGENT => 'uffni.app RSS-Import']);
         $data = curl_exec($ch);
         $ok = $data !== false && curl_getinfo($ch, CURLINFO_HTTP_CODE) === 200;
         curl_close($ch);

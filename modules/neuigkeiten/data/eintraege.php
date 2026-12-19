@@ -10,6 +10,9 @@
  * link   optional [Space-URL oder null, Route] für den Knopf „Ansehen“
  */
 return [
+    ['id' => 'adresse-uffni-app', 'datum' => '2026-12-19', 'art' => 'besser', 'popup' => false,
+        'titel' => 'Neue Adresse: uffni.app',
+        'text' => 'Die Uffni.App ist jetzt unter uffni.app zu erreichen. Die alte Adresse community.rundumuffni.de führt weiter hierher. Hast du die App auf dem Startbildschirm, füge sie am besten über uffni.app neu hinzu, melde dich dort einmal an und erlaube bei Bedarf wieder Mitteilungen.'],
     ['id' => 'leiste-anpassen', 'datum' => '2026-12-15', 'art' => 'neu', 'popup' => true,
         'link' => [null, '/designwahl/leiste/index'],
         'titel' => 'Deine Navigationsleiste, deine Reihenfolge',

@@ -150,7 +150,7 @@ BLOCKLIST = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'wiss
 
 
 def fetch(path):
-    req = urllib.request.Request(urljoin(BASE, path), headers={'User-Agent': 'community.rundumuffni.de Stadtwissen'})
+    req = urllib.request.Request(urljoin(BASE, path), headers={'User-Agent': 'uffni.app Stadtwissen'})
     with urllib.request.urlopen(req, timeout=30) as r:
         body = r.read().decode('utf-8')
     time.sleep(1)  # Website der Stadt schonen
@@ -271,7 +271,7 @@ def page_markdown(path, html_text):
 def landkreis():
     """Seiten des Landratsamts: [(rel, titel, url, text)]. Breitensuche ab LK_HUBS, gespeichert wird nur unter LK_PREFIXES."""
     def get(path):
-        req = urllib.request.Request(LK_BASE + path, headers={'User-Agent': 'community.rundumuffni.de Stadtwissen'})
+        req = urllib.request.Request(LK_BASE + path, headers={'User-Agent': 'uffni.app Stadtwissen'})
         with urllib.request.urlopen(req, timeout=30) as r:
             body = r.read().decode('utf-8', 'replace')
         time.sleep(1)
@@ -365,7 +365,7 @@ def overpass(query):
     for versuch in range(1, 6):
         try:
             req = urllib.request.Request(OVERPASS, data=urllib.parse.urlencode({'data': query}).encode(),
-                                         headers={'User-Agent': 'community.rundumuffni.de Stadtwissen'})
+                                         headers={'User-Agent': 'uffni.app Stadtwissen'})
             with urllib.request.urlopen(req, timeout=240) as r:
                 return json.load(r)
         except Exception as e:
@@ -630,7 +630,7 @@ def pdf_text(url):
     tmp = tempfile.mkdtemp()
     try:
         pdf = os.path.join(tmp, 'd.pdf')
-        req = urllib.request.Request(url, headers={'User-Agent': 'community.rundumuffni.de Stadtwissen'})
+        req = urllib.request.Request(url, headers={'User-Agent': 'uffni.app Stadtwissen'})
         with urllib.request.urlopen(req, timeout=60) as r, open(pdf, 'wb') as f:
             shutil.copyfileobj(r, f)
         time.sleep(1)
@@ -680,7 +680,7 @@ def statutes():
             title = clean(title)
             if not title or any(f[2] == url for f in found):
                 continue
-            head = urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'community.rundumuffni.de Stadtwissen'})
+            head = urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'uffni.app Stadtwissen'})
             with urllib.request.urlopen(head, timeout=30) as r:
                 stamp = f"{r.headers.get('Last-Modified')}|{r.headers.get('Content-Length')}"
             if cache.get(url, {}).get('stamp') == stamp:
@@ -919,7 +919,7 @@ def community_inhalte():
     [(rel, titel, url, text, extra)]. Ausgenommen: Mängelmelder (eigener Teil im KI-Kontext), Abfall, automatisch
     übernommene Stadt-Nachrichten. „space“, „oeffentlich“ (alle Angemeldeten) und „gaeste“ (Space auch für Gäste sichtbar)
     steuern, wem der KI-Assistent den Inhalt zeigt."""
-    base = 'https://community.rundumuffni.de/s/'
+    base = 'https://uffni.app/s/'
     common = ("FROM content c JOIN space s ON s.contentcontainer_id = c.contentcontainer_id "
               "WHERE c.state = 1 AND s.status = 1 AND s.url NOT IN ('mangelmelder', 'abfall-and-termine') ")
     vis = ("'space', s.id, 'surl', s.url, 'sname', s.name, 'offen', (c.visibility = 1 AND s.visibility >= 1), "
@@ -955,7 +955,7 @@ def community_inhalte():
             continue
         first = re.sub(r'[*#_>]', '', text.split('\n')[0])[:80].strip()
         found.append((f"community/inhalte/{r['surl']}/beitrag-{r['id']}.md", f"Beitrag „{first}“ ({r['sname']})",
-                      f"https://community.rundumuffni.de/content/perma?id={r['cid']}", f"Vom {r['datum'][:10]}\n\n{text}", r))
+                      f"https://uffni.app/content/perma?id={r['cid']}", f"Vom {r['datum'][:10]}\n\n{text}", r))
     return found
 
 
@@ -974,7 +974,7 @@ def community_vereine():
         v = json.loads(line)
         if not v.get('space'):
             continue
-        url = f"https://community.rundumuffni.de/s/{v['space']}/vereine/verein/view?id={v['id']}"
+        url = f"https://uffni.app/s/{v['space']}/vereine/verein/view?id={v['id']}"
         lines = [f"Kategorie: {v['kategorie']} · Ort: {v['ortsteil']}"]
         if v['status'] == 'offen' and not v.get('beschreibung'):
             lines.append('Vom Verein noch nicht gepflegt.')
@@ -1007,7 +1007,7 @@ def community_gewerbe():
     for b in rows:
         if not b.get('space'):
             continue
-        url = f"https://community.rundumuffni.de/s/{b['space']}/gewerbe/betrieb/view?id={b['id']}"
+        url = f"https://uffni.app/s/{b['space']}/gewerbe/betrieb/view?id={b['id']}"
         lines = [f"Branche: {b['kategorie']} · Ort: {b['ortsteil']}"]
         if b['status'] == 'offen':
             lines.append('Angaben aus öffentlichen Quellen (OpenStreetMap, Website des Betriebs), vom Betrieb noch nicht bestätigt.'
@@ -1178,7 +1178,7 @@ def community_ausflug():
                       f"(Stand {d.get('stand', '')[:10]}). Angaben ohne Gewähr."]
         slug = re.sub(r'[^a-z0-9]+', '-', e['name'].lower().translate(str.maketrans({'ä': 'ae', 'ö': 'oe', 'ü': 'ue', 'ß': 'ss'}))).strip('-')[:60]
         found.append((f"community/ausflug/{e['rubrik']}/{slug}-{e['id'][:8]}.md", titel,
-                      f"https://community.rundumuffni.de/ausflug/index/eintrag?id={e['id']}", '\n'.join(lines)))
+                      f"https://uffni.app/ausflug/index/eintrag?id={e['id']}", '\n'.join(lines)))
     return found
 
 
@@ -1235,7 +1235,7 @@ HILFE_TITEL = {'app': 'Hilfe: App-Anleitung (App, Browser, Konto, Mitteilungen, 
 
 def community_hilfe():
     """Hilfe-Seiten der Plattform (modules/neuigkeiten/hilfe/de/*.html, /hilfe/<seite>) als [(rel, titel, url, text)]."""
-    base = 'https://community.rundumuffni.de'
+    base = 'https://uffni.app'
     found = []
     for seite, titel in HILFE_TITEL.items():
         h = open(os.path.join(HILFE_DIR, seite + '.html'), encoding='utf-8').read()
@@ -1353,7 +1353,7 @@ def mb_seiten(a, vorspann):
             continue
         found.append((f"community/mitteilungsblatt/{a['jahr']:04d}-{a['nr']:02d}/seite-{seite:02d}.md",
                       f'{ausgabe}, Seite {seite}',
-                      f"https://community.rundumuffni.de/mitteilungsblatt/index/lesen?id={a['id']}&seite={seite}",
+                      f"https://uffni.app/mitteilungsblatt/index/lesen?id={a['id']}&seite={seite}",
                       vorspann.format(datum=f'{t:02d}.{m:02d}.{j}') + ' Text automatisch aus dem PDF '
                       f"gelesen (Spalten und Anzeigen können vermischt sein).\n\n{text}"))
     return found
@@ -1439,7 +1439,7 @@ def community_mitteilungsblatt():
                           + (' (vorverlegt)' if t.get('vorverlegt') else ''))
     if zeilen:
         found.append(('community/mitteilungsblatt/termine.md', 'Mitteilungsblatt: Erscheinungstermine und Redaktionsschluss',
-                      'https://community.rundumuffni.de/mitteilungsblatt/index',
+                      'https://uffni.app/mitteilungsblatt/index',
                       'Das Mitteilungsblatt der Stadt Uffenheim erscheint alle 14 Tage freitags und wird an alle Haushalte verteilt. '
                       'Beiträge (z. B. von Vereinen) müssen bis zum Redaktionsschluss um 10:00 Uhr bei der Stadt sein. '
                       'Termine laut Terminliste der Stadt (Änderungen vorbehalten):\n\n' + '\n'.join(zeilen)))
@@ -1458,7 +1458,7 @@ def community_bekanntmachungen():
     """Amtliche Bekanntmachungen (Modul mitteilungsblatt, Tabelle mb_bekanntmachung) als [(rel, titel, url, text, immer)]:
     „aktuell“ (laufende Fristen + letzte 3 Monate) geht bei jeder Frage mit, dazu je Jahr eine Liste für die Suche.
     Ohne Hinweise der Verwaltung, ohne Ausgeblendete und ohne Einträge mit Personenbezug."""
-    basis = 'https://community.rundumuffni.de/s/rathaus-uffenheim/mitteilungsblatt/index'
+    basis = 'https://uffni.app/s/rathaus-uffenheim/mitteilungsblatt/index'
     heute = datetime.now().date().isoformat()
     zeilen_jahr, aktuell = {}, []
     for b in db_json("SELECT JSON_OBJECT('id', b.id, 'titel', b.titel, 'art', b.art, 'stelle', b.stelle, 'frist_bis', b.frist_bis, "

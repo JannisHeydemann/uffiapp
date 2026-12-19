@@ -403,7 +403,7 @@ class Abruf
     {
         $ctx = stream_context_create(['http' => [
             'timeout' => 60,
-            'header' => "User-Agent: community.rundumuffni.de Mitteilungsblatt\r\n",
+            'header' => "User-Agent: uffni.app Mitteilungsblatt\r\n",
         ]]);
         $data = @file_get_contents($url, false, $ctx);
         // Bei Weiterleitungen zählt die letzte Statuszeile
