@@ -15,49 +15,49 @@ services:
       db:
         condition: service_healthy
     volumes:
-      - ./humhub-data:/data
+      - ./humhub-data:/data:z
       # Abfallkalender (scripts/abfall-kalender.py), öffentlich unter /abfall/abfall.ics
-      - ./abfall:/app/public/abfall:ro
+      - ./abfall:/app/public/abfall:ro,z
       # Schrift Nunito Sans (design/fonts), öffentlich unter /fonts – statt Google Fonts
-      - ./design/fonts:/app/public/fonts:ro
-      - ./design/robots.txt:/app/public/robots.txt:ro
+      - ./design/fonts:/app/public/fonts:ro,z
+      - ./design/robots.txt:/app/public/robots.txt:ro,z
       # Strenge ImageMagick-Richtlinie (nur Fotoformate, keine SVG/PS/PDF über ImageMagick)
-      - ./design/imagemagick-policy.xml:/etc/ImageMagick-7/policy.xml:ro
+      - ./design/imagemagick-policy.xml:/etc/ImageMagick-7/policy.xml:ro,z
       # PHP-Grenzen für Uploads (Standard 2 MB je Datei war für Handyfotos zu klein)
-      - ./design/php-uploads.ini:/usr/local/etc/php/conf.d/zz-uploads.ini:ro
+      - ./design/php-uploads.ini:/usr/local/etc/php/conf.d/zz-uploads.ini:ro,z
       # Härtung nach CVE-2026-109618/109619 (kein Upload-Fortschritt, geringe Formular-Tiefe), siehe Datei
-      - ./design/php-sicherheit.ini:/usr/local/etc/php/conf.d/zzz-sicherheit.ini:ro
+      - ./design/php-sicherheit.ini:/usr/local/etc/php/conf.d/zzz-sicherheit.ini:ro,z
       # Eigenes Modul aus diesem Repo (KI-Assistent, Claude)
-      - ./modules/ki-assistent:/data/modules/ki-assistent:ro
-      - ./modules/maengelmelder:/data/modules/maengelmelder:ro
-      - ./modules/vereine:/data/modules/vereine:ro
-      - ./modules/abfuhr:/data/modules/abfuhr:ro
-      - ./modules/wochenblick:/data/modules/wochenblick:ro
-      - ./modules/eilmeldung:/data/modules/eilmeldung:ro
-      - ./modules/stadtrat:/data/modules/stadtrat:ro
-      - ./modules/notdienst:/data/modules/notdienst:ro
-      - ./modules/whatsapp:/data/modules/whatsapp:ro
-      - ./modules/designwahl:/data/modules/designwahl:ro
-      - ./modules/facebook:/data/modules/facebook:ro
-      - ./modules/mitteilungsblatt:/data/modules/mitteilungsblatt:ro
-      - ./modules/uebersicht:/data/modules/uebersicht:ro
-      - ./modules/statistik:/data/modules/statistik:ro
-      - ./modules/tanken:/data/modules/tanken:ro
-      - ./modules/gewerbe:/data/modules/gewerbe:ro
-      - ./modules/verzeichnis:/data/modules/verzeichnis:ro
-      - ./modules/vorschlaege:/data/modules/vorschlaege:ro
-      - ./modules/neuigkeiten:/data/modules/neuigkeiten:ro
-      - ./modules/oeffnungszeiten:/data/modules/oeffnungszeiten:ro
-      - ./modules/kurse:/data/modules/kurse:ro
-      - ./modules/audioguide:/data/modules/audioguide:ro
-      - ./modules/vereinsverwaltung:/data/modules/vereinsverwaltung:ro
+      - ./modules/ki-assistent:/data/modules/ki-assistent:ro,z
+      - ./modules/maengelmelder:/data/modules/maengelmelder:ro,z
+      - ./modules/vereine:/data/modules/vereine:ro,z
+      - ./modules/abfuhr:/data/modules/abfuhr:ro,z
+      - ./modules/wochenblick:/data/modules/wochenblick:ro,z
+      - ./modules/eilmeldung:/data/modules/eilmeldung:ro,z
+      - ./modules/stadtrat:/data/modules/stadtrat:ro,z
+      - ./modules/notdienst:/data/modules/notdienst:ro,z
+      - ./modules/whatsapp:/data/modules/whatsapp:ro,z
+      - ./modules/designwahl:/data/modules/designwahl:ro,z
+      - ./modules/facebook:/data/modules/facebook:ro,z
+      - ./modules/mitteilungsblatt:/data/modules/mitteilungsblatt:ro,z
+      - ./modules/uebersicht:/data/modules/uebersicht:ro,z
+      - ./modules/statistik:/data/modules/statistik:ro,z
+      - ./modules/tanken:/data/modules/tanken:ro,z
+      - ./modules/gewerbe:/data/modules/gewerbe:ro,z
+      - ./modules/verzeichnis:/data/modules/verzeichnis:ro,z
+      - ./modules/vorschlaege:/data/modules/vorschlaege:ro,z
+      - ./modules/neuigkeiten:/data/modules/neuigkeiten:ro,z
+      - ./modules/oeffnungszeiten:/data/modules/oeffnungszeiten:ro,z
+      - ./modules/kurse:/data/modules/kurse:ro,z
+      - ./modules/audioguide:/data/modules/audioguide:ro,z
+      - ./modules/vereinsverwaltung:/data/modules/vereinsverwaltung:ro,z
       # Ausflugstipps & Touren (BayernCloud Tourismus, Daten von scripts/bayerncloud.py in /data/bayerncloud)
-      - ./modules/ausflug:/data/modules/ausflug:ro
+      - ./modules/ausflug:/data/modules/ausflug:ro,z
       # Nachbargemeinden (öffentliche Seiten von Heimat-Info, Abruf stündlich per Crontab)
-      - ./modules/nachbarn:/data/modules/nachbarn:ro
-      - ./modules/nachbarnhelfen:/data/modules/nachbarnhelfen:ro
+      - ./modules/nachbarn:/data/modules/nachbarn:ro,z
+      - ./modules/nachbarnhelfen:/data/modules/nachbarnhelfen:ro,z
       # Stadtwissen von uffenheim.de (scripts/stadtwissen.py)
-      - ./wissen:/srv/wissen:ro
+      - ./wissen:/srv/wissen:ro,z
     secrets:
       - anthropic_api_key
       - bedrock_api_key
@@ -122,9 +122,9 @@ services:
     ports:
       - "127.0.0.1:8095:8000"
     volumes:
-      - ./embeddings/cache:/cache
+      - ./embeddings/cache:/cache:z
       # Index des Stadtwissens für POST /suche (Vektoren einmal im Speicher statt bei jeder Frage in PHP)
-      - ./wissen:/srv/wissen:ro
+      - ./wissen:/srv/wissen:ro,z
     environment:
       - EMBED_MODEL=jinaai/jina-embeddings-v2-base-de
       - EMBED_THREADS=2
@@ -143,7 +143,7 @@ services:
       - --collation-server=utf8mb4_unicode_ci
       - --innodb-buffer-pool-size=256M
     volumes:
-      - ./mysql-data:/var/lib/mysql
+      - ./mysql-data:/var/lib/mysql:z
     environment:
       - MARIADB_ROOT_PASSWORD=${DB_ROOT_PASSWORD}
       - MARIADB_DATABASE=${DB_NAME}
@@ -166,7 +166,7 @@ services:
     command: /app/bin/humhub-backup.sh
     user: root
     volumes:
-      - ./backups:/backup
+      - ./backups:/backup:z
     environment:
       - HUMHUB_DOCKER__BACKUP_MERGE_ARCHIVES=true
 
